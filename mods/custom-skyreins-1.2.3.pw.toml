@@ -5,4 +5,4 @@ side = "both"
 [download]
 url = "https://raw.githubusercontent.com/jaragon5821-commits/christmas-pack/test/patched-jars/skyreins-1.2.3.jar"
 hash-format = "sha512"
-hash = "b744fc40bd1722f559a4db322e4d00b74dd1276bd498d2a7ad35240f19db6d08e9a0357451e6c7e47477860c704bc8263982382c178c19f38c31f02f0b74dee4"
+hash = "540e49b0b2b6aaadad5822aaf0b74d8075db50978ac21dd3ef84e025bb91b92f1cddee8848167327f919e310ca728f26590e442cd7f7a658f9b0b69033850b1a"

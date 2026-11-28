@@ -3338,7 +3338,7 @@ hash = "a1bdbd84f5af95c2de06cb8e8d05a9b34595a2f8bffc8a34590e605ac66f3eb9"
 
 [[files]]
 file = "config/bcc-common.toml"
-hash = "05504f8d473c3baecfa603d53ee5ddd9ed6dd9bfa722548aa89bcac843012b68"
+hash = "8a017824f5fcb718eb018909e63ca0519446e86dc05c985522ffb9e4bc153881"
 
 [[files]]
 file = "config/better-advanced-tooltips-client.toml"
@@ -44585,8 +44585,8 @@ hash = "04b07ed6f35ae628423d13b4c68e5ebeead36a119a001fa85b53899ab71cd0eb"
 metafile = true
 
 [[files]]
-file = "mods/custom-chop-autopilot-1.3.4-chop.75r3b.pw.toml"
-hash = "19681afc37ff27cc4cb95ed6c4df0ce7937dcef8bf55efa32d3521fcb8aa0c24"
+file = "mods/custom-chop-autopilot-1.3.4-chop.77.pw.toml"
+hash = "dc36b8143bef32a861377e8b55e9a475192769d1dafcf52c2d7e5ca15eaf00f9"
 metafile = true
 
 [[files]]
@@ -44626,7 +44626,7 @@ metafile = true
 
 [[files]]
 file = "mods/custom-festivity-0.10.10.pw.toml"
-hash = "8f4d17148b428708eeb6491d820fe778df36b4b78fc5f2ac8643e99a400a1b49"
+hash = "b79312dd0d1ca45779677e3e8f97adbb1a6352f12871a5b639c2a365c70d7eae"
 metafile = true
 
 [[files]]
@@ -44636,12 +44636,12 @@ metafile = true
 
 [[files]]
 file = "mods/custom-hearthkin-1.0.0.pw.toml"
-hash = "cebc80b19e7ec4e1adcac26ca51fb54a3227affac5c76147a9b736c70948318d"
+hash = "6d80ba357ccb78ae80b79406679d3967d774f2ea01849512c518523fc7ae3007"
 metafile = true
 
 [[files]]
 file = "mods/custom-skyreins-1.2.3.pw.toml"
-hash = "ace20e4f21e40c812ae624879962e1af5a9bd0ad00294248b90c0f51e4bedd23"
+hash = "14b520f41b04791a3f98d532ce6e41f9eb3f41a292b36097411179ce6e73b070"
 metafile = true
 
 [[files]]
@@ -45893,7 +45893,7 @@ hash = "926fdd998c999b6f041c0de3c934b36d51d1a7f89ebd46608ebc66e46dd70e3f"
 
 [[files]]
 file = "config/openloader/packs/38_Chops_Hearthkin_Quests_v1.zip"
-hash = "a9c84d033b6a8ebcd75e667a9210bb9c62b12e72e999d49102a4279e9661cae4"
+hash = "4fc4a524052c5a538e4b594ea10f871f8ded10c5d1e47572383bdcc051982dbb"
 
 [[files]]
 file = "kubejs/assets/chopxmas/guides/chopxmas/handbook/start/flying.md"
