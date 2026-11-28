@@ -3338,7 +3338,7 @@ hash = "a1bdbd84f5af95c2de06cb8e8d05a9b34595a2f8bffc8a34590e605ac66f3eb9"
 
 [[files]]
 file = "config/bcc-common.toml"
-hash = "8a017824f5fcb718eb018909e63ca0519446e86dc05c985522ffb9e4bc153881"
+hash = "680ac3ee9d91075e1f0660a7b3464b4d1a1c4c4f50bfda9a37d96ca44cfdf491"
 
 [[files]]
 file = "config/better-advanced-tooltips-client.toml"
@@ -44585,8 +44585,8 @@ hash = "04b07ed6f35ae628423d13b4c68e5ebeead36a119a001fa85b53899ab71cd0eb"
 metafile = true
 
 [[files]]
-file = "mods/custom-chop-autopilot-1.3.4-chop.77.pw.toml"
-hash = "dc36b8143bef32a861377e8b55e9a475192769d1dafcf52c2d7e5ca15eaf00f9"
+file = "mods/custom-chop-autopilot-1.3.4-chop.77a.pw.toml"
+hash = "c83e8a135d19885bc6cbd759767123c0801d52bc0691febaad5bcf95fe2bbe3a"
 metafile = true
 
 [[files]]
