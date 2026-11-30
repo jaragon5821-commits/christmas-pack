@@ -1,14 +1,4 @@
 {
- "neoforge:conditions": [
-  {
-   "type": "neoforge:mod_loaded",
-   "modid": "botanypots"
-  },
-  {
-   "type": "neoforge:mod_loaded",
-   "modid": "farm_and_charm"
-  }
- ],
  "bookshelf:load_conditions": [
   {
    "type": "bookshelf:block_exists",
