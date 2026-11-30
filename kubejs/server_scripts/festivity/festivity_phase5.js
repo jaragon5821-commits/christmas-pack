@@ -147,7 +147,7 @@ function clawsArrive(server, finale) {
   summon(server, 'minecraft:polar_bear', x, y, z, 'Santy Claws', 'fest_claws fest_manifest',
     '{Silent:1b,Health:400f,attributes:[{id:"minecraft:generic.max_health",base:400},' + (F5_MOD ? '' : '{id:"minecraft:generic.movement_speed",base:0.0},') + '{id:"minecraft:generic.step_height",base:1.1},{id:"minecraft:generic.safe_fall_distance",base:40}],active_effects:[{id:"minecraft:resistance",amplifier:4,duration:-1,show_particles:0b},{id:"minecraft:fire_resistance",amplifier:0,duration:-1,show_particles:0b}]}');
   p2save(server, 'claws', { target: target.username, pressure: 0, since: F5.nowMs(), finale: !!finale, kidnaps: 0, hitters: {}, manifest: true, warned: false, lastLeap: 0, airborne: false });
-  F5.logEvent(server, 'a manifestation of Santy Claws stalks ' + target.username);   // log only: no title, no sound, no hounds
+  F5.logEvent(server, 'a manifestation of Santy Claws stalks someone');   // boss 11-30 23:21Z: no name before the grab   // log only: no title, no sound, no hounds
   f5log('manifestation spawned ' + P5.CLAWS_SPAWN_DIST + ' from ' + target.username);
 }
 function clawsLeap(server, bear, tx, tz, dist) {

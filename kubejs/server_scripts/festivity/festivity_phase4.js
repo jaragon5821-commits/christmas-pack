@@ -521,7 +521,7 @@ function outpostHunt(server, o) {
     for (let i = 0; i < P4.HUNT_ELVES; i++) summon(server, 'minecraft:stray', hx + e4rnd(-2, 2), e4surface(lvl, Math.floor(hx), Math.floor(hz)), hz + e4rnd(-2, 2), 'Sour Elf', 'fest_t1 fest_e4 fest_hunt', '{HandItems:[{id:"minecraft:stick",count:1},{}],HandDropChances:[0f,0f],active_effects:[{id:"minecraft:speed",amplifier:1,duration:-1}]}');   // v11: no helmet item (hat is in the model)
     e4cmd(server, 'tellraw ' + t.username + ' ' + E4.jsonText('The Outpost has sent hunters after you. Break its Cursed Star to end this.', 'dark_red'));
     e4cmd(server, 'playsound minecraft:entity.wolf.howl master ' + t.username + ' ' + Math.floor(hx) + ' ' + Math.floor(t.y) + ' ' + Math.floor(hz) + ' 1 0.5');
-    E4.logEvent(server, 'The Claws Outpost sent a hunting band after ' + t.username);
+    E4.logEvent(server, 'The Claws Outpost sent a hunting band after someone');   // boss 11-30 23:21Z: the hunted player stays secret
     e4log('outpost hunt on ' + t.username + ' (' + near.length + ' in range)');
   } catch (e) { console.warn('[Festivity4] hunt: ' + e); }
 }
