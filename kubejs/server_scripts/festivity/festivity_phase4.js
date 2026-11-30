@@ -43,7 +43,7 @@ function e4pick(list) { return list[Math.floor(Math.random() * list.length)]; }
 function e4surface(level, x, z) { return surfaceY(level, x, z); }          // Phase 2 helper (shared scope)
 function e4first(ids) { for (let id of ids) { try { if (Item.exists(id)) return id; } catch (e) {} } return ids[ids.length - 1]; }
 function e4text(server, t, c) { E4.announce(server, t, c || 'gold'); }
-function e4title(server, a, b, c) { e4cmd(server, 'title @a title ' + E4.jsonText(a, c || 'dark_red')); if (b) e4cmd(server, 'title @a subtitle ' + E4.jsonText(b, 'gray')); }
+function e4title(server, a, b, c) { e4cmd(server, 'title @a times 10 130 25'); e4cmd(server, 'title @a title ' + E4.jsonText(a, c || 'dark_red')); if (b) e4cmd(server, 'title @a subtitle ' + E4.jsonText(b, 'gray')); }
 function e4spot(server, minR, maxR) {
   let ps = e4players(server); if (!ps.length) return null;
   let a = e4pick(ps), ang = Math.random() * Math.PI * 2, r = e4rnd(minR, maxR);

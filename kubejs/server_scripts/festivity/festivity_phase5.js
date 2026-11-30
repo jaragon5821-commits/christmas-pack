@@ -230,6 +230,7 @@ boxTick = function (server) {
   c.carrying = null; p2save(server, 'claws', c);
   f5cmd(server, 'tp @e[tag=fest_claws,limit=1] ' + (b.bx + 6) + ' ' + (b.by - 2) + ' ' + (b.bz + 6));
   f5carryClear(server);
+  f5cmd(server, 'title ' + b.victim + ' times 10 130 25');   // big update 11-30: titles stay 6.5 s (boss)
   f5cmd(server, 'title ' + b.victim + ' title ' + F5.jsonText('Wrapped up!', 'dark_red'));
   f5cmd(server, 'title ' + b.victim + ' subtitle ' + F5.jsonText('Friends can break the red knot on top. Alone? Jump to wriggle free.', 'gray'));
   f5cmd(server, 'tellraw @a ' + F5.jsonText(b.victim + ' is wrapped in a Giant Present at ' + b.bx + ' ' + b.by + ' ' + b.bz + '. Break the Ribbon Knot on top to free them!', 'gold'));
