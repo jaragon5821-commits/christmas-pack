@@ -82,9 +82,7 @@ function startHeist(server) {
   }
   R.change(server, -P3.HEIST_ELVES, 'event', null, null);
   p3save(server, 'heist', { started: Date.now(), x: x, y: y, z: z, stolen: P3.HEIST_ELVES, recovered: 0 });
-  R.cmd(server, 'title @a times 10 130 25');   // big update 11-30: titles stay 6.5 s (boss)
-  R.cmd(server, 'title @a title ' + R.jsonText('Present heist!', 'green'));
-  R.cmd(server, 'title @a subtitle ' + R.jsonText('Sour Elf Thieves grabbed ' + P3.HEIST_ELVES + ' presents near the Town Hall (-' + P3.HEIST_ELVES + '). Catch them before dawn!', 'gray'));
+  R.cmd(server, 'festivity story heist @a' + ' ' + 'Sour Elf Thieves grabbed ' + P3.HEIST_ELVES + ' presents near the Town Hall (-' + P3.HEIST_ELVES + '). Catch them before dawn!');   // big update 11-30: themed story intro (Festivity /festivity story; plain 6.5 s title for clients without it)
   R.cmd(server, 'playsound minecraft:block.bell.use master @a ' + x + ' ' + y + ' ' + z + ' 1 1.4');
   R.logEvent(server, 'Sour Elf heist: ' + P3.HEIST_ELVES + ' presents stolen');
 }

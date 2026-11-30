@@ -191,9 +191,7 @@ function clawsArrive(server, finale) {
   summon(server, 'minecraft:wolf', x + 2, y, z, 'Frost Hound', 'fest_t3 fest_hound', '{AngerTime:999999}');
   summon(server, 'minecraft:wolf', x - 2, y, z, 'Frost Hound', 'fest_t3 fest_hound', '{AngerTime:999999}');
   p2save(server, 'claws', { target: target.username, pressure: 0, since: Q.nowMs(), finale: !!finale, kidnaps: 0, hitters: {} });
-  Q.cmd(server, 'title @a times 10 130 25');   // big update 11-30: titles stay 6.5 s (boss)
-  Q.cmd(server, 'title @a title ' + Q.jsonText('Santy Claws is here', 'dark_red'));
-  Q.cmd(server, 'title @a subtitle ' + Q.jsonText('He has come for ' + target.username, 'gray'));
+  Q.cmd(server, 'festivity story claws_here @a' + ' ' + 'He has come for ' + target.username);   // big update 11-30: themed story intro (Festivity /festivity story; plain 6.5 s title for clients without it)
   Q.cmd(server, 'playsound minecraft:block.chain.break master @a ~ ~ ~ 1 0.5');
   Q.cmd(server, 'playsound minecraft:entity.wither.spawn master @a ~ ~ ~ 0.4 0.6');
   Q.logEvent(server, 'Santy Claws came for ' + target.username);
@@ -281,8 +279,7 @@ function startKidnap(server, c, target, bear) {
   c.kidnaps = (c.kidnaps || 0) + 1;
   p2save(server, 'claws', c);
   Q.cmd(server, 'ride ' + target.username + ' mount @e[tag=fest_claws,limit=1]');
-  Q.cmd(server, 'title ' + target.username + ' times 10 130 25');   // big update 11-30: titles stay 6.5 s (boss)
-  Q.cmd(server, 'title ' + target.username + ' title ' + Q.jsonText('Grabbed!', 'dark_red'));
+  Q.cmd(server, 'festivity story grabbed ' + target.username + '');   // big update 11-30: themed story intro (Festivity /festivity story; plain 6.5 s title for clients without it)
   Q.announce(server, 'Santy Claws grabbed ' + target.username + '!', 'red');
   Q.cmd(server, 'playsound minecraft:entity.player.hurt_sweet_berry_bush master @a ~ ~ ~ 1 0.5');
   Q.logEvent(server, target.username + ' was kidnapped by Santy Claws');
@@ -359,9 +356,7 @@ function boxTick(server) {
     p2save(server, 'box', { victim: b.victim, bx: b.bx, by: b.by, bz: b.bz, since: Q.nowMs(), soloSince: 0, knot: (b.bx + ',' + (b.by + 3) + ',' + b.bz), nightBox: isNight(server) });
     c.carrying = null; p2save(server, 'claws', c);
     Q.cmd(server, 'tp @e[tag=fest_claws,limit=1] ' + (b.bx + 6) + ' ' + (b.by - 2) + ' ' + (b.bz + 6));
-    Q.cmd(server, 'title ' + b.victim + ' times 10 130 25');   // big update 11-30: titles stay 6.5 s (boss)
-    Q.cmd(server, 'title ' + b.victim + ' title ' + Q.jsonText('Wrapped up!', 'dark_red'));
-    Q.cmd(server, 'title ' + b.victim + ' subtitle ' + Q.jsonText('Friends can break the red knot on top. Alone? Jump to wriggle free.', 'gray'));
+    Q.cmd(server, 'festivity story wrapped ' + b.victim + '' + ' ' + 'Friends can break the red knot on top. Alone? Jump to wriggle free.');   // big update 11-30: themed story intro (Festivity /festivity story; plain 6.5 s title for clients without it)
     Q.cmd(server, 'tellraw @a ' + Q.jsonText(b.victim + ' is wrapped in a Giant Present at ' + b.bx + ' ' + b.by + ' ' + b.bz + '. Break the Ribbon Knot on top to free them!', 'gold'));
     return;
   }
@@ -544,20 +539,14 @@ function startEvent(server, type) {
     let ang = Math.random() * Math.PI * 2, x = Math.floor(anchor.x + Math.cos(ang) * 30), z = Math.floor(anchor.z + Math.sin(ang) * 30), y = surfaceY(server.overworld(), x, z);
     Q.cmd(server, 'setblock ' + x + ' ' + y + ' ' + z + ' minecraft:spawner{SpawnData:{entity:{id:"' + fid('minecraft:endermite') + '",Tags:["fest_minion","fest_swarm"],Lifetime:0}},MinSpawnDelay:200,MaxSpawnDelay:400,SpawnCount:4,MaxNearbyEntities:20,RequiredPlayerRange:48}');
     ev.spawner = { x: x, y: y, z: z };
-    Q.cmd(server, 'title @a times 10 130 25');   // big update 11-30: titles stay 6.5 s (boss)
-    Q.cmd(server, 'title @a title ' + Q.jsonText('Coal Gnome swarm!', 'dark_red'));
-    Q.cmd(server, 'title @a subtitle ' + Q.jsonText('A Coal Spawner hums near ' + anchor.username + '. Break it before dawn.', 'gray'));
+    Q.cmd(server, 'festivity story gnome_swarm @a' + ' ' + 'A Coal Spawner hums near ' + anchor.username + '. Break it before dawn.');   // big update 11-30: themed story intro (Festivity /festivity story; plain 6.5 s title for clients without it)
   } else if (type == 'blizzard') {
     Q.cmd(server, 'weather thunder 12000');
-    Q.cmd(server, 'title @a times 10 130 25');   // big update 11-30: titles stay 6.5 s (boss)
-    Q.cmd(server, 'title @a title ' + Q.jsonText('Blizzard of Doubt', 'aqua'));
-    Q.cmd(server, 'title @a subtitle ' + Q.jsonText('Festive deeds count for nothing until it passes. Each of you place a lantern, candle, campfire or torch (up to 3 of you) to break it, or lose 3.', 'gray'));
+    Q.cmd(server, 'festivity story blizzard_doubt @a' + ' ' + 'Festive deeds count for nothing until it passes. Each of you place a lantern, candle, campfire or torch (up to 3 of you) to break it, or lose 3.');   // big update 11-30: themed story intro (Festivity /festivity story; plain 6.5 s title for clients without it)
     ev.lit = {};
     server.scheduleInTicks(11000, () => { let e2 = p2json(server, 'event', null); if (e2 && e2.type == 'blizzard') Q.change(server, -3, 'event', null, null); });
   } else if (type == 'greyday') {
-    Q.cmd(server, 'title @a times 10 130 25');   // big update 11-30: titles stay 6.5 s (boss)
-    Q.cmd(server, 'title @a title ' + Q.jsonText('A Grey Day', 'gray'));
-    Q.cmd(server, 'title @a subtitle ' + Q.jsonText('Good deeds are worth half today. A festive meal from each of you (up to 3) lifts it.', 'gray'));
+    Q.cmd(server, 'festivity story grey_day @a' + ' ' + 'Good deeds are worth half today. A festive meal from each of you (up to 3) lifts it.');   // big update 11-30: themed story intro (Festivity /festivity story; plain 6.5 s title for clients without it)
     ev.meals = {};
   }
   p2save(server, 'event', ev);
@@ -614,9 +603,7 @@ function runFinale(server, op) {
   let v = Q.value(server);
   Q.cmd(server, 'playsound minecraft:block.bell.resonate master @a ~ ~ ~ 1 1');
   if (v >= 60) {
-    Q.cmd(server, 'title @a times 10 130 25');   // big update 11-30: titles stay 6.5 s (boss)
-    Q.cmd(server, 'title @a title ' + Q.jsonText("Santa's Christmas!", 'green'));
-    Q.cmd(server, 'title @a subtitle ' + Q.jsonText('The world is ' + Q.band(server).name + '. Merry Christmas, everyone!', 'gold'));
+    Q.cmd(server, 'festivity story santa_christmas @a' + ' ' + 'The world is ' + Q.band(server).name + '. Merry Christmas, everyone!');   // big update 11-30: themed story intro (Festivity /festivity story; plain 6.5 s title for clients without it)
     for (let p of Q.online(server)) {
       Q.cmd(server, 'give ' + p.username + ' festivity:gift_crate 1');   // 11-12 migration: openable crate (the hearthlight box was empty)
       Q.cmd(server, 'give ' + p.username + ' minecraft:cookie 16');
@@ -628,15 +615,12 @@ function runFinale(server, op) {
     Q.change(server, 15, 'finale', null, null);
     Q.logEvent(server, "Santa's Christmas: the finale was a triumph");
   } else if (v >= 40) {
-    Q.cmd(server, 'title @a times 10 130 25');   // big update 11-30: titles stay 6.5 s (boss)
-    Q.cmd(server, 'title @a title ' + Q.jsonText('A quiet Christmas', 'white'));
+    Q.cmd(server, 'festivity story quiet_christmas @a');   // big update 11-30: themed story intro (Festivity /festivity story; plain 6.5 s title for clients without it)
     for (let p of Q.online(server)) Q.cmd(server, 'give ' + p.username + ' minecraft:cookie 8');
     Q.change(server, 10, 'finale', null, null);
     Q.logEvent(server, 'A quiet Christmas: the finale was modest');
   } else {
-    Q.cmd(server, 'title @a times 10 130 25');   // big update 11-30: titles stay 6.5 s (boss)
-    Q.cmd(server, 'title @a title ' + Q.jsonText("Santy Claws' Christmas", 'dark_red'));
-    Q.cmd(server, 'title @a subtitle ' + Q.jsonText('Drive him off before dawn to save Christmas!', 'gray'));
+    Q.cmd(server, 'festivity story claws_christmas @a' + ' ' + 'Drive him off before dawn to save Christmas!');   // big update 11-30: themed story intro (Festivity /festivity story; plain 6.5 s title for clients without it)
     Q.cmd(server, 'weather thunder 12000');
     for (let p of Q.online(server)) Q.cmd(server, 'give ' + p.username + ' minecraft:coal 8');
     clawsArrive(server, true);
