@@ -191,7 +191,7 @@ function clawsArrive(server, finale) {
   summon(server, 'minecraft:wolf', x + 2, y, z, 'Frost Hound', 'fest_t3 fest_hound', '{AngerTime:999999}');
   summon(server, 'minecraft:wolf', x - 2, y, z, 'Frost Hound', 'fest_t3 fest_hound', '{AngerTime:999999}');
   p2save(server, 'claws', { target: target.username, pressure: 0, since: Q.nowMs(), finale: !!finale, kidnaps: 0, hitters: {} });
-  Q.cmd(server, 'festivity story claws_here @a' + ' ' + 'He has come for ' + target.username);   // big update 11-30: themed story intro (Festivity /festivity story; plain 6.5 s title for clients without it)
+  // boss 11-30 22:28Z: no 'Santy Claws is here' title or intro; who he came for stays secret.
   Q.cmd(server, 'playsound minecraft:block.chain.break master @a ~ ~ ~ 1 0.5');
   Q.cmd(server, 'playsound minecraft:entity.wither.spawn master @a ~ ~ ~ 0.4 0.6');
   Q.logEvent(server, 'Santy Claws came for ' + target.username);
@@ -279,7 +279,7 @@ function startKidnap(server, c, target, bear) {
   c.kidnaps = (c.kidnaps || 0) + 1;
   p2save(server, 'claws', c);
   Q.cmd(server, 'ride ' + target.username + ' mount @e[tag=fest_claws,limit=1]');
-  Q.cmd(server, 'festivity story grabbed ' + target.username + '');   // big update 11-30: themed story intro (Festivity /festivity story; plain 6.5 s title for clients without it)
+  // boss 11-30 22:28Z: no 'Grabbed!' title or intro; the target stays secret.
   Q.announce(server, 'Santy Claws grabbed ' + target.username + '!', 'red');
   Q.cmd(server, 'playsound minecraft:entity.player.hurt_sweet_berry_bush master @a ~ ~ ~ 1 0.5');
   Q.logEvent(server, target.username + ' was kidnapped by Santy Claws');
