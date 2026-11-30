@@ -1,5 +1,5 @@
 {
-	default_hide_dependency_lines: true
+	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "chopq_long_winter"
 	group: "34057A5E60000001"
@@ -30,8 +30,8 @@
 				id: "34057A5E511C3D3E"
 				type: "advancement"
 			}]
-			x: 7.25d
-			y: 12.6d
+			x: -7.74d
+			y: 14.14d
 		}
 		{
 			dependencies: ["34057A5E513CD355"]
@@ -47,8 +47,8 @@
 				id: "34057A5E5102714B"
 				type: "checkmark"
 			}]
-			x: 7.25d
-			y: 10.49d
+			x: -7.74d
+			y: 12.14d
 		}
 		{
 			dependencies: ["34057A5E51D94714"]
