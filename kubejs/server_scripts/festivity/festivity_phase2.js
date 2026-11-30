@@ -194,7 +194,7 @@ function clawsArrive(server, finale) {
   // boss 11-30 22:28Z: no 'Santy Claws is here' title or intro; who he came for stays secret.
   Q.cmd(server, 'playsound minecraft:block.chain.break master @a ~ ~ ~ 1 0.5');
   Q.cmd(server, 'playsound minecraft:entity.wither.spawn master @a ~ ~ ~ 0.4 0.6');
-  Q.logEvent(server, 'Santy Claws came for ' + target.username);
+  Q.logEvent(server, 'Santy Claws came for someone');   // boss 11-30 23:21Z: no name before the grab
 }
 // 0.9.9 PERF FIX: a stale 'claws' record (Claws gone after a restart/unload) used to trigger the world-wide scan every second.
 // Now: a miss backs off 10 s, and 3 misses in a row clear the record and his hounds.
@@ -451,7 +451,7 @@ function outpostTick(server) {
     let x = Math.floor(anchor.x + Math.cos(ang) * r), z = Math.floor(anchor.z + Math.sin(ang) * r), y = surfaceY(server.overworld(), x, z);
     buildOutpost(server, x, y, z);
     p2save(server, 'outpost', { x: x, y: y, z: z, star: (x + ',' + (y + 7) + ',' + z), built: Q.nowMs(), lastRaidDay: -1 });
-    Q.announce(server, 'A crooked tower has risen in the dark: a Claws Outpost, ' + Math.round(r) + ' blocks from ' + anchor.username + '. Break its Cursed Star.', 'red');
+    Q.announce(server, 'A crooked tower has risen in the dark: a Claws Outpost, ' + Math.round(r) + ' blocks from one of you. Break its Cursed Star.', 'red');
     Q.logEvent(server, 'A Claws Outpost appeared at ' + x + ' ' + y + ' ' + z);
     Q.cmd(server, 'playsound minecraft:entity.wither.spawn master @a ~ ~ ~ 0.3 0.5');
     return;
@@ -539,7 +539,7 @@ function startEvent(server, type) {
     let ang = Math.random() * Math.PI * 2, x = Math.floor(anchor.x + Math.cos(ang) * 30), z = Math.floor(anchor.z + Math.sin(ang) * 30), y = surfaceY(server.overworld(), x, z);
     Q.cmd(server, 'setblock ' + x + ' ' + y + ' ' + z + ' minecraft:spawner{SpawnData:{entity:{id:"' + fid('minecraft:endermite') + '",Tags:["fest_minion","fest_swarm"],Lifetime:0}},MinSpawnDelay:200,MaxSpawnDelay:400,SpawnCount:4,MaxNearbyEntities:20,RequiredPlayerRange:48}');
     ev.spawner = { x: x, y: y, z: z };
-    Q.cmd(server, 'festivity story gnome_swarm @a' + ' ' + 'A Coal Spawner hums near ' + anchor.username + '. Break it before dawn.');   // big update 11-30: themed story intro (Festivity /festivity story; plain 6.5 s title for clients without it)
+    Q.cmd(server, 'festivity story gnome_swarm @a' + ' ' + 'A Coal Spawner hums near one of you. Break it before dawn.');   // boss 11-30 23:21Z: no name before the grab   // big update 11-30: themed story intro (Festivity /festivity story; plain 6.5 s title for clients without it)
   } else if (type == 'blizzard') {
     Q.cmd(server, 'weather thunder 12000');
     Q.cmd(server, 'festivity story blizzard_doubt @a' + ' ' + 'Festive deeds count for nothing until it passes. Each of you place a lantern, candle, campfire or torch (up to 3 of you) to break it, or lose 3.');   // big update 11-30: themed story intro (Festivity /festivity story; plain 6.5 s title for clients without it)
