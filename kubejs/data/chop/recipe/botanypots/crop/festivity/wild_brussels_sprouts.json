@@ -1,0 +1,31 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "botanypots"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "festivity"
+  }
+ ],
+ "bookshelf:load_conditions": [
+  {
+   "type": "bookshelf:block_exists",
+   "values": [
+    "festivity:wild_brussels_sprouts"
+   ]
+  },
+  {
+   "type": "bookshelf:item_exists",
+   "values": [
+    "festivity:wild_brussels_sprouts"
+   ]
+  }
+ ],
+ "type": "botanypots:block_derived_crop",
+ "block": "festivity:wild_brussels_sprouts",
+ "input": {
+  "item": "festivity:wild_brussels_sprouts"
+ }
+}

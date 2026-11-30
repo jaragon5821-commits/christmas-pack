@@ -1,0 +1,31 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "botanypots"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "twigs"
+  }
+ ],
+ "bookshelf:load_conditions": [
+  {
+   "type": "bookshelf:block_exists",
+   "values": [
+    "twigs:azalea_flowers"
+   ]
+  },
+  {
+   "type": "bookshelf:item_exists",
+   "values": [
+    "twigs:azalea_flowers"
+   ]
+  }
+ ],
+ "type": "botanypots:block_derived_crop",
+ "block": "twigs:azalea_flowers",
+ "input": {
+  "item": "twigs:azalea_flowers"
+ }
+}

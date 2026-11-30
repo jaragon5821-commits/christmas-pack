@@ -1,0 +1,36 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "botanypots"
+  }
+ ],
+ "bookshelf:load_conditions": [
+  {
+   "type": "bookshelf:block_exists",
+   "values": [
+    "minecraft:birch_log",
+    "minecraft:birch_sapling"
+   ]
+  },
+  {
+   "type": "bookshelf:item_exists",
+   "values": [
+    "minecraft:birch_log",
+    "minecraft:birch_sapling"
+   ]
+  }
+ ],
+ "type": "botanypots:block_derived_crop",
+ "block": "minecraft:birch_sapling",
+ "input": {
+  "item": "minecraft:birch_sapling"
+ },
+ "grow_time": 2400,
+ "drops": [
+  {
+   "type": "botanypots:loot_table",
+   "table_id": "chop:botanypots/tree/minecraft/birch_sapling"
+  }
+ ]
+}

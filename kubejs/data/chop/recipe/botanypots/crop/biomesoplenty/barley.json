@@ -1,0 +1,31 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "biomesoplenty"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "botanypots"
+  }
+ ],
+ "bookshelf:load_conditions": [
+  {
+   "type": "bookshelf:block_exists",
+   "values": [
+    "biomesoplenty:barley"
+   ]
+  },
+  {
+   "type": "bookshelf:item_exists",
+   "values": [
+    "biomesoplenty:barley"
+   ]
+  }
+ ],
+ "type": "botanypots:block_derived_crop",
+ "block": "biomesoplenty:barley",
+ "input": {
+  "item": "biomesoplenty:barley"
+ }
+}

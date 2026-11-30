@@ -1,0 +1,40 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "biomesoplenty"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "botanypots"
+  }
+ ],
+ "bookshelf:load_conditions": [
+  {
+   "type": "bookshelf:block_exists",
+   "values": [
+    "biomesoplenty:fir_log",
+    "biomesoplenty:fir_sapling"
+   ]
+  },
+  {
+   "type": "bookshelf:item_exists",
+   "values": [
+    "biomesoplenty:fir_log",
+    "biomesoplenty:fir_sapling"
+   ]
+  }
+ ],
+ "type": "botanypots:block_derived_crop",
+ "block": "biomesoplenty:fir_sapling",
+ "input": {
+  "item": "biomesoplenty:fir_sapling"
+ },
+ "grow_time": 2400,
+ "drops": [
+  {
+   "type": "botanypots:loot_table",
+   "table_id": "chop:botanypots/tree/biomesoplenty/fir_sapling"
+  }
+ ]
+}

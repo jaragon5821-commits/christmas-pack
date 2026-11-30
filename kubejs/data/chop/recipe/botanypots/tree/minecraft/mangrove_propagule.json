@@ -1,0 +1,36 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "botanypots"
+  }
+ ],
+ "bookshelf:load_conditions": [
+  {
+   "type": "bookshelf:block_exists",
+   "values": [
+    "minecraft:mangrove_log",
+    "minecraft:mangrove_propagule"
+   ]
+  },
+  {
+   "type": "bookshelf:item_exists",
+   "values": [
+    "minecraft:mangrove_log",
+    "minecraft:mangrove_propagule"
+   ]
+  }
+ ],
+ "type": "botanypots:block_derived_crop",
+ "block": "minecraft:mangrove_propagule",
+ "input": {
+  "item": "minecraft:mangrove_propagule"
+ },
+ "grow_time": 2400,
+ "drops": [
+  {
+   "type": "botanypots:loot_table",
+   "table_id": "chop:botanypots/tree/minecraft/mangrove_propagule"
+  }
+ ]
+}

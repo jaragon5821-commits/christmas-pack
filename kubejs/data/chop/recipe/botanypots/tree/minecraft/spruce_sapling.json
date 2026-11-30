@@ -1,0 +1,36 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "botanypots"
+  }
+ ],
+ "bookshelf:load_conditions": [
+  {
+   "type": "bookshelf:block_exists",
+   "values": [
+    "minecraft:spruce_log",
+    "minecraft:spruce_sapling"
+   ]
+  },
+  {
+   "type": "bookshelf:item_exists",
+   "values": [
+    "minecraft:spruce_log",
+    "minecraft:spruce_sapling"
+   ]
+  }
+ ],
+ "type": "botanypots:block_derived_crop",
+ "block": "minecraft:spruce_sapling",
+ "input": {
+  "item": "minecraft:spruce_sapling"
+ },
+ "grow_time": 2400,
+ "drops": [
+  {
+   "type": "botanypots:loot_table",
+   "table_id": "chop:botanypots/tree/minecraft/spruce_sapling"
+  }
+ ]
+}

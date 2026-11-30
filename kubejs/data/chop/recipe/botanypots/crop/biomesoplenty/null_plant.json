@@ -1,0 +1,34 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "biomesoplenty"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "botanypots"
+  }
+ ],
+ "bookshelf:load_conditions": [
+  {
+   "type": "bookshelf:block_exists",
+   "values": [
+    "biomesoplenty:null_plant"
+   ]
+  },
+  {
+   "type": "bookshelf:item_exists",
+   "values": [
+    "biomesoplenty:null_plant"
+   ]
+  }
+ ],
+ "type": "botanypots:block_derived_crop",
+ "block": "biomesoplenty:null_plant",
+ "input": {
+  "item": "biomesoplenty:null_plant"
+ },
+ "soil": {
+  "tag": "botanypots:soil/end"
+ }
+}

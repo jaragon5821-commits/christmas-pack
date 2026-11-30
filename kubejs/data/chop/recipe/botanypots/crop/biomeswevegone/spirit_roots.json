@@ -1,0 +1,31 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "biomeswevegone"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "botanypots"
+  }
+ ],
+ "bookshelf:load_conditions": [
+  {
+   "type": "bookshelf:block_exists",
+   "values": [
+    "biomeswevegone:spirit_roots"
+   ]
+  },
+  {
+   "type": "bookshelf:item_exists",
+   "values": [
+    "biomeswevegone:spirit_roots"
+   ]
+  }
+ ],
+ "type": "botanypots:block_derived_crop",
+ "block": "biomeswevegone:spirit_roots",
+ "input": {
+  "item": "biomeswevegone:spirit_roots"
+ }
+}

@@ -1,0 +1,101 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "botanypots"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "festivity"
+  }
+ ],
+ "bookshelf:load_conditions": [
+  {
+   "type": "bookshelf:block_exists",
+   "values": [
+    "festivity:vanilla_vine"
+   ]
+  },
+  {
+   "type": "bookshelf:item_exists",
+   "values": [
+    "festivity:vanilla_vine"
+   ]
+  }
+ ],
+ "type": "botanypots:block_derived_crop",
+ "block": "festivity:vanilla_vine",
+ "input": {
+  "item": "festivity:vanilla_vine"
+ },
+ "soil": {
+  "type": "bookshelf:either",
+  "fabric:type": "bookshelf:either",
+  "ingredients": [
+   {
+    "type": "bookshelf:block_tag",
+    "fabric:type": "bookshelf:block_tag",
+    "tag": "minecraft:jungle_logs"
+   },
+   {
+    "tag": "botanypots:soil/jungle_log"
+   }
+  ]
+ },
+ "display": {
+  "type": "botanypots:transitional",
+  "phases": [
+   {
+    "type": "botanypots:simple",
+    "block_state": {
+     "block": "festivity:vanilla_vine",
+     "properties": {
+      "age": "0"
+     }
+    },
+    "options": {
+     "rotation": "X_270",
+     "offset": [
+      0,
+      -0.1,
+      0
+     ]
+    }
+   },
+   {
+    "type": "botanypots:simple",
+    "block_state": {
+     "block": "festivity:vanilla_vine",
+     "properties": {
+      "age": "1"
+     }
+    },
+    "options": {
+     "rotation": "X_270",
+     "offset": [
+      0,
+      -0.1,
+      0
+     ]
+    }
+   },
+   {
+    "type": "botanypots:simple",
+    "block_state": {
+     "block": "festivity:vanilla_vine",
+     "properties": {
+      "age": "2"
+     }
+    },
+    "options": {
+     "rotation": "X_270",
+     "offset": [
+      0,
+      -0.1,
+      0
+     ]
+    }
+   }
+  ]
+ }
+}
