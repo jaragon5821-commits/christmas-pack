@@ -1,0 +1,40 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "biomeswevegone"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "botanypots"
+  }
+ ],
+ "bookshelf:load_conditions": [
+  {
+   "type": "bookshelf:block_exists",
+   "values": [
+    "biomeswevegone:cika_log",
+    "biomeswevegone:cika_sapling"
+   ]
+  },
+  {
+   "type": "bookshelf:item_exists",
+   "values": [
+    "biomeswevegone:cika_log",
+    "biomeswevegone:cika_sapling"
+   ]
+  }
+ ],
+ "type": "botanypots:block_derived_crop",
+ "block": "biomeswevegone:cika_sapling",
+ "input": {
+  "item": "biomeswevegone:cika_sapling"
+ },
+ "grow_time": 2400,
+ "drops": [
+  {
+   "type": "botanypots:loot_table",
+   "table_id": "chop:botanypots/tree/biomeswevegone/cika_sapling"
+  }
+ ]
+}

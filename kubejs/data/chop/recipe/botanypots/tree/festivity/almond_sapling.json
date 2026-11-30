@@ -1,0 +1,41 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "botanypots"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "festivity"
+  }
+ ],
+ "bookshelf:load_conditions": [
+  {
+   "type": "bookshelf:block_exists",
+   "values": [
+    "festivity:almond_log",
+    "festivity:almond_sapling"
+   ]
+  },
+  {
+   "type": "bookshelf:item_exists",
+   "values": [
+    "festivity:almond_log",
+    "festivity:almond_sapling",
+    "festivity:almonds"
+   ]
+  }
+ ],
+ "type": "botanypots:block_derived_crop",
+ "block": "festivity:almond_sapling",
+ "input": {
+  "item": "festivity:almond_sapling"
+ },
+ "grow_time": 2400,
+ "drops": [
+  {
+   "type": "botanypots:loot_table",
+   "table_id": "chop:botanypots/tree/festivity/almond_sapling"
+  }
+ ]
+}

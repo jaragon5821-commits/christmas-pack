@@ -1,0 +1,22 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "botanypots"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "festivity"
+  }
+ ],
+ "bookshelf:load_conditions": [
+  {
+   "type": "bookshelf:block_exists",
+   "values": [
+    "festivity:peppermint_crop"
+   ]
+  }
+ ],
+ "type": "botanypots:block_derived_crop",
+ "block": "festivity:peppermint_crop"
+}

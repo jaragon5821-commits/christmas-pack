@@ -1,0 +1,31 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "botanypots"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "minecolonies"
+  }
+ ],
+ "bookshelf:load_conditions": [
+  {
+   "type": "bookshelf:block_exists",
+   "values": [
+    "minecolonies:chickpea"
+   ]
+  },
+  {
+   "type": "bookshelf:item_exists",
+   "values": [
+    "minecolonies:chickpea"
+   ]
+  }
+ ],
+ "type": "botanypots:block_derived_crop",
+ "block": "minecolonies:chickpea",
+ "input": {
+  "item": "minecolonies:chickpea"
+ }
+}

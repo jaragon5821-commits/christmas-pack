@@ -1,0 +1,31 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "botanypots"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "herbalbrews"
+  }
+ ],
+ "bookshelf:load_conditions": [
+  {
+   "type": "bookshelf:block_exists",
+   "values": [
+    "herbalbrews:hibiscus"
+   ]
+  },
+  {
+   "type": "bookshelf:item_exists",
+   "values": [
+    "herbalbrews:hibiscus"
+   ]
+  }
+ ],
+ "type": "botanypots:block_derived_crop",
+ "block": "herbalbrews:hibiscus",
+ "input": {
+  "item": "herbalbrews:hibiscus"
+ }
+}

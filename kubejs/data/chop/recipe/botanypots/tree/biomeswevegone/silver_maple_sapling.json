@@ -1,0 +1,40 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "biomeswevegone"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "botanypots"
+  }
+ ],
+ "bookshelf:load_conditions": [
+  {
+   "type": "bookshelf:block_exists",
+   "values": [
+    "biomeswevegone:maple_log",
+    "biomeswevegone:silver_maple_sapling"
+   ]
+  },
+  {
+   "type": "bookshelf:item_exists",
+   "values": [
+    "biomeswevegone:maple_log",
+    "biomeswevegone:silver_maple_sapling"
+   ]
+  }
+ ],
+ "type": "botanypots:block_derived_crop",
+ "block": "biomeswevegone:silver_maple_sapling",
+ "input": {
+  "item": "biomeswevegone:silver_maple_sapling"
+ },
+ "grow_time": 2400,
+ "drops": [
+  {
+   "type": "botanypots:loot_table",
+   "table_id": "chop:botanypots/tree/biomeswevegone/silver_maple_sapling"
+  }
+ ]
+}

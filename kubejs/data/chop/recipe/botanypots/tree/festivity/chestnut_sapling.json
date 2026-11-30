@@ -1,0 +1,41 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "botanypots"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "festivity"
+  }
+ ],
+ "bookshelf:load_conditions": [
+  {
+   "type": "bookshelf:block_exists",
+   "values": [
+    "festivity:chestnut_log",
+    "festivity:chestnut_sapling"
+   ]
+  },
+  {
+   "type": "bookshelf:item_exists",
+   "values": [
+    "festivity:chestnut_log",
+    "festivity:chestnut_sapling",
+    "festivity:chestnuts"
+   ]
+  }
+ ],
+ "type": "botanypots:block_derived_crop",
+ "block": "festivity:chestnut_sapling",
+ "input": {
+  "item": "festivity:chestnut_sapling"
+ },
+ "grow_time": 2400,
+ "drops": [
+  {
+   "type": "botanypots:loot_table",
+   "table_id": "chop:botanypots/tree/festivity/chestnut_sapling"
+  }
+ ]
+}

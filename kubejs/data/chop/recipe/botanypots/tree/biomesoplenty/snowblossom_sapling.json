@@ -1,0 +1,40 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "biomesoplenty"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "botanypots"
+  }
+ ],
+ "bookshelf:load_conditions": [
+  {
+   "type": "bookshelf:block_exists",
+   "values": [
+    "biomesoplenty:snowblossom_sapling",
+    "minecraft:cherry_log"
+   ]
+  },
+  {
+   "type": "bookshelf:item_exists",
+   "values": [
+    "biomesoplenty:snowblossom_sapling",
+    "minecraft:cherry_log"
+   ]
+  }
+ ],
+ "type": "botanypots:block_derived_crop",
+ "block": "biomesoplenty:snowblossom_sapling",
+ "input": {
+  "item": "biomesoplenty:snowblossom_sapling"
+ },
+ "grow_time": 2400,
+ "drops": [
+  {
+   "type": "botanypots:loot_table",
+   "table_id": "chop:botanypots/tree/biomesoplenty/snowblossom_sapling"
+  }
+ ]
+}

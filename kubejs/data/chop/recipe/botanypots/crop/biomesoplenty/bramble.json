@@ -1,0 +1,31 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "biomesoplenty"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "botanypots"
+  }
+ ],
+ "bookshelf:load_conditions": [
+  {
+   "type": "bookshelf:block_exists",
+   "values": [
+    "biomesoplenty:bramble"
+   ]
+  },
+  {
+   "type": "bookshelf:item_exists",
+   "values": [
+    "biomesoplenty:bramble"
+   ]
+  }
+ ],
+ "type": "botanypots:block_derived_crop",
+ "block": "biomesoplenty:bramble",
+ "input": {
+  "item": "biomesoplenty:bramble"
+ }
+}

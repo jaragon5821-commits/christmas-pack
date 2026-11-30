@@ -1,0 +1,31 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "botanypots"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "minecolonies"
+  }
+ ],
+ "bookshelf:load_conditions": [
+  {
+   "type": "bookshelf:block_exists",
+   "values": [
+    "minecolonies:eggplant"
+   ]
+  },
+  {
+   "type": "bookshelf:item_exists",
+   "values": [
+    "minecolonies:eggplant"
+   ]
+  }
+ ],
+ "type": "botanypots:block_derived_crop",
+ "block": "minecolonies:eggplant",
+ "input": {
+  "item": "minecolonies:eggplant"
+ }
+}

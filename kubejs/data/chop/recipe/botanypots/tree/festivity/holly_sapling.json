@@ -1,0 +1,41 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "botanypots"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "festivity"
+  }
+ ],
+ "bookshelf:load_conditions": [
+  {
+   "type": "bookshelf:block_exists",
+   "values": [
+    "festivity:holly_sapling",
+    "minecraft:spruce_log"
+   ]
+  },
+  {
+   "type": "bookshelf:item_exists",
+   "values": [
+    "festivity:holly_berries",
+    "festivity:holly_sapling",
+    "minecraft:spruce_log"
+   ]
+  }
+ ],
+ "type": "botanypots:block_derived_crop",
+ "block": "festivity:holly_sapling",
+ "input": {
+  "item": "festivity:holly_sapling"
+ },
+ "grow_time": 2400,
+ "drops": [
+  {
+   "type": "botanypots:loot_table",
+   "table_id": "chop:botanypots/tree/festivity/holly_sapling"
+  }
+ ]
+}

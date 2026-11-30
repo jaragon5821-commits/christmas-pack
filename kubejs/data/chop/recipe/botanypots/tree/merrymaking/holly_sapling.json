@@ -1,0 +1,40 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "botanypots"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "merrymaking"
+  }
+ ],
+ "bookshelf:load_conditions": [
+  {
+   "type": "bookshelf:block_exists",
+   "values": [
+    "merrymaking:holly_sapling",
+    "minecraft:spruce_log"
+   ]
+  },
+  {
+   "type": "bookshelf:item_exists",
+   "values": [
+    "merrymaking:holly_sapling",
+    "minecraft:spruce_log"
+   ]
+  }
+ ],
+ "type": "botanypots:block_derived_crop",
+ "block": "merrymaking:holly_sapling",
+ "input": {
+  "item": "merrymaking:holly_sapling"
+ },
+ "grow_time": 2400,
+ "drops": [
+  {
+   "type": "botanypots:loot_table",
+   "table_id": "chop:botanypots/tree/merrymaking/holly_sapling"
+  }
+ ]
+}

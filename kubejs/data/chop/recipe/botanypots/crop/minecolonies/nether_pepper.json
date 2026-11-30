@@ -1,0 +1,31 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "botanypots"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "minecolonies"
+  }
+ ],
+ "bookshelf:load_conditions": [
+  {
+   "type": "bookshelf:block_exists",
+   "values": [
+    "minecolonies:nether_pepper"
+   ]
+  },
+  {
+   "type": "bookshelf:item_exists",
+   "values": [
+    "minecolonies:nether_pepper"
+   ]
+  }
+ ],
+ "type": "botanypots:block_derived_crop",
+ "block": "minecolonies:nether_pepper",
+ "input": {
+  "item": "minecolonies:nether_pepper"
+ }
+}

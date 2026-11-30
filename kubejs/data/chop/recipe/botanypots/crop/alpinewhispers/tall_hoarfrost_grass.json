@@ -1,0 +1,31 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "alpinewhispers"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "botanypots"
+  }
+ ],
+ "bookshelf:load_conditions": [
+  {
+   "type": "bookshelf:block_exists",
+   "values": [
+    "alpinewhispers:tall_hoarfrost_grass"
+   ]
+  },
+  {
+   "type": "bookshelf:item_exists",
+   "values": [
+    "alpinewhispers:tall_hoarfrost_grass"
+   ]
+  }
+ ],
+ "type": "botanypots:block_derived_crop",
+ "block": "alpinewhispers:tall_hoarfrost_grass",
+ "input": {
+  "item": "alpinewhispers:tall_hoarfrost_grass"
+ }
+}
