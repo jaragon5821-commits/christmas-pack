@@ -19,6 +19,17 @@
   "item": "biomesoplenty:toadstool"
  },
  "soil": {
-  "tag": "botanypots:soil/mushroom"
+  "type": "bookshelf:either",
+  "fabric:type": "bookshelf:either",
+  "ingredients": [
+   {
+    "type": "bookshelf:block_tag",
+    "fabric:type": "bookshelf:block_tag",
+    "tag": "minecraft:mushroom_grow_block"
+   },
+   {
+    "tag": "botanypots:soil/mushroom"
+   }
+  ]
  }
 }
