@@ -11,6 +11,7 @@
    "type": "bookshelf:item_exists",
    "values": [
     "biomesoplenty:flowering_oak_sapling",
+    "minecraft:apple",
     "minecraft:oak_log"
    ]
   }

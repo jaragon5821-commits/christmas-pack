@@ -11,6 +11,7 @@
    "type": "bookshelf:item_exists",
    "values": [
     "biomesoplenty:origin_sapling",
+    "minecraft:apple",
     "minecraft:oak_log"
    ]
   }
