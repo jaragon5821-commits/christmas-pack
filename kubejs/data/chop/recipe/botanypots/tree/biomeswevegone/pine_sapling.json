@@ -11,7 +11,8 @@
    "type": "bookshelf:item_exists",
    "values": [
     "biomeswevegone:pine_log",
-    "biomeswevegone:pine_sapling"
+    "biomeswevegone:pine_sapling",
+    "festivity:juniper_berries"
    ]
   }
  ],

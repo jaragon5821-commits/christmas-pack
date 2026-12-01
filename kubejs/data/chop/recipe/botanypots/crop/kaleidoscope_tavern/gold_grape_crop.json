@@ -5,8 +5,22 @@
    "values": [
     "kaleidoscope_tavern:gold_grape_crop"
    ]
+  },
+  {
+   "type": "bookshelf:item_exists",
+   "values": [
+    "kaleidoscope_tavern:gold_grape"
+   ]
   }
  ],
  "type": "botanypots:block_derived_crop",
- "block": "kaleidoscope_tavern:gold_grape_crop"
+ "block": "kaleidoscope_tavern:gold_grape_crop",
+ "input": {
+  "item": "kaleidoscope_tavern:gold_grape"
+ },
+ "soil": {
+  "type": "bookshelf:block_tag",
+  "fabric:type": "bookshelf:block_tag",
+  "tag": "kaleidoscope_tavern:can_grow_gold_grape"
+ }
 }

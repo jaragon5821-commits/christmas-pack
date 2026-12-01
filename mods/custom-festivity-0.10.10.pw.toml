@@ -5,4 +5,4 @@ side = "both"
 [download]
 url = "https://raw.githubusercontent.com/jaragon5821-commits/christmas-pack/test/patched-jars/festivity-0.10.10.jar"
 hash-format = "sha512"
-hash = "e242d331781c8974607965b9c5aee14afe5ca8fb697e49874b026b670436aa04d93b9bc60a406d9301e9e21cd74aa5c97a42eec8b2f05829ed1f882c86c2fbe9"
+hash = "ee442ac899e91be85c0421cc3f8ed97ab616a35769c4f673f202da4519dcc7deaf2c8994b255f0c4170043005057c689d6aead3081d4e204925415cf61c342b5"

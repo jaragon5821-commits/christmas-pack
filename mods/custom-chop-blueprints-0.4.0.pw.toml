@@ -1,8 +1,0 @@
-name = "Blueprint Board"
-filename = "chop-blueprints-0.4.0.jar"
-side = "both"
-
-[download]
-url = "https://raw.githubusercontent.com/jaragon5821-commits/christmas-pack/test/patched-jars/chop-blueprints-0.4.0.jar"
-hash-format = "sha512"
-hash = "747b67fec7992dec44749332b6b9f72bda7ba3b3355eeb7bb751caf6ea22352f8b412e29472722b610f0062844756b6e0ba3a75acd5e30234652fd26ae839e07"

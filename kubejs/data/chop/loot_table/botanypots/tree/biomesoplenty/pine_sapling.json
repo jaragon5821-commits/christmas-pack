@@ -7,6 +7,10 @@
   {
    "type": "neoforge:mod_loaded",
    "modid": "botanypots"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "festivity"
   }
  ],
  "type": "minecraft:block",
@@ -67,6 +71,31 @@
     {
      "type": "minecraft:item",
      "name": "biomesoplenty:pine_sapling"
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "conditions": [
+    {
+     "condition": "minecraft:random_chance",
+     "chance": 0.05
+    }
+   ],
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "festivity:juniper_berries",
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 1,
+        "max": 1
+       }
+      }
+     ]
     }
    ]
   }

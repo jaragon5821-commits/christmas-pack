@@ -5,8 +5,20 @@
    "values": [
     "kaleidoscope_tavern:grape_crop"
    ]
+  },
+  {
+   "type": "bookshelf:item_exists",
+   "values": [
+    "kaleidoscope_tavern:grapevine"
+   ]
   }
  ],
  "type": "botanypots:block_derived_crop",
- "block": "kaleidoscope_tavern:grape_crop"
+ "block": "kaleidoscope_tavern:grape_crop",
+ "input": {
+  "item": "kaleidoscope_tavern:grapevine"
+ },
+ "soil": {
+  "tag": "botanypots:soil/dirt"
+ }
 }
