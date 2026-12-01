@@ -45151,27 +45151,27 @@ hash = "989f3737ae4621b8ff6730bce4cbeeee756921e7e510e0c281c8a350501d98af"
 
 [[files]]
 file = "kubejs/data/moblassos/tags/entity_type/forbidden_in_aqua_lasso.json"
-hash = "d5040c13832333d00be0f81909d41d37231203746e3332b9aa108670005a6797"
+hash = "3bfabd1e600e6a05a424b97c9e04d6b5f6a2c583e14dfdc256ff882bfef5ab8d"
 
 [[files]]
 file = "kubejs/data/moblassos/tags/entity_type/forbidden_in_creative_lasso.json"
-hash = "d5040c13832333d00be0f81909d41d37231203746e3332b9aa108670005a6797"
+hash = "3bfabd1e600e6a05a424b97c9e04d6b5f6a2c583e14dfdc256ff882bfef5ab8d"
 
 [[files]]
 file = "kubejs/data/moblassos/tags/entity_type/forbidden_in_diamond_lasso.json"
-hash = "d5040c13832333d00be0f81909d41d37231203746e3332b9aa108670005a6797"
+hash = "3bfabd1e600e6a05a424b97c9e04d6b5f6a2c583e14dfdc256ff882bfef5ab8d"
 
 [[files]]
 file = "kubejs/data/moblassos/tags/entity_type/forbidden_in_emerald_lasso.json"
-hash = "d5040c13832333d00be0f81909d41d37231203746e3332b9aa108670005a6797"
+hash = "3bfabd1e600e6a05a424b97c9e04d6b5f6a2c583e14dfdc256ff882bfef5ab8d"
 
 [[files]]
 file = "kubejs/data/moblassos/tags/entity_type/forbidden_in_golden_lasso.json"
-hash = "d5040c13832333d00be0f81909d41d37231203746e3332b9aa108670005a6797"
+hash = "3bfabd1e600e6a05a424b97c9e04d6b5f6a2c583e14dfdc256ff882bfef5ab8d"
 
 [[files]]
 file = "kubejs/data/moblassos/tags/entity_type/forbidden_in_hostile_lasso.json"
-hash = "d5040c13832333d00be0f81909d41d37231203746e3332b9aa108670005a6797"
+hash = "3bfabd1e600e6a05a424b97c9e04d6b5f6a2c583e14dfdc256ff882bfef5ab8d"
 
 [[files]]
 file = "kubejs/server_scripts/000_chop_migration_ids.js"
@@ -45830,7 +45830,7 @@ metafile = true
 
 [[files]]
 file = "mods/custom-festivity-0.10.10.pw.toml"
-hash = "2425e1f74c304453be1abb1187786af024f69598b36f842677342137dfa1b7af"
+hash = "73b8aaf9499efa22477c4c17fa5d783d58821ce6d961d81590cc4680c57cf4f4"
 metafile = true
 
 [[files]]

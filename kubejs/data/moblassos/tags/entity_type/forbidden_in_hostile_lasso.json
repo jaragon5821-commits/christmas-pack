@@ -1,6 +1,7 @@
 {
  "replace": false,
  "values": [
-  {"id": "festivity:forgemaster_ghost", "required": false}
+  {"id": "festivity:forgemaster_ghost", "required": false},
+  {"id": "festivity:yule_cat", "required": false}
  ]
 }
