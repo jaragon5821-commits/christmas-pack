@@ -45776,7 +45776,7 @@ metafile = true
 
 [[files]]
 file = "mods/custom-chop-blueprints-0.4.1.pw.toml"
-hash = "f4bd9b0850c2ee314217fe49e5a0fbdcae92213760118d80a2d3d5258e00ac43"
+hash = "a59b3d2f32bd4fb092e57e021c38ccf05b418bf22bec4cf6d911af29760587f1"
 metafile = true
 
 [[files]]
@@ -45806,7 +45806,7 @@ metafile = true
 
 [[files]]
 file = "mods/custom-festivity-0.10.10.pw.toml"
-hash = "626d00e0c7d9acc53bfc2c8b436d195e5d278a1e1b0277a45f00aca33feebe70"
+hash = "be4e54ac3a821328fda86da1210ccaeaa8ae5bc41317e723344f75cac10395a0"
 metafile = true
 
 [[files]]
