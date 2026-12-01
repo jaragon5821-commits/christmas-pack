@@ -3354,7 +3354,7 @@ hash = "730b13a15e01a03825fc40477758799ed8801c783d9cf829867c43c1b08f7ad9"
 
 [[files]]
 file = "config/betterdays-common.toml"
-hash = "9d83116d2c8e4e3e4b725b199bfdf0c4a90ed835183407c865897517fb65693c"
+hash = "41d234b795adf7ddfb87d73647af6b3d9604217e22cd0caa8100c7d15e68b9b8"
 
 [[files]]
 file = "config/betterpingdisplay-client.toml"
@@ -45283,19 +45283,19 @@ hash = "84edab40cb6cf9b3b6289a4b67f3a2d33461d8d29972e845e12efc14c30d5227"
 
 [[files]]
 file = "kubejs/server_scripts/festivity/festivity_phase2.js"
-hash = "771397f0c0b7c4a8160195b23f5d5d3bf3eff155403b2fd3d31e9457c763aa7f"
+hash = "4b5b3fc9928d328a72e7cd0e05dc150227627925677442b89b644fea8f4b2495"
 
 [[files]]
 file = "kubejs/server_scripts/festivity/festivity_phase3.js"
-hash = "69edacd0332017c0f3deb01b48cb69ae6e702c0f42197f39abe604059e7fed5f"
+hash = "6a2849d80fe7c0a1a206e45fa338a950536ce845ae903ba4d73cf410d09dbe42"
 
 [[files]]
 file = "kubejs/server_scripts/festivity/festivity_phase4.js"
-hash = "b32639f37594e08b767187fa68218f0e94aef060e6f7c1299dbb9302a2c750d7"
+hash = "f5bcf6ea6fbbb5da1f26144fd09b8551df9d9e6fa7717d404f1de83b8282f3e1"
 
 [[files]]
 file = "kubejs/server_scripts/festivity/festivity_phase5.js"
-hash = "1b8b33e7b13ce114f14af42335e0ac59e9c64adbda15190f504f3692ff45488b"
+hash = "f3804d9826efd0ac30021fb93ad3123df334bcc05a8ad420c8f6e83009d4fcff"
 
 [[files]]
 file = "kubejs/server_scripts/festivity/festivity_quests.js"
