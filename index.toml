@@ -3338,7 +3338,7 @@ hash = "a1bdbd84f5af95c2de06cb8e8d05a9b34595a2f8bffc8a34590e605ac66f3eb9"
 
 [[files]]
 file = "config/bcc-common.toml"
-hash = "0833cebbbc0d2e4fa82c36a54ba065ba38612dc1c2928b8a571581f3116fae24"
+hash = "ec3b4c02b2207a0e20ec3e20258a400627564cc13bc7e58f9c3c78b3a9782480"
 
 [[files]]
 file = "config/better-advanced-tooltips-client.toml"
@@ -45150,6 +45150,30 @@ file = "kubejs/README.txt"
 hash = "989f3737ae4621b8ff6730bce4cbeeee756921e7e510e0c281c8a350501d98af"
 
 [[files]]
+file = "kubejs/data/moblassos/tags/entity_type/forbidden_in_aqua_lasso.json"
+hash = "d5040c13832333d00be0f81909d41d37231203746e3332b9aa108670005a6797"
+
+[[files]]
+file = "kubejs/data/moblassos/tags/entity_type/forbidden_in_creative_lasso.json"
+hash = "d5040c13832333d00be0f81909d41d37231203746e3332b9aa108670005a6797"
+
+[[files]]
+file = "kubejs/data/moblassos/tags/entity_type/forbidden_in_diamond_lasso.json"
+hash = "d5040c13832333d00be0f81909d41d37231203746e3332b9aa108670005a6797"
+
+[[files]]
+file = "kubejs/data/moblassos/tags/entity_type/forbidden_in_emerald_lasso.json"
+hash = "d5040c13832333d00be0f81909d41d37231203746e3332b9aa108670005a6797"
+
+[[files]]
+file = "kubejs/data/moblassos/tags/entity_type/forbidden_in_golden_lasso.json"
+hash = "d5040c13832333d00be0f81909d41d37231203746e3332b9aa108670005a6797"
+
+[[files]]
+file = "kubejs/data/moblassos/tags/entity_type/forbidden_in_hostile_lasso.json"
+hash = "d5040c13832333d00be0f81909d41d37231203746e3332b9aa108670005a6797"
+
+[[files]]
 file = "kubejs/server_scripts/000_chop_migration_ids.js"
 hash = "ef4b2a4e7b26e9ebdb91956cd32a7f3ec43c55287bad0a1a67738630fd079a65"
 
@@ -45806,7 +45830,7 @@ metafile = true
 
 [[files]]
 file = "mods/custom-festivity-0.10.10.pw.toml"
-hash = "be4e54ac3a821328fda86da1210ccaeaa8ae5bc41317e723344f75cac10395a0"
+hash = "2425e1f74c304453be1abb1187786af024f69598b36f842677342137dfa1b7af"
 metafile = true
 
 [[files]]
