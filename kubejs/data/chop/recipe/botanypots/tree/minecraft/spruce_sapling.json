@@ -11,6 +11,7 @@
    "type": "bookshelf:item_exists",
    "values": [
     "festivity:juniper_berries",
+    "merrymaking:tiny_spruce",
     "minecraft:spruce_log",
     "minecraft:spruce_sapling"
    ]

@@ -1,0 +1,104 @@
+{
+ "type": "minecraft:block",
+ "pools": [
+  {
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "type": "minecraft:alternatives",
+     "children": [
+      {
+       "type": "minecraft:item",
+       "conditions": [
+        {
+         "chance": 0.15,
+         "condition": "minecraft:random_chance"
+        }
+       ],
+       "name": "minecraft:tall_grass"
+      },
+      {
+       "type": "minecraft:item",
+       "conditions": [
+        {
+         "chance": 0.3,
+         "condition": "minecraft:random_chance"
+        }
+       ],
+       "name": "minecraft:wheat_seeds"
+      },
+      {
+       "type": "minecraft:item",
+       "name": "minecraft:short_grass"
+      }
+     ]
+    }
+   ],
+   "rolls": 1.0
+  },
+  {
+   "rolls": 1,
+   "conditions": [
+    {
+     "condition": "minecraft:random_chance",
+     "chance": 0.01
+    }
+   ],
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "minecolonies:bell_pepper"
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecolonies:butternut_squash"
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecolonies:chickpea"
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecolonies:corn"
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecolonies:durum"
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecolonies:eggplant"
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecolonies:garlic"
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecolonies:mint"
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecolonies:nether_pepper"
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecolonies:onion"
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecolonies:peas"
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecolonies:soybean"
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecolonies:tomato"
+    }
+   ]
+  }
+ ],
+ "random_sequence": "botanypots:crops/grass"
+}

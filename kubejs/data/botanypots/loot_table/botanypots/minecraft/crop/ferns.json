@@ -1,0 +1,60 @@
+{
+ "type": "minecraft:block",
+ "pools": [
+  {
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "type": "minecraft:alternatives",
+     "children": [
+      {
+       "type": "minecraft:item",
+       "conditions": [
+        {
+         "chance": 0.15,
+         "condition": "minecraft:random_chance"
+        }
+       ],
+       "name": "minecraft:large_fern"
+      },
+      {
+       "type": "minecraft:item",
+       "conditions": [
+        {
+         "chance": 0.3,
+         "condition": "minecraft:random_chance"
+        }
+       ],
+       "name": "minecraft:wheat_seeds"
+      },
+      {
+       "type": "minecraft:item",
+       "name": "minecraft:fern"
+      }
+     ]
+    }
+   ],
+   "rolls": 1.0
+  },
+  {
+   "rolls": 1,
+   "conditions": [
+    {
+     "condition": "minecraft:random_chance",
+     "chance": 0.01
+    }
+   ],
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "minecolonies:cabbage"
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecolonies:soybean"
+    }
+   ]
+  }
+ ],
+ "random_sequence": "botanypots:crops/ferns"
+}

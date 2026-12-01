@@ -43314,6 +43314,18 @@ file = "kubejs/config/web_server.json"
 hash = "b866f0010b304fea7489bf8a8e7b2b8ee5b6ae4666b7f294ed74c745b600a44f"
 
 [[files]]
+file = "kubejs/data/botanypots/loot_table/botanypots/minecraft/crop/ferns.json"
+hash = "ecde2e17941d42f2121da373176b08385aca1b417dbcb43f699d1e00ab21e505"
+
+[[files]]
+file = "kubejs/data/botanypots/loot_table/botanypots/minecraft/crop/grass.json"
+hash = "b690e61f1bf6657af52cc8958150112d0ee5354c3b0d02155ad99b0ca6ac4ffc"
+
+[[files]]
+file = "kubejs/data/botanypots/loot_table/botanypots/minecraft/crop/seagrass.json"
+hash = "19c845075ac8c0f253d82f83c11bfc1533c6db255a10760dc2fc64e8e3d7f7fd"
+
+[[files]]
 file = "kubejs/data/chop/loot_table/botanypots/tree/alpinewhispers/arolla_pine_sapling.json"
 hash = "a4e8100e26be7fc1164d7cde80b64478b3bb1868d6a85014e3fffdee6471799d"
 
@@ -43335,7 +43347,7 @@ hash = "3fc7183eaa8607cb1ae72193222fe05b600f4533990635d3c13364b628997ef2"
 
 [[files]]
 file = "kubejs/data/chop/loot_table/botanypots/tree/biomesoplenty/flowering_oak_sapling.json"
-hash = "fea20e69eae00aa0e19752e4ec047257d3b9bac189d057fbacb5df862b77b4bf"
+hash = "5e2981b4e97b783c8e4771eb52420c1a5d5c67f98be000a8cd905f2e528cb8ca"
 
 [[files]]
 file = "kubejs/data/chop/loot_table/botanypots/tree/biomesoplenty/hellbark_sapling.json"
@@ -43359,7 +43371,7 @@ hash = "ca841290de2d1dc4568b50c0f1e90848ccc650cb60970cf13b14c87169b0a74a"
 
 [[files]]
 file = "kubejs/data/chop/loot_table/botanypots/tree/biomesoplenty/origin_sapling.json"
-hash = "deef0507417f491e2ee6405a20208e41cb4f8dc72bc3806995cb68ff035e3075"
+hash = "eb51801ff88fcdbc0632072a553f57b42e48c005b35697bfac7e82454f12e60f"
 
 [[files]]
 file = "kubejs/data/chop/loot_table/botanypots/tree/biomesoplenty/palm_sapling.json"
@@ -43639,7 +43651,7 @@ hash = "69c4430f6fd6f2293fb10cb2104911cd835e33ea668b601d6be95700c8e36c8b"
 
 [[files]]
 file = "kubejs/data/chop/loot_table/botanypots/tree/minecraft/spruce_sapling.json"
-hash = "2395ab6bac9c94c1a973f02143863de44f427634c5e9e478a77f0be9d11aaa8b"
+hash = "b68ea93fb21df41481001b7fb31f5ac1bddbaefb017cf5f35119087c589a4ddc"
 
 [[files]]
 file = "kubejs/data/chop/recipe/botanypots/crop/alpinewhispers/christmas_rose.json"
@@ -44175,7 +44187,7 @@ hash = "3b1cb5bcfed8aaab3cd9de7b33757b8268e81555e12a3f29c11e4dcf6acf862c"
 
 [[files]]
 file = "kubejs/data/chop/recipe/botanypots/tree/biomesoplenty/flowering_oak_sapling.json"
-hash = "542c71dd1310c7159ef3640808d7e32d946c931e0b13fb61a10c556210865bbc"
+hash = "3bd00daa0df92d43ced8b2075d2c8f7e2efe7f1de99b880dc44e7d15c6368266"
 
 [[files]]
 file = "kubejs/data/chop/recipe/botanypots/tree/biomesoplenty/hellbark_sapling.json"
@@ -44199,7 +44211,7 @@ hash = "b44cf016752e22f1bb3f92d12a78e0e3df200e1f13d669bb8f40910135e23b0e"
 
 [[files]]
 file = "kubejs/data/chop/recipe/botanypots/tree/biomesoplenty/origin_sapling.json"
-hash = "5794a3807dd07f4f6ecf873f19524eb95ab87fe38061a81d15214d470a2345a4"
+hash = "11fea3ea19277dabc684315e051c906d8ba2e4edc616a211f017c58023b40b9b"
 
 [[files]]
 file = "kubejs/data/chop/recipe/botanypots/tree/biomesoplenty/palm_sapling.json"
@@ -44479,7 +44491,7 @@ hash = "ea506c68ceb70b414118acd04ca31c424ffe1d439fbd04ba76d023e5ab460b88"
 
 [[files]]
 file = "kubejs/data/chop/recipe/botanypots/tree/minecraft/spruce_sapling.json"
-hash = "b93a8298f65f596fe7bbd3ccaf6f57775260cc3bfa3f739cf9e08a40d5d2a197"
+hash = "f638cd137ff3f4ecbee2e8d0e50c149a3445eb7e252c0b7ec02c2233f67a4452"
 
 [[files]]
 file = "kubejs/data/chop/recipe/kitchen/candy_cane.json"
