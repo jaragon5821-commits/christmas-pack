@@ -3338,7 +3338,7 @@ hash = "a1bdbd84f5af95c2de06cb8e8d05a9b34595a2f8bffc8a34590e605ac66f3eb9"
 
 [[files]]
 file = "config/bcc-common.toml"
-hash = "680ac3ee9d91075e1f0660a7b3464b4d1a1c4c4f50bfda9a37d96ca44cfdf491"
+hash = "5224412c15ba59f2527fb9c783a84dcb9691fa53d7789efabafb53fae65d12fa"
 
 [[files]]
 file = "config/better-advanced-tooltips-client.toml"
@@ -3726,31 +3726,31 @@ hash = "a4fc6431f17e34939da9e0291a1b5166a5d7e36d69c94bb937a279e22e613c48"
 
 [[files]]
 file = "config/chopblueprints/schematics/alpine_chalet.litematic"
-hash = "fbf778f9d031c8a31c228ec4053b69dccabe193038d68251b7d8bc3d1b165b21"
+hash = "641351b43cdb0970d344dd6ca83cb7f7d737e0f73b38d0174dc781e14114af22"
 
 [[files]]
 file = "config/chopblueprints/schematics/arch_gate.litematic"
-hash = "70ce695acc717f10f816d16a2c6f42259b229d99b5a8c2c2949f47af51c29cb1"
+hash = "453160a49cf1ec96f9b1a44b49037518f8c175b77a4ba442500b88e0900907e8"
 
 [[files]]
 file = "config/chopblueprints/schematics/bakery.litematic"
-hash = "733e6a1581c9a232547598f3997e8a3c0dd346561de4cd6159d4d29ee34178c3"
+hash = "f204e5eff39257d131847a74e989f329c2533459578364270ff4e69af87393fe"
 
 [[files]]
 file = "config/chopblueprints/schematics/family_house.litematic"
-hash = "92d1428b0ab497b85c2dc672fd872de9c8f731627523019c0aecdf952e2f9da6"
+hash = "7b002a795ee54066bc0e67f683aef45db92472f7ee1ea43ca4ed1276250fca96"
 
 [[files]]
 file = "config/chopblueprints/schematics/fishermans_cottage.litematic"
-hash = "325e16cd8aa2aeb5c5f27bc1fe267424222dcd5aff75f3a33d9d830ac3687a71"
+hash = "e5f87d1c22ef099bcf04f938c0686fed476531c147c7e79127200c6f76872619"
 
 [[files]]
 file = "config/chopblueprints/schematics/gazebo.litematic"
-hash = "a695acb1da9b03b7a08d2d79cb2fb9e30f482779fc87d7c0f0fb3a82d013b1af"
+hash = "6973ae8c0f1fb28920bc2058961df76cc4846099a756299a218838922f17860b"
 
 [[files]]
 file = "config/chopblueprints/schematics/general_store.litematic"
-hash = "28942e6c2192e28aa3ed5db30a82c0d59ee7ef4bcf16371888f3f9bbf7b25b89"
+hash = "010951878b52079b6193108e245c7bf008f23c83d327e589dea2079869edf2cf"
 
 [[files]]
 file = "config/chopblueprints/schematics/lamp_post.litematic"
@@ -3758,11 +3758,11 @@ hash = "eda12240fb315f55ae39f73bb14f09462ef11aad70c3d6ad914557b037a6eed4"
 
 [[files]]
 file = "config/chopblueprints/schematics/market_stall_green.litematic"
-hash = "d355fa56efd1dc7f23f9b9209e5824e0383ddf1af4e26d4f45b377f8a50b5bbc"
+hash = "c2b9a75671e64bcb07d353c277754c0cdc4a6d775810f01350f4decf242addd6"
 
 [[files]]
 file = "config/chopblueprints/schematics/market_stall_red.litematic"
-hash = "dd3b19662c97fb6e9443102d031e6dbaac2769e03799dcbd2fe1232dae8cd637"
+hash = "07620ef30055e52170b3bbfef53cabc42f1e3562e54ed75d7200fe44b640c5fa"
 
 [[files]]
 file = "config/chopblueprints/schematics/park_bench.litematic"
@@ -3770,31 +3770,31 @@ hash = "6cbaa934d79fbf9f721383eabd96daf11ea8a1cfbae11c13872c8dbdf2fb64f8"
 
 [[files]]
 file = "config/chopblueprints/schematics/smithy.litematic"
-hash = "663557bec58d0e283f4836786d2b10f03c98b1cdcb03561d5f7e1d4974590188"
+hash = "9e3657bf4281f0de9d418028c79582583192f0acea667e91a782a90a9383d68e"
 
 [[files]]
 file = "config/chopblueprints/schematics/snowy_cabin.litematic"
-hash = "553a00c7c8e1b96ba726c11aaa1f6dd776cce829d05716895c5ec2c19166dc91"
+hash = "7e577580f63bb41ec1c41c44a19813568cb86b959144522486b048befa0ab0c8"
 
 [[files]]
 file = "config/chopblueprints/schematics/starter_cottage.litematic"
-hash = "ff815f958701c362c6fbfeb20d55a4d5f15a2797125e504ee7088779ae3c4c25"
+hash = "85bb709a4058e7472ddda18923dd45953627152fa7b7e28df0e333f8b04cca55"
 
 [[files]]
 file = "config/chopblueprints/schematics/stone_manor.litematic"
-hash = "44978f8d609bad0d6e86dce943aaa67fcae671d37a638450dee8ef9255e82cca"
+hash = "064f7f9458861ccc07cb71723bc7395afae0f999e321f16280f202767a1b4bcf"
 
 [[files]]
 file = "config/chopblueprints/schematics/tavern_inn.litematic"
-hash = "60b8d465a8745d36bb582f183c3d4dfc5e19f9d4296a3419456da46809196f58"
+hash = "c7c87082c59fb024639f1e3cc86e9b40d8b4d1bb93eb103d259aa3610b19848e"
 
 [[files]]
 file = "config/chopblueprints/schematics/town_well.litematic"
-hash = "efc99477980910e810c60dc9b0024c22be75a51962104daf85693715688fbc64"
+hash = "adb33b5975761bfa9d14e99549d42ec374c5867da5f46867964e268b67968134"
 
 [[files]]
 file = "config/chopblueprints/schematics/tree_plaza.litematic"
-hash = "aeed332a9b907ed428cbfd60176467f7e0ca5b27015d591b2617cc5cb55d66f9"
+hash = "34c697db213d680a137a872a35fcd696ca7bd8ce5acb06a67c30c1dfaaf4c598"
 
 [[files]]
 file = "config/chopcolonylooks-common.toml"
@@ -45757,18 +45757,18 @@ hash = "04b07ed6f35ae628423d13b4c68e5ebeead36a119a001fa85b53899ab71cd0eb"
 metafile = true
 
 [[files]]
-file = "mods/custom-chop-autopilot-1.3.4-chop.77a.pw.toml"
-hash = "c83e8a135d19885bc6cbd759767123c0801d52bc0691febaad5bcf95fe2bbe3a"
+file = "mods/custom-chop-autopilot-1.3.4-chop.78-big4.pw.toml"
+hash = "0f3d859fea420bf362a9d9061853492245ac46b0936420282a2b1d8db48107e2"
 metafile = true
 
 [[files]]
-file = "mods/custom-shopfront-0.3.0.pw.toml"
-hash = "9beca713d0e510b5738ec0ee1599c64b02afbed6d4d61079c7befbe4445503ba"
+file = "mods/custom-shopfront-0.4.1.pw.toml"
+hash = "207524b7b55d0eb0690719a18cb89c4fd3b3cb84da830d8311cdf0d5f42fd91f"
 metafile = true
 
 [[files]]
-file = "mods/custom-chop-blueprints-0.3.4b.pw.toml"
-hash = "a306af4abf5c2da6bab6bc12d4e8c7d8d84b00d883637bd3af800de4f660641b"
+file = "mods/custom-chop-blueprints-0.4.0.pw.toml"
+hash = "7e09cf51e0492478ac982cc6be1a850f259dc5f7c407fe27c5fd344135ef3430"
 metafile = true
 
 [[files]]
@@ -45798,7 +45798,7 @@ metafile = true
 
 [[files]]
 file = "mods/custom-festivity-0.10.10.pw.toml"
-hash = "b79312dd0d1ca45779677e3e8f97adbb1a6352f12871a5b639c2a365c70d7eae"
+hash = "3c49444cd585c029a339c1964997fb912cedbbef98c55d8200429c89f7ed9735"
 metafile = true
 
 [[files]]
@@ -45808,7 +45808,7 @@ metafile = true
 
 [[files]]
 file = "mods/custom-hearthkin-1.0.0.pw.toml"
-hash = "6d80ba357ccb78ae80b79406679d3967d774f2ea01849512c518523fc7ae3007"
+hash = "f628c980666e4f233a00b3fedf7150826239883b8bb39e896d2f35f30cd2db7d"
 metafile = true
 
 [[files]]
@@ -47065,7 +47065,7 @@ hash = "926fdd998c999b6f041c0de3c934b36d51d1a7f89ebd46608ebc66e46dd70e3f"
 
 [[files]]
 file = "config/openloader/packs/38_Chops_Hearthkin_Quests_v1.zip"
-hash = "4fc4a524052c5a538e4b594ea10f871f8ded10c5d1e47572383bdcc051982dbb"
+hash = "fcf8a341a1a61978c6e2e018f4070b86a65d8ff36ecf1e781af6a1e121ac059a"
 
 [[files]]
 file = "kubejs/assets/chopxmas/guides/chopxmas/handbook/start/flying.md"
@@ -47078,8 +47078,320 @@ metafile = true
 
 [[files]]
 file = "config/chopblueprints/schematics/schoolhouse.litematic"
-hash = "41672a92d9fd7faed1c0e8d35682defa2bb5582fb60d634766d5ba6113a071ae"
+hash = "d3ef221d41f6386351833a26c4af71991e68ee96bd3685023653d87edacb3962"
 
 [[files]]
 file = "config/chopblueprints/previews/schoolhouse.png"
 hash = "6eb28141139e5ff68292f25e96462b8e6a72cbbf9545b11922d369979869f58d"
+
+[[files]]
+file = "config/chopblueprints/schematics/angel_statue.litematic"
+hash = "e2feb19f291022d50e479cd6fc0659168f98740cca1036d1882e504955e2d98c"
+
+[[files]]
+file = "config/chopblueprints/schematics/animal_rehab.litematic"
+hash = "eadeb22e67869f9f6c40ace1f7ab444ff23a1f3c15dea82a1a677117528970a4"
+
+[[files]]
+file = "config/chopblueprints/schematics/apothecary.litematic"
+hash = "2901820c5c40125c2eb4c950d21b78b7b5df7bf7f9e5d4ed2a458f8dfb12fce7"
+
+[[files]]
+file = "config/chopblueprints/schematics/clock_tower.litematic"
+hash = "1d596e2771e605fe94a37bafb99386648259221c8a977c19209976b055baed7a"
+
+[[files]]
+file = "config/chopblueprints/schematics/country_schoolhouse.litematic"
+hash = "d29d7fcb9e90909e8862f4c50774ae6ad4a3d1bd8577085f3b9227e028556389"
+
+[[files]]
+file = "config/chopblueprints/schematics/enchanter_library.litematic"
+hash = "6b24a171db8826e87ef7020c1e75d3a4ccdc490e1716d0ed6b0d55ad9eaf5d51"
+
+[[files]]
+file = "config/chopblueprints/schematics/fa_barn.litematic"
+hash = "16389cdbb1bb1de5b6fe434f0826d1ef1808e5f7ca8e1fe849a24e9b576c494c"
+
+[[files]]
+file = "config/chopblueprints/schematics/fa_barn2.litematic"
+hash = "360c9fb31b52c9fb3411c83e7f8a611d627a4263004b5362137902a71f0bc2df"
+
+[[files]]
+file = "config/chopblueprints/schematics/fa_coop.litematic"
+hash = "6f5c5528c2b6eb3e14f8601e28037586db56801a991f0a7880c2a9bb06e2a0be"
+
+[[files]]
+file = "config/chopblueprints/schematics/fa_coop2.litematic"
+hash = "6708b473ff26f16b5280a27f2346043ec98e2fe43c27c94f0e8ea3e2fab4f0e7"
+
+[[files]]
+file = "config/chopblueprints/schematics/fa_farmhouse.litematic"
+hash = "d8671dc0da60aeb319214b48abe2e197b715bce2345297fadc0b577af08df1e5"
+
+[[files]]
+file = "config/chopblueprints/schematics/fa_farmhouse2.litematic"
+hash = "0107dddd6e45bbe09efc8ff1f2521c626ce55711e0ad64fe6e8030b6749da0ce"
+
+[[files]]
+file = "config/chopblueprints/schematics/fa_stable_pen.litematic"
+hash = "311c6a539ee7ce9e4ca499e082c3449b5189bc9b586e0d9241ec4c825e454b1f"
+
+[[files]]
+file = "config/chopblueprints/schematics/fa_stable_pen2.litematic"
+hash = "cf158cfd49da6e5b2941afa681a7bcaf435d5a0eddab4ecba835e872304ea997"
+
+[[files]]
+file = "config/chopblueprints/schematics/family_home.litematic"
+hash = "78d7b29e4f7d6ae4371c2530cf705da405f9b611ad44fff9f8bbabf54b0e098b"
+
+[[files]]
+file = "config/chopblueprints/schematics/fb_crop_field.litematic"
+hash = "f01ef402666fb71f1c0f1d5e061f2e558a9bfb219d3828d8dce821d3e6f94cdd"
+
+[[files]]
+file = "config/chopblueprints/schematics/fb_crop_field2.litematic"
+hash = "a7f4a7a09a3b33d6ce63bcda305d2a354e9e8a9e0ac6c1d66c864e90345c86ea"
+
+[[files]]
+file = "config/chopblueprints/schematics/fb_greenhouse.litematic"
+hash = "a90a76241b75561b76ee9d1aedbe3d35c83dff97c32b474bb055a1f2d8a74a33"
+
+[[files]]
+file = "config/chopblueprints/schematics/fb_greenhouse2.litematic"
+hash = "e411619d05d8de422d06767967376301c5f290dc1626a0e6586e3c3a40f0a854"
+
+[[files]]
+file = "config/chopblueprints/schematics/fb_kitchen_garden.litematic"
+hash = "1524bcc974b524aba7ca5b1460769eeaf283a35f9fa68f33c38cb3ca41b1da80"
+
+[[files]]
+file = "config/chopblueprints/schematics/fb_kitchen_garden2.litematic"
+hash = "d2d0e80286076eb2dfc04054baeed03bc50c8bfb90a048193baa6175d9a5fa97"
+
+[[files]]
+file = "config/chopblueprints/schematics/fb_orchard.litematic"
+hash = "1bb0713f3b5ebdfa4f99e8f711a7eb53d18fa733e1b91afc4ab1a8fdbbcda3f0"
+
+[[files]]
+file = "config/chopblueprints/schematics/fb_orchard2.litematic"
+hash = "9afae0c35158964a14925820b2227fa5366006f919d994d3d71f0b39bddead1f"
+
+[[files]]
+file = "config/chopblueprints/schematics/fc_beehive_yard.litematic"
+hash = "07119c1010bce41ca5bec0b66503c556d05e816d806d2a7a43a4a0f7341045fd"
+
+[[files]]
+file = "config/chopblueprints/schematics/fc_beehive_yard2.litematic"
+hash = "e1fb9066872f48096e5d8820fb5b7ec87f4d3a5af4cdae1daf80f982eba6a972"
+
+[[files]]
+file = "config/chopblueprints/schematics/fc_mushroom_cellar.litematic"
+hash = "bfb22cc9b8c444306f8f0a7a9d16a93969fa6e04564011d4ece98c9e192de8ac"
+
+[[files]]
+file = "config/chopblueprints/schematics/fc_mushroom_cellar2.litematic"
+hash = "3dc9a15d2e4655b8b680e8f1ffd690ce5973b9d83ecbfe81786ce232479e355e"
+
+[[files]]
+file = "config/chopblueprints/schematics/fc_root_cellar.litematic"
+hash = "0952e395ad7bbb8137710202bed9cd33fbcde10fab1f05cf8c3ae2f14a415031"
+
+[[files]]
+file = "config/chopblueprints/schematics/fc_root_cellar2.litematic"
+hash = "5bfb7c23474dc4dd1b566e592a85fcdeea95f512033352a5bdd87864073b7e07"
+
+[[files]]
+file = "config/chopblueprints/schematics/fc_silo_granary.litematic"
+hash = "b70ac6eb6c7c8b54ba930c2a633345e65038f4d092a5911667f2e8062f24f9ee"
+
+[[files]]
+file = "config/chopblueprints/schematics/fc_silo_granary2.litematic"
+hash = "4669a8918c37889143ba6f2d5843bc409f2b34f3ad7cf74f1af84c3e60b08cf3"
+
+[[files]]
+file = "config/chopblueprints/schematics/flyers_roost.litematic"
+hash = "6c37f9202cea12f08449995c92b90d998d1172a85879079850adacbf59db5ab4"
+
+[[files]]
+file = "config/chopblueprints/schematics/garden_arbour.litematic"
+hash = "5aec727b5d0bca226cc2e3760bd8afd112af045a55f96f89d261706b4b21823f"
+
+[[files]]
+file = "config/chopblueprints/schematics/hillside_burrow.litematic"
+hash = "de77b5e7d53aad5aa446b80ec7c43eebfa94f0f8308a736055377c67e7d10a55"
+
+[[files]]
+file = "config/chopblueprints/schematics/knight_statue.litematic"
+hash = "bb7ea536c08de8ea969a7b5dcfdc7197504d130a256d7dcf7d3a83f3d21ac23a"
+
+[[files]]
+file = "config/chopblueprints/schematics/lamp_sign_set.litematic"
+hash = "41fc3601b6debc99cbbfabd0892a6cecc11bc6fe229f676b341fefc3a6ef6819"
+
+[[files]]
+file = "config/chopblueprints/schematics/lighthouse.litematic"
+hash = "57ebdbb9a5bb7f89a82043e31cc24b1ff07d56f7f678c82072ce5f3b74ddf0ad"
+
+[[files]]
+file = "config/chopblueprints/schematics/mage_spire.litematic"
+hash = "0020964664903e04fc9048131b099768ab77f21ae82dddae31f20941738cfa1e"
+
+[[files]]
+file = "config/chopblueprints/schematics/market_stalls.litematic"
+hash = "a4dd6fe08383d946438ba0ddb1ee14a9defac1c5e9d6ecc15f75984d703010aa"
+
+[[files]]
+file = "config/chopblueprints/schematics/medium_house.litematic"
+hash = "efa886a909563dc0811c764d2f784947e14ed18e37519c1c05fa1c05e2195408"
+
+[[files]]
+file = "config/chopblueprints/schematics/mushroom_cottage.litematic"
+hash = "f37897e92e543e3b8adbe702d2516a868901307625157d384cd856eaadd63e3c"
+
+[[files]]
+file = "config/chopblueprints/schematics/sb_supply1.litematic"
+hash = "cc87f41c4ea24a1cc69eb34a4a870b5b029546d97bf3d91898f111ee98193924"
+
+[[files]]
+file = "config/chopblueprints/schematics/sb_supply2.litematic"
+hash = "a041c0e6a2ec83b9a6b18b10af01dc67d9c8ebf2dee5615c757d947877c133ca"
+
+[[files]]
+file = "config/chopblueprints/schematics/sb_supply3.litematic"
+hash = "78e7b528420b454a06aedc1694867a37dfb29f93a9b9722a7243e8d0e3f9698d"
+
+[[files]]
+file = "config/chopblueprints/schematics/schoolhouse_v3.litematic"
+hash = "73734a6b4997c82fb8de05e9890605b572a25fd1272a45693b2e8a1c38ad7f28"
+
+[[files]]
+file = "config/chopblueprints/schematics/sg_store1.litematic"
+hash = "eabf9b22d9d781d065cb5b1f0b8a173e0e339cafccdc20c91247a5d2be9853df"
+
+[[files]]
+file = "config/chopblueprints/schematics/sg_store2.litematic"
+hash = "1d15f10e98f6451bba2d67b3e34cd9f24e5adc8d77d01c798430cf22cfef5b80"
+
+[[files]]
+file = "config/chopblueprints/schematics/sg_store3.litematic"
+hash = "c100f1db4fd3876f902b12138b503e0853acd2298d8ecfb50ae59b3b9ed1d825"
+
+[[files]]
+file = "config/chopblueprints/schematics/small_cottage.litematic"
+hash = "397835643e88f65cb5e9bcea2194170c2fb5459298b0a03e543303177d4ed2a3"
+
+[[files]]
+file = "config/chopblueprints/schematics/sr_restaurant1.litematic"
+hash = "840fdf7b07b133dda59ecab88c92e81bc1c2f24f9350353078316673b24c8364"
+
+[[files]]
+file = "config/chopblueprints/schematics/sr_restaurant2.litematic"
+hash = "bea52bb0b3a43a1e501a52b51ed49bd0adc1d883bce2ab6007a71f0d54b45814"
+
+[[files]]
+file = "config/chopblueprints/schematics/sr_restaurant3.litematic"
+hash = "4fc2edf335ac9257536bc4e74a447dd6318308b86884206d94f6bc385324e84f"
+
+[[files]]
+file = "config/chopblueprints/schematics/starter_hut.litematic"
+hash = "efb635143bf40fec1b7ca9ff50c17773d3df98f21d04a182634acb1fbfe71a92"
+
+[[files]]
+file = "config/chopblueprints/schematics/stone_watchtower.litematic"
+hash = "1bfbed1db5a4583dd636926ecf0ef25a1a9288421fa0d1700f75838243fbc5b8"
+
+[[files]]
+file = "config/chopblueprints/schematics/tiered_fountain.litematic"
+hash = "a3ea0b7c6c484dddea7f486aff2bf4f8c82cedf905352aa15c128c208c89ef8f"
+
+[[files]]
+file = "config/chopblueprints/schematics/townhouse.litematic"
+hash = "a938d4c9180afbb3ab07cd25aefabe18a456e38adeacb9a44ecf610592e79eb2"
+
+[[files]]
+file = "config/chopblueprints/schematics/toy_workshop.litematic"
+hash = "1f46877da50d11fdb9ae971bd2bd507d81143c9fe45a58b5117a1fc39bc3e3e4"
+
+[[files]]
+file = "config/chopblueprints/schematics/treehouse.litematic"
+hash = "54d10110b2202c49116922e88ea529bf93db502e26300549a1da8ccff65dd723"
+
+[[files]]
+file = "config/chopblueprints/schematics/village_stone_school.litematic"
+hash = "8af8e6e0cb3991500ee26bf54547303c4ea6cdbd715aefa70cc890bb5e4d2140"
+
+[[files]]
+file = "config/chopblueprints/schematics/villager_armorer.litematic"
+hash = "8769d6d43b2df4f2bfc025697ab1f9c526c93cd7bdf4e9e909ddde4500668192"
+
+[[files]]
+file = "config/chopblueprints/schematics/villager_butcher.litematic"
+hash = "e5d2c9b3a6cab54aa25c5e717e4067bb83e4263cb30d22e7cd0c8064b69610f4"
+
+[[files]]
+file = "config/chopblueprints/schematics/villager_cartographer.litematic"
+hash = "8f1407f18a1174691b1997ae0770bbc4bffc35e08477d465ea03214a356781fc"
+
+[[files]]
+file = "config/chopblueprints/schematics/villager_cleric.litematic"
+hash = "4bbe2c75afda210aa75ad28805484322587a1f0aacf3c38983e00d178861b9c8"
+
+[[files]]
+file = "config/chopblueprints/schematics/villager_farmer.litematic"
+hash = "59bf94ce75ea81cc1660cbe5fc3c1edf3b4d334f945d9adccc1743166c77edf8"
+
+[[files]]
+file = "config/chopblueprints/schematics/villager_fisherman.litematic"
+hash = "b26c4afb59f53f884b9ef52a099a4757e93b4bb7e746c83d92992d510d96449e"
+
+[[files]]
+file = "config/chopblueprints/schematics/villager_fletcher.litematic"
+hash = "60f4a1d16d902ecca920b98f58dee7e0e040b64012e1f737a28186791f807abd"
+
+[[files]]
+file = "config/chopblueprints/schematics/villager_leatherworker.litematic"
+hash = "98cbff4a2eceb1796ad76395a00d354a6be13792616a630b7ae3c37ec3d16179"
+
+[[files]]
+file = "config/chopblueprints/schematics/villager_librarian.litematic"
+hash = "b3d9d87cb0363662f14f5da30cd13950740c3562edf035d748e2f6eea25fbda8"
+
+[[files]]
+file = "config/chopblueprints/schematics/villager_mason.litematic"
+hash = "6ba66ad2115feb25e4b7b0ca479d5b10dfe6645cf1f19ccf208c85ef4befa07a"
+
+[[files]]
+file = "config/chopblueprints/schematics/villager_nitwit_a.litematic"
+hash = "27915f633f300f7374fde3c3093f042d4e77d68bb31d76b56f46f31143ffcd3d"
+
+[[files]]
+file = "config/chopblueprints/schematics/villager_nitwit_b.litematic"
+hash = "bc9d386bdd0b31f9b4fd031c23b2efcadf9ecf8eb1b6c0c80426a3a3864eb9c9"
+
+[[files]]
+file = "config/chopblueprints/schematics/villager_nitwit_c.litematic"
+hash = "6f892a5b3e529f784f9dd91b1f0b991ce960e2b52da7d42b576b81f46aeeca4b"
+
+[[files]]
+file = "config/chopblueprints/schematics/villager_shepherd.litematic"
+hash = "0a0a9bf5a44a68a4510e13fad298d92018f431391c0d6226e9d5f96b5910d08a"
+
+[[files]]
+file = "config/chopblueprints/schematics/villager_toolsmith.litematic"
+hash = "b8ab2fdd1463908ca4e79358f4806e71e53b5bbf4c5d5eb6b47d17b188d375b8"
+
+[[files]]
+file = "config/chopblueprints/schematics/villager_weaponsmith.litematic"
+hash = "322480c2acf9957c4155d8e4b5845cbeb372f6556c1ee02c1828ff2d1a73967c"
+
+[[files]]
+file = "config/chopblueprints/schematics/windmill.litematic"
+hash = "ae7d5beefda9e483d078881fb0b2cd35ad13148d4bdf415c0b304fd7a57ad76f"
+
+[[files]]
+file = "config/chopblueprints/schematics/wishing_well.litematic"
+hash = "aab8b1b93e5a5b4d2d51865340626c427bf0591fa03929bf2d1c34bfd686123d"
+
+[[files]]
+file = "config/chopblueprints/schematics/wizard_tower.litematic"
+hash = "5ac2f5681d503b63d753e59cbca0435b12e53c79b648dbac5a259864ccc0d484"

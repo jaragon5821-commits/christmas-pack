@@ -1,8 +1,0 @@
-name = "chop-autopilot-1.3.4-chop.77a"
-filename = "chop-autopilot-1.3.4-chop.77a.jar"
-side = "both"
-
-[download]
-url = "https://raw.githubusercontent.com/jaragon5821-commits/christmas-pack/test/patched-jars/chop-autopilot-1.3.4-chop.77a.jar"
-hash-format = "sha512"
-hash = "3610147ad5a1fcc89083999653620a037f61dd0934fdb51d7be8d447b5d61ef0f8a00cf7cdb57ee2ec2c44079816c7f7c9b55f9d3256c0e618a083d019bb56df"
