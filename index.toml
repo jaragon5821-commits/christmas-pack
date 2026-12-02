@@ -47428,15 +47428,6 @@ hash = "aab8b1b93e5a5b4d2d51865340626c427bf0591fa03929bf2d1c34bfd686123d"
 file = "config/chopblueprints/schematics/wizard_tower.litematic"
 hash = "5ac2f5681d503b63d753e59cbca0435b12e53c79b648dbac5a259864ccc0d484"
 [[files]]
-file = "mods/vista.pw.toml"
-hash = "72f23c8d2b0cc00deceaf831e77bf5e6186304c644cd35402011fadaf0edecb5"
-metafile = true
-
-[[files]]
-file = "config/vista-client.toml"
-hash = "28cf94c746c84169a646293340d4202adfd5f66f2401a8132dd8a58278002716"
-
-[[files]]
 file = "config/fancymenu/customization/chop_starlight_title.txt"
 hash = "2364670067cf6da3fa347242d06c739e8e8fdfa91ff5d0c3c35726f7dd72a665"
 
