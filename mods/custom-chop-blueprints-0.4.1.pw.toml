@@ -3,6 +3,6 @@ filename = "chop-blueprints-0.4.1.jar"
 side = "both"
 
 [download]
-url = "https://raw.githubusercontent.com/jaragon5821-commits/christmas-pack/test/patched-jars/chop-blueprints-0.4.1.jar"
+url = "https://raw.githubusercontent.com/jaragon5821-commits/christmas-pack/test1202/patched-jars/chop-blueprints-0.4.1.jar"
 hash-format = "sha512"
 hash = "95a58fe9236a72f1ea86f35aa98ea9567dbff7915721454b186a8988f3f327117eb75989366ff7c8364ab56be91b1176839ab6d32fc5a4ce7652561c9f0df150"
