@@ -15,6 +15,7 @@
 // Villager safety: every mob here is one we summoned and tagged (fest_*). Never a real villager, colonist or their data.
 const P5 = {
   CLAWS_LEAP_EVERY: 50, CLAWS_LEAP_MAX: 11, CLAWS_LEAP_VY: 0.95, CLAWS_WARN_DIST: 13, CLAWS_SPAWN_DIST: 70,
+  CLAWS_JAVA_HUNT: true,   // Humbug step 3 (boss Q5, 12-01): Claws Night's Claws is the jar's hunt (/festivity hunt night). false = the script Claws below, as before. The finale always uses the script Claws.
   BOX_MIN: 320, BOX_MAX: 480, CARRY_SECONDS: 90,   // v13: farther carry; the carry timeout is CARRY_SECONDS * 3 (Phase 2 math)
   CANDY_CHANCE: 0.6, HAT_CHANCE: 0.05, SNOWBALLER_SHARE: 0.35, CAPTAIN_CHANCE: 0.12, BOMBER_CHANCE: 0.06,
   ROCK_RANGE: 12, ROCK_CHANCE: 0.25, ROCK_SPEED: 1.1, ROCK_DMG: 2, BOMB_EVERY: 120, BOMB_FUSE: 40, BOMB_DMG: 5,
@@ -140,6 +141,7 @@ function worstOnline(server) {   // Phase 2 picked the naughtiest; Phase 5 rotat
 function f5clawsArrived(server) { try { return F5.data(server).getBoolean('claws_arrived'); } catch (e) { return false; } }
 function clawsArrive(server, finale) {
   if (!f5clawsArrived(server)) { f5log('claws arrival skipped: not arrived yet (launch gate)'); return; }
+  if (!finale && P5.CLAWS_JAVA_HUNT && F5_MOD) { F5.cmd(server, 'festivity hunt night'); f5log('claws night handed to the jar hunt'); return; }   // the jar picks the target, logs the event and ends at dawn itself
   let target = worstOnline(server); if (!target) return;
   let ang = Math.random() * Math.PI * 2;
   let x = target.x + Math.cos(ang) * P5.CLAWS_SPAWN_DIST, z = target.z + Math.sin(ang) * P5.CLAWS_SPAWN_DIST, y = surfaceY(target.level, Math.floor(x), Math.floor(z));

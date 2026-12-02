@@ -45315,7 +45315,7 @@ hash = "84edab40cb6cf9b3b6289a4b67f3a2d33461d8d29972e845e12efc14c30d5227"
 
 [[files]]
 file = "kubejs/server_scripts/festivity/festivity_phase2.js"
-hash = "4b5b3fc9928d328a72e7cd0e05dc150227627925677442b89b644fea8f4b2495"
+hash = "8f1f06c6c78661bf3f753322fe792f1c4530a2022a29d1e1950b6360220818da"
 
 [[files]]
 file = "kubejs/server_scripts/festivity/festivity_phase3.js"
@@ -45327,7 +45327,7 @@ hash = "f5bcf6ea6fbbb5da1f26144fd09b8551df9d9e6fa7717d404f1de83b8282f3e1"
 
 [[files]]
 file = "kubejs/server_scripts/festivity/festivity_phase5.js"
-hash = "f3804d9826efd0ac30021fb93ad3123df334bcc05a8ad420c8f6e83009d4fcff"
+hash = "d89cecd28aef6f13eb81eef055a56e3cf47806c9b9577ee0046eef0f36324127"
 
 [[files]]
 file = "kubejs/server_scripts/festivity/festivity_quests.js"
@@ -45830,7 +45830,7 @@ metafile = true
 
 [[files]]
 file = "mods/custom-festivity-0.10.10.pw.toml"
-hash = "73b8aaf9499efa22477c4c17fa5d783d58821ce6d961d81590cc4680c57cf4f4"
+hash = "e09f0165ce3fca53b708eb3b8025d13a5813b0cf5f54bed426d35e70a4c8cb17"
 metafile = true
 
 [[files]]

@@ -30,6 +30,7 @@ const P2 = {
   RAID_CMD: 'mc colony raid all now minecolonies:barbarian_raid false',
   KNOCKDOWN_CHANCE: { 80: 0.15, 95: 0.30 },   // 0.10.4 E12 (boss): big knock-downs only from 80 (was 60/80/95)
   KNOCKDOWN_MIN: 80,
+  KNOCKDOWN_OWN_ROLL: false,   // Humbug (boss Q4, 12-01): Gnome Swarm, Blizzard of Doubt and Grey Day now roll in Festivity's Too Jolly (Java, morning roll). true = this script rolls them itself again, as before. The op commands /festivity event ... below still start the old script versions.
   TOKEN_BAND_MAX: 49,
   MINIONS: {
     grumbling: [{ n: 3, id: 'minecraft:stray', name: 'Sour Elf', tags: 'fest_t1', nbt: '{HandItems:[{id:"minecraft:stick",count:1},{}],HandDropChances:[0f,0f],ArmorItems:[{},{},{},{id:"minecraft:leather_helmet",count:1,components:{"minecraft:dyed_color":{rgb:2263842}}}],active_effects:[{id:"minecraft:speed",amplifier:0,duration:-1}]}' }],   // stick, not bow: no arrows near colonists
@@ -522,6 +523,7 @@ ServerEvents.tick(event => {
     }
     return;
   }
+  if (!P2.KNOCKDOWN_OWN_ROLL) return;   // Humbug: the roll moved to Java; an event that is already running still ends through the block above
   if (day == p2_lastRollDay || v < P2.KNOCKDOWN_MIN || isNight(server)) return;
   p2_lastRollDay = day;
   let chance = v >= 95 ? P2.KNOCKDOWN_CHANCE[95] : P2.KNOCKDOWN_CHANCE[80];
