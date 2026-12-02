@@ -1,0 +1,4 @@
+# Chop's Christmas Special: Vista client defaults for the TEST trial.
+# FFmpeg stays OFF until the boss decides (it would download binaries from third-party sites).
+[wave_gate]
+	ffmpeg_enabled = false

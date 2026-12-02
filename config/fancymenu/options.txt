@@ -18,7 +18,7 @@ B:game_intro_fade_out = 'true';
 S:game_intro_sound_channel = 'master';
 S:preload_resources = '';
 B:allow_game_intro_skip = 'true';
-S:game_intro_animation_name = '';
+S:game_intro_animation_name = '[source:local]/config/fancymenu/assets/chop/starlight/intro_star.apng';
 F:game_intro_volume = '1.0';
 S:custom_game_intro_skip_text = '';
 

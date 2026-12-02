@@ -4254,7 +4254,7 @@ hash = "9f0ada5a7f0193d2d717d1c1736f545f5235c2597213731493b97488617ebbf2"
 
 [[files]]
 file = "config/fancymenu/customization/chop_xmas_title.txt"
-hash = "65f1db946ec2d7a4e8beac4158811da90e795a8e624933e3ba7400d2ef39df69"
+hash = "186fffbfc2c9f523d66cfd220a97f516bc7e765662bce13c15ce585e901806b0"
 
 [[files]]
 file = "config/fancymenu/legacy_checklist.txt"
@@ -4262,7 +4262,7 @@ hash = "9a25d3dc708e43eabafce5479a13c02dae15bc7f673afb2745b8b2ba48a97dc0"
 
 [[files]]
 file = "config/fancymenu/options.txt"
-hash = "6df834ff0756d1d57f5ff20abcc8d5e716f7736fe38f83f390d5b4f539b407ab"
+hash = "f06da067201567351fa4c5c326d5e7afcb689f3b018dfe44f7539dc0d19e28b1"
 
 [[files]]
 file = "config/fancymenu/ui_themes/cherry_blossom.json"
@@ -45789,18 +45789,18 @@ hash = "04b07ed6f35ae628423d13b4c68e5ebeead36a119a001fa85b53899ab71cd0eb"
 metafile = true
 
 [[files]]
-file = "mods/custom-chop-autopilot-1.3.4-chop.78-big4.pw.toml"
-hash = "0f3d859fea420bf362a9d9061853492245ac46b0936420282a2b1d8db48107e2"
+file = "mods/custom-chop-autopilot-1.3.4-chop.79-tm4.pw.toml"
+hash = "d8be004144c096531646cfab8eb73d0632e1c702c56fdceeb01570b8f3f83a1d"
 metafile = true
 
 [[files]]
-file = "mods/custom-shopfront-0.4.1.pw.toml"
-hash = "207524b7b55d0eb0690719a18cb89c4fd3b3cb84da830d8311cdf0d5f42fd91f"
+file = "mods/custom-shopfront-0.5.0.pw.toml"
+hash = "2fa5cb44c6652ff1473c5e833f1c1a1f352887c61f619e0b28ae703717655f47"
 metafile = true
 
 [[files]]
 file = "mods/custom-chop-blueprints-0.4.1.pw.toml"
-hash = "a59b3d2f32bd4fb092e57e021c38ccf05b418bf22bec4cf6d911af29760587f1"
+hash = "04b0afa923a74c97b70cd231674907e550272505e7e4bf1851a8fa3a64ecb1d1"
 metafile = true
 
 [[files]]
@@ -47427,3 +47427,140 @@ hash = "aab8b1b93e5a5b4d2d51865340626c427bf0591fa03929bf2d1c34bfd686123d"
 [[files]]
 file = "config/chopblueprints/schematics/wizard_tower.litematic"
 hash = "5ac2f5681d503b63d753e59cbca0435b12e53c79b648dbac5a259864ccc0d484"
+[[files]]
+file = "mods/vista.pw.toml"
+hash = "72f23c8d2b0cc00deceaf831e77bf5e6186304c644cd35402011fadaf0edecb5"
+metafile = true
+
+[[files]]
+file = "config/vista-client.toml"
+hash = "28cf94c746c84169a646293340d4202adfd5f66f2401a8132dd8a58278002716"
+
+[[files]]
+file = "config/fancymenu/customization/chop_starlight_title.txt"
+hash = "2364670067cf6da3fa347242d06c739e8e8fdfa91ff5d0c3c35726f7dd72a665"
+
+[[files]]
+file = "config/fancymenu/assets/chop/starlight/aurora.apng"
+hash = "4cfd3e0f9a88a24ff7d673dd09840aaf11df70292c70f0ed12eb79356bedabf9"
+
+[[files]]
+file = "config/fancymenu/assets/chop/starlight/btn_a.png"
+hash = "00a12bfdcf1eacf7742f5ccce3d0e93f944453bb37833d4b7ba0a3f7740ac7ed"
+
+[[files]]
+file = "config/fancymenu/assets/chop/starlight/btn_a_hover.png"
+hash = "c7db2df9ba0dc5d6f7e2f6344566159c788e7bb799a01411af326c8fbd980c67"
+
+[[files]]
+file = "config/fancymenu/assets/chop/starlight/btn_b.png"
+hash = "f22851c73a9ee86bd39967dafca70f0e9db134aa1ef54efaa56f3f6330857ca0"
+
+[[files]]
+file = "config/fancymenu/assets/chop/starlight/btn_b_hover.png"
+hash = "9eb3857e99cb46114570db686c050d61539bd63c35ec5d4082d9b6610e307b53"
+
+[[files]]
+file = "config/fancymenu/assets/chop/starlight/btn_c.png"
+hash = "325f7f1f6e55fddd40a6a7890225c4c0f82565d3a2ca02980f5418d5b08690cd"
+
+[[files]]
+file = "config/fancymenu/assets/chop/starlight/btn_c_hover.png"
+hash = "1710d99d6a17a9dca7124f22a2e21eb73793d4502375c9cec8ac281dce749068"
+
+[[files]]
+file = "config/fancymenu/assets/chop/starlight/btn_d.png"
+hash = "17864c7682f3a1d4e92e154b3b45efc1cb3fd51ab0328be9ce1e56e023202cf2"
+
+[[files]]
+file = "config/fancymenu/assets/chop/starlight/btn_d_hover.png"
+hash = "767a0f12829ff80568408eed7e00d923f04ee8795ed32cd9d6e8ec1b73fc6635"
+
+[[files]]
+file = "config/fancymenu/assets/chop/starlight/btn_e.png"
+hash = "dc9bdb83dc7dfcd1413e89f32ed7f5ea07bb278602a8addab1c9c7271289cf70"
+
+[[files]]
+file = "config/fancymenu/assets/chop/starlight/btn_e_hover.png"
+hash = "a4eefc3f12cffb3aae4c8f6e19bf2a6667de24e2fb979c023478e9ea24f64681"
+
+[[files]]
+file = "config/fancymenu/assets/chop/starlight/btn_half_a.png"
+hash = "5bb1ac661ed7800ac6760e699d3396c666afddce285e68fa60e90219f508bb5f"
+
+[[files]]
+file = "config/fancymenu/assets/chop/starlight/btn_half_a_hover.png"
+hash = "2d3c7fc158c04a569f54ad573beae92e334dd49b20d0746be5f3cf707ade547b"
+
+[[files]]
+file = "config/fancymenu/assets/chop/starlight/btn_half_b.png"
+hash = "c24e0b1522ca622e8e2e19ef70a39705bb4667cc9f3039d53bbcbd62c7a9b2bc"
+
+[[files]]
+file = "config/fancymenu/assets/chop/starlight/btn_half_b_hover.png"
+hash = "8553d3879a7e3f0ada723b46cb41634afaa924ec08ac7a45ec9e896db388f99c"
+
+[[files]]
+file = "config/fancymenu/assets/chop/starlight/btn_square.png"
+hash = "966b00b3f9215561b7a1d818d5a49b1841f96e1b6b655244cfc20d3ba9832835"
+
+[[files]]
+file = "config/fancymenu/assets/chop/starlight/btn_square_hover.png"
+hash = "df0af45cefa070d3b25249ea4e53956e363462edbf9a5493efd2744118821c2d"
+
+[[files]]
+file = "config/fancymenu/assets/chop/starlight/footer_shade_l.png"
+hash = "f62321083e5515076c4839420a8ffe8eede7eebbe5faf8d95815963aa17674c4"
+
+[[files]]
+file = "config/fancymenu/assets/chop/starlight/footer_shade_r.png"
+hash = "0b30fc188ff9438cf5f812c4e0a6c3f5aae34726855dbdfbeb733c88c6e5bd03"
+
+[[files]]
+file = "config/fancymenu/assets/chop/starlight/foreground.png"
+hash = "f6023ff378dedf3af0c6d427f1676a0eee7eaba717049ff71e6025c8c6b0b374"
+
+[[files]]
+file = "config/fancymenu/assets/chop/starlight/intro_star.apng"
+hash = "9cbbd44de549dab68844551e125c2398a0cb06245dc55b9e17af80ca1d970af0"
+
+[[files]]
+file = "config/fancymenu/assets/chop/starlight/lake.png"
+hash = "2ad59aada7c803ea49bfd789ae4ba12ee71bd1dc1f2048e7d7fc82d76c02fb30"
+
+[[files]]
+file = "config/fancymenu/assets/chop/starlight/lake_glow.apng"
+hash = "4e343f991fe6c2ac5731bedceaf0b6e780753321538cc463f5de4459a6edd9be"
+
+[[files]]
+file = "config/fancymenu/assets/chop/starlight/logo.apng"
+hash = "c4c0143d451a69436a13924b9328d9233aa92b6f2884701b3421bc77d9d909ba"
+
+[[files]]
+file = "config/fancymenu/assets/chop/starlight/logo.png"
+hash = "6f09aed583bf231ba6ebd3a20502cbcb9b4c95aec1ba29dd0c807c91d3b8e346"
+
+[[files]]
+file = "config/fancymenu/assets/chop/starlight/menu_shade.png"
+hash = "b2454ad9c4d777d653579b0b396d0b801167fb84ac976f55d3fc668f52e86169"
+
+[[files]]
+file = "config/fancymenu/assets/chop/starlight/mountains.png"
+hash = "abb2acfab14fb8e01bbb90ae5becd0446d75470bc37b560cb67e778a3d50097f"
+
+[[files]]
+file = "config/fancymenu/assets/chop/starlight/shore.png"
+hash = "91ffb924a77ae2488dfe64b69b84d40940518b980ec9a308bd17e249fa7abc23"
+
+[[files]]
+file = "config/fancymenu/assets/chop/starlight/shore_lights.apng"
+hash = "553616abd771ff6a2bc19303e715b0deb2fbdf6c61aa75e3009d9559bc785ac7"
+
+[[files]]
+file = "config/fancymenu/assets/chop/starlight/sky.png"
+hash = "e81c5951d269d2223e4d0cc542c98d6f060b35e0bdb2cdaf7af503ee1e3120e6"
+
+[[files]]
+file = "config/fancymenu/assets/chop/starlight/sleigh.apng"
+hash = "8df32af6e9fd20b3f25c22193c85c95b18942ee79af7e5c939708f1380ea75e4"
+
