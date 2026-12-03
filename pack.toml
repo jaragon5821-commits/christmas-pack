@@ -1,12 +1,12 @@
 name = "Chop's Christmas Special"
 author = "Josh"
-version = "2026.12.02-01"
+version = "2026.12.02-02"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "09b02d8652c34abfc21d2dca96ecba46968a437c289c51f534b105f8b84c246e"
+hash = "ab5450b27c2dee53074393b3a3e8c5f329c0d3db33e1516163dba15e35074eda"
 
 [versions]
 minecraft = "1.21.1"
