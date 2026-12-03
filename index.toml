@@ -3338,7 +3338,7 @@ hash = "a1bdbd84f5af95c2de06cb8e8d05a9b34595a2f8bffc8a34590e605ac66f3eb9"
 
 [[files]]
 file = "config/bcc-common.toml"
-hash = "c2d9faee31f7071ff19729f4cfc0cf25760f092599602072a42381539458ea1d"
+hash = "b366056f9778d43fe5381e2884008f1e04792a23a330e0e9db95f58ac2705f51"
 
 [[files]]
 file = "config/better-advanced-tooltips-client.toml"
@@ -47429,7 +47429,7 @@ file = "config/chopblueprints/schematics/wizard_tower.litematic"
 hash = "5ac2f5681d503b63d753e59cbca0435b12e53c79b648dbac5a259864ccc0d484"
 [[files]]
 file = "config/fancymenu/customization/chop_starlight_title.txt"
-hash = "2364670067cf6da3fa347242d06c739e8e8fdfa91ff5d0c3c35726f7dd72a665"
+hash = "7bc929fe0d12374e8649ff527fdc376e479578834f942d4dea037f3ffa99b944"
 
 [[files]]
 file = "config/fancymenu/assets/chop/starlight/aurora.apng"
