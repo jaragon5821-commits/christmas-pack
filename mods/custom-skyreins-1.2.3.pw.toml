@@ -3,6 +3,6 @@ filename = "skyreins-1.2.3.jar"
 side = "both"
 
 [download]
-url = "https://raw.githubusercontent.com/jaragon5821-commits/christmas-pack/test1202/patched-jars/skyreins-1.2.3.jar"
+url = "https://raw.githubusercontent.com/jaragon5821-commits/christmas-pack/test/patched-jars/skyreins-1.2.3.jar"
 hash-format = "sha512"
 hash = "540e49b0b2b6aaadad5822aaf0b74d8075db50978ac21dd3ef84e025bb91b92f1cddee8848167327f919e310ca728f26590e442cd7f7a658f9b0b69033850b1a"

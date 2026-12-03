@@ -3,6 +3,6 @@ filename = "shopfront-0.5.0.jar"
 side = "both"
 
 [download]
-url = "https://raw.githubusercontent.com/jaragon5821-commits/christmas-pack/test1202/patched-jars/shopfront-0.5.0.jar"
+url = "https://raw.githubusercontent.com/jaragon5821-commits/christmas-pack/test/patched-jars/shopfront-0.5.0.jar"
 hash-format = "sha512"
 hash = "ec5c31999d126fca28b48bc1cb45476200609e00cf81b09f3def591f8a96094779805974668767dc39c15a72a8b5f27b159b26d8cea5d55a55252594de89388e"
