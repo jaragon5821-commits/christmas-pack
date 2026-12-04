@@ -43379,7 +43379,7 @@ hash = "45ed88675ebea7e75fb25249032e26ea6385b137d53809cef7a66825330abde6"
 
 [[files]]
 file = "kubejs/data/chop/loot_table/botanypots/tree/biomesoplenty/pine_sapling.json"
-hash = "e6d71dd1e14ccc14c31eab626c5c923476ba8307cb5b954f879b1533bc376770"
+hash = "469e9f9afda2139178d7392fdaa376d404c6c9edba6484010b55fb2f0730efe5"
 
 [[files]]
 file = "kubejs/data/chop/loot_table/botanypots/tree/biomesoplenty/rainbow_birch_sapling.json"
@@ -43511,7 +43511,7 @@ hash = "fd04e420f077de9ab60f7c465117f28e70bb2226e0b159a0052936dc7277ff32"
 
 [[files]]
 file = "kubejs/data/chop/loot_table/botanypots/tree/biomeswevegone/pine_sapling.json"
-hash = "137e11931b45486cd38aa76fb1740b5bf3c2b091e0796f8233d926fffa89a674"
+hash = "ab8fe48c425938f7f945ded8140a124a48991baaf5cd095ee413c83e552350b7"
 
 [[files]]
 file = "kubejs/data/chop/loot_table/botanypots/tree/biomeswevegone/rainbow_eucalyptus_sapling.json"
@@ -43651,7 +43651,7 @@ hash = "69c4430f6fd6f2293fb10cb2104911cd835e33ea668b601d6be95700c8e36c8b"
 
 [[files]]
 file = "kubejs/data/chop/loot_table/botanypots/tree/minecraft/spruce_sapling.json"
-hash = "b68ea93fb21df41481001b7fb31f5ac1bddbaefb017cf5f35119087c589a4ddc"
+hash = "f41e6a133948ba0990e7156aed30204a80fa4c9cb8a47b78038bf321edb8cd90"
 
 [[files]]
 file = "kubejs/data/chop/recipe/botanypots/crop/alpinewhispers/christmas_rose.json"
