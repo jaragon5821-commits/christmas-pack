@@ -1,0 +1,8 @@
+name = "shopfront-0.5.1"
+filename = "shopfront-0.5.1.jar"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/jaragon5821-commits/christmas-pack/test/patched-jars/shopfront-0.5.1.jar"
+hash-format = "sha512"
+hash = "d04557b9f9a02d1542043f29fd54384b18d56e3572dc798c29e7a93612fef950fcb7a0f80be1473923a90a3d2c1ec3afecdc550eb7cbd386e7c234285df77d31"
