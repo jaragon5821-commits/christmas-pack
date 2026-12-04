@@ -10,7 +10,7 @@ navigation:
 
 Right-click a **Donation Kettle** with emeralds to give them to that town (sneak to give 5). Giving raises your Festivity.
 
-From **December 1st**, open one **Advent Calendar** door a day.
+From **December 1st**, open an **Advent Calendar** door each day. If you miss one, you can still open it later.
 
 ## Lost letters
 

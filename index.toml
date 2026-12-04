@@ -4498,7 +4498,7 @@ hash = "29d47ae6d733546ee2443b53597cb260bc70327d34cc7ef8491e66d3cb5500e0"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "14b3dff8d2c04ccf41fbb20324012745d0af91594c8f85d82c31a02c9562e936"
+hash = "154d9dfee544a3dc636dcabb486d571379bf97dd4e52da4156972bea1a099c11"
 
 [[files]]
 file = "config/ftbquests-client.snbt"
@@ -42527,7 +42527,7 @@ hash = "e7baea8df46f80152593ce62065047247175b1614c8d3b52033dca05aa5f5d17"
 
 [[files]]
 file = "kubejs/assets/chopxmas/guides/chopxmas/handbook/start/giving.md"
-hash = "c7c90c0e678226831c9d041f7a4496eaf02e118b6534657a0e238e368a44c300"
+hash = "d2d54c7e62ec79e3cea86f2a1e030efd1cc2b3f9d00a4eb2cd56956ff08e138a"
 
 [[files]]
 file = "kubejs/assets/chopxmas/guides/chopxmas/handbook/start/handy.md"
@@ -42743,7 +42743,7 @@ hash = "d1438df992bd08440a74614d2d05c95bc593b4243152453c425077ad23c10f86"
 
 [[files]]
 file = "kubejs/assets/chopxmas/tips/tip_15.json"
-hash = "7643a2e280ced850b1b146786d9571e9a0a004da960fad8c145b10df01e2ba27"
+hash = "8e1d2cf0f372623865fdc611f8ded4b6f67e5fc7e50a8efd6b98af33b70a54f7"
 
 [[files]]
 file = "kubejs/assets/chopxmas/tips/tip_16.json"
