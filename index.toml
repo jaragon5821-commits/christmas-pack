@@ -4831,7 +4831,7 @@ hash = "d375c3c93c77e4b9b871477009c2ab6a3564470e839597ee2cf5a0a5218eb9e0"
 
 [[files]]
 file = "config/mca.json"
-hash = "5350f93f09bd64677abf48fb6b75d2bdaeaf9be0b58a237c8ad189e9acde6e07"
+hash = "82c6fb005d93dab1947a60e960150efc5c4e2a3b5b8849c4a214e7741b01a28f"
 
 [[files]]
 file = "config/mcaconversations-client.toml"

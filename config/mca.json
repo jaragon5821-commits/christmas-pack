@@ -172,7 +172,10 @@
     "structure"
   ],
   "villagerInteractionItemBlacklist": [
-    "minecraft:bucket"
+    "minecraft:bucket",
+    "moblassos:contract",
+    "moblassos:emerald_lasso",
+    "moblassos:creative_lasso"
   ],
   "enableAutoScanByDefault": false,
   "immersiveLibraryUrl": "https://mca.conczin.net",
