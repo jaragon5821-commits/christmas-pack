@@ -449,7 +449,7 @@
 	quest.34057A5E40000037.title: "Seen It All"
 	quest.34057A5E50031F98.quest_desc: [
 		"Via Romana lets you travel quickly along roads between places you have charted. The charting map shows them."
-		"Put a sign at each end of a road, then walk the road to chart it. At least 3 of every 10 blocks you walk on should be path-like (dirt path, gravel, cobblestone, bricks). Then use a sign to pick where to go."
+		"Put a sign at each end of a road. Hold the Charting Map, use it on the first sign, walk the road, then use it on the second sign. At least 3 of every 10 blocks you walk on should be path-like (dirt path, gravel, cobblestone, bricks). Then use a sign to pick where to go."
 		"&7More in the Handbook: Your First Days, Getting Around.&r"
 	]
 	quest.34057A5E50031F98.title: "Charting the Roads"
