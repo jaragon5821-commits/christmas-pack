@@ -5530,10 +5530,6 @@ file = "config/openloader/packs/2_FreshCompats_v1.6.zip"
 hash = "0fe5e8edb0d7806fe8aa703ce61a6f2f2ec6ed0dd2e1afbf7ee617a33321445f"
 
 [[files]]
-file = "config/openloader/packs/30_Chops_Minimap_Faces_v6.zip"
-hash = "3539e48481d3e6d4df4f593c01c0ae984205b91c72e045f89c90a6f97ad7ce95"
-
-[[files]]
 file = "config/openloader/packs/30_Chops_More_Animals_v1_off.zip"
 hash = "a2fda3ba30ea7f582135107e4da3091bccb84d1955ae71ef984216bae596221a"
 
@@ -42778,11 +42774,11 @@ hash = "ad6b480d338a184060c543121fe864ec609b329abf4e05b1932d80419b4411ee"
 
 [[files]]
 file = "kubejs/assets/chop/textures/item/claws_horn.png"
-hash = "743850ef3fca8f0c124b65f363f9115ef1c64855c4bda11c8afb8109b6528954"
+hash = "106ac86a3cf5d595d6cb5c4cdb88bb302bf20184da568803776d47c7e6093ba1"
 
 [[files]]
 file = "kubejs/assets/chop/textures/item/coal_chip.png"
-hash = "12a1fb974e7960969c0593b873131a2b9ae7fe67de236b3e7bd253370a46b331"
+hash = "1b97f568b57ebd7297cab8896cd6677eb1e8d2eca09f96f2024e303175035094"
 
 [[files]]
 file = "kubejs/assets/chop/textures/item/coal_token.png"
@@ -45934,7 +45930,7 @@ metafile = true
 
 [[files]]
 file = "mods/custom-festivity-0.10.10.pw.toml"
-hash = "01c2d7b3188012be97ecf7c3762fe217d9b9d438bda32a50b5d4d7e31603313b"
+hash = "ffe3448af0022c957ee132faadbb990d12b46bfcc965ca1647282a21ae2a6a7c"
 metafile = true
 
 [[files]]
@@ -47257,4 +47253,12 @@ hash = "b542522951462b1b9553424523de7daa316a10f93c82b719d6cea09188ad8649"
 [[files]]
 file = "kubejs/assets/minecolonies/textures/entity/raiders/pirate_nude4.png"
 hash = "1af32779a8963d7e0140ef12445311ef0b80568ecb3dc28fa939e9a7e24271c4"
+
+[[files]]
+file = "config/openloader/packs/30_Chops_Minimap_Faces_v7.zip"
+hash = "4f8c47487cc9fb8beef785903bf202b25620a8ddee3eff89566b953261592bc9"
+
+[[files]]
+file = "kubejs/assets/colonyautopilot/textures/item/road_stakes.png"
+hash = "8fb59189c1bf059ffb7d40a59dc81a7a8823cd431ff51843a23cc083208f299f"
 
