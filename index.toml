@@ -4477,7 +4477,7 @@ hash = "29d47ae6d733546ee2443b53597cb260bc70327d34cc7ef8491e66d3cb5500e0"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "b908fba7b7a7d5aaa5e92532c7fd7fb470f2e45bff8378849044e0c6383c34d4"
+hash = "084a1cb1421745b5c10aac5aff82b71476a537dbde84b6b85aae55d9495335e7"
 
 [[files]]
 file = "config/ftbquests-client.snbt"
@@ -4847,7 +4847,7 @@ hash = "f12cd5c2b873496424fe1e7d66a25b00d5e19635d1c88f4a99289d6ede2116ac"
 
 [[files]]
 file = "config/memorysettings.json"
-hash = "b02baaeac83cb64951a395466338b749c9ca60af1c0918a1afa39999ab1ab854"
+hash = "f870f2552d28edaa27d3ad0c753a85f4bffc8332bcc90d568ce55cc03633dc9e"
 
 [[files]]
 file = "config/merrymaking-common.toml"
@@ -44902,7 +44902,7 @@ hash = "8a93bea05f33f7358eb13ef60a50456dbab4dc0e9330eb279f53cb8216b38e0c"
 
 [[files]]
 file = "kubejs/server_scripts/chop_requests_board.js"
-hash = "4b30acbb7702f642fc9f66e053c1a51d09466546029375c221d16fd429e54338"
+hash = "c32af30f9fdafe7f6fae8f8b05358ce48b7ae044f882be87c82041043027d43b"
 
 [[files]]
 file = "kubejs/server_scripts/chop_restart_countdown.js"
