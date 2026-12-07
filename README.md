@@ -8,7 +8,10 @@ This branch (test) is the live feed that players update from. main is for the fi
 
 ### Install
 1. Install [Prism Launcher](https://prismlauncher.org/) and make a new instance: Minecraft 1.21.1, NeoForge 21.1.265.
-2. Add the pack's packwiz installer as the instance's pre-launch command (the server owner gives you the exact line).
+2. Set up the pack updater. If the server owner sent you an instance zip, use Prism's Add Instance, Import from zip instead of making the instance by hand, and skip to step 3. Otherwise:
+   - Download `packwiz-installer-bootstrap.jar` (from the packwiz-installer-bootstrap releases) and put it in the instance's Minecraft folder (right-click the instance, Folder, Minecraft folder).
+   - Right-click the instance, Edit, Settings, Custom commands, tick Custom commands, and in Pre-launch command enter: `"$INST_JAVA" -jar packwiz-installer-bootstrap.jar <pack link>`. The `<pack link>` is the pack.toml link the server owner gives you.
+   - Each time you press Launch, packwiz updates the pack first, then the game starts.
 3. Launch. The pack downloads and updates itself every time you start the game, so a first start takes a few minutes.
 
 ### Memory and performance
