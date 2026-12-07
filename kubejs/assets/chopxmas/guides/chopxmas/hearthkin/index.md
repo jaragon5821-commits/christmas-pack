@@ -17,6 +17,7 @@ You will never see a number. You read an animal the way you would a real one: by
 * **[Your Bond](bond.md):** how close you and your pet have grown, trust perks and the Pet Whistle.
 * **[Toys and Music](toys.md):** playtime.
 * **[The Field Guide](field_guide.md):** your pet journal.
+* **[Pet Compass and Feeders](compass_feeder.md):** find a lost pet, and keep your animals fed.
 
 Hearthkin never touches villagers, MCA people or colonists. It is only about animals.
 

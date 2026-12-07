@@ -14,7 +14,7 @@ Not everyone loves Christmas. When the **Festivity** bar sinks low, Santy Claws 
 
 * **Keep the season merry.** The higher the Festivity bar, the safer everyone is.
 * **Stay indoors on dark nights** when the bar is low. Stout doors help.
-* **Light a Candle of Vigil** at home. See its page.
+* **Light a <ItemLink id="festivity:candle_of_vigil" />** at home. See its page.
 
 ## If the worst happens
 
