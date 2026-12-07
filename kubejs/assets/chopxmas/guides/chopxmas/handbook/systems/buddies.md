@@ -10,10 +10,12 @@ navigation:
 
 ## Gingerbread Buddies
 
+<ItemImage id="chop:gingerbread_friend" scale="2" />
+
 Little gingerbread people. Wild ones wander around and run from Sour Elves and Santy Claws.
 
 * **Tame one:** feed it a **cookie**.
-* **Your own:** nine **Gingerbread Chunks** (from Rotten Gingerbread Men) bake a **Gingerbread Friend**. Right-click the ground with it to wake your buddy.
+* **Your own:** nine <ItemLink id="chop:gingerbread_chunk" />s (from Rotten Gingerbread Men) bake a <ItemLink id="chop:gingerbread_friend" />. Right-click the ground with it to wake your buddy.
 * A tame buddy follows you, defends you, and sits when you sneak-right-click it. Cookies heal it.
 
 **Rotten buddies:** about 1 wild buddy in 40 has gone stale and mouldy. It can't be tamed and never fights.
@@ -25,6 +27,6 @@ Little gingerbread people. Wild ones wander around and run from Sour Elves and S
 
 ## Other pets
 
-* **Coal Gnome:** right-click a Clinker Gnome with a **Festive Heart** to wake it as your pet.
+* **Coal Gnome:** right-click a Clinker Gnome with a <ItemLink id="chop:festive_heart" /> to wake it as your pet.
 * **Frost Hound:** tamed through its own chain of friendly steps. Give a wild one a pat to begin, then follow your thoughts' clues. See the **Hearthkin Guide**.
-* **Reindeer:** tamed through its own chain of friendly steps, like the Frost Hound. Once it's yours, put a **Bell Necklace** on it to ride it (a plain saddle won't do). A **Flying Saddle** lets it fly: see **Flying**.
+* **Reindeer:** tamed through its own chain of friendly steps, like the Frost Hound. Once it's yours, put a <ItemLink id="chop:bell_necklace" /> on it to ride it (a plain saddle won't do). A <ItemLink id="festivity:flying_saddle" /> lets it fly: see **Flying**.

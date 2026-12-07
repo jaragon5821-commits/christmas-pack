@@ -14,7 +14,9 @@ Give it a **pat**: hold Left Alt and right-click the animal with an **empty hand
 
 ## Pet Treats
 
-The **Pet Treat** mends things. Give one to a pet that is cross with you. It is also an ingredient in the **Field Guide** and the **Temperament Spyglass**.
+<ItemImage id="hearthkin:pet_treat" scale="2" />
+
+The <ItemLink id="hearthkin:pet_treat" /> mends things. Give one to a pet that is cross with you. It is also an ingredient in the <ItemLink id="hearthkin:field_guide" /> and the <ItemLink id="hearthkin:temperament_spyglass" />.
 
 ## Grudges and soft spots
 

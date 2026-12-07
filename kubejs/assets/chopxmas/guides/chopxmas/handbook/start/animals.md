@@ -15,4 +15,4 @@ Many of the pack's animals have a **personality**: a nature of their own, moods 
 * Animals remember kindness, and they remember being chased or hit.
 * Taming is a few friendly steps, never an accident, and your own thoughts give you the clues.
 
-The **Hearthkin Guide** in your Bookbag explains it all. The **Friends & Family** quests walk you through the Pet Treat, the Field Guide and the Temperament Spyglass.
+The **Hearthkin Guide** in your Bookbag explains it all. The **Friends & Family** quests walk you through the <ItemLink id="hearthkin:pet_treat" />, the <ItemLink id="hearthkin:field_guide" /> and the <ItemLink id="hearthkin:temperament_spyglass" />.

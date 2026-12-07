@@ -8,7 +8,9 @@ navigation:
 
 # The Field Guide
 
-Craft the **Field Guide** from a **book** and a **Pet Treat** (new players start with one in their Bookbag). Right-click to open it.
+<ItemImage id="hearthkin:field_guide" scale="2" />
+
+Craft the <ItemLink id="hearthkin:field_guide" /> from a **book** and a <ItemLink id="hearthkin:pet_treat" /> (new players start with one in their Bookbag). Right-click to open it.
 
 ## Your pets
 

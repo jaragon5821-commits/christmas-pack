@@ -25,8 +25,10 @@ Each pet has a role (fighter, rider, helper, or rare for the pack's rare creatur
 
 ## Pet Whistle
 
+<ItemImage id="hearthkin:pet_whistle" scale="2" />
+
 Craft it from a stick and an iron nugget. Use it to call your own rides within 32 blocks to you, once they're Familiar or closer. It plays a short flute note and has a 5 second cooldown.
 
 ## Letting a pet go
 
-A **Release Ribbon** (string and paper) lets a pet go free if you no longer want it. It asks you to confirm first.
+A <ItemLink id="hearthkin:release_ribbon" /> (string and paper) lets a pet go free if you no longer want it. It asks you to confirm first.

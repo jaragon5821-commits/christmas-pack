@@ -22,4 +22,6 @@ Everything an animal does leans on its nature. A brave one walks right up to you
 
 ## The Temperament Spyglass
 
-Craft one from a **spyglass** and a **Pet Treat**. Hold right-click and aim at an animal. Its thoughts drift up beside your crosshair, hinting at whether it is friendly, shy or one to keep an eye on. It works on wild animals and pets alike.
+<ItemImage id="hearthkin:temperament_spyglass" scale="2" />
+
+Craft one from a **spyglass** and a <ItemLink id="hearthkin:pet_treat" />. Hold right-click and aim at an animal. Its thoughts drift up beside your crosshair, hinting at whether it is friendly, shy or one to keep an eye on. It works on wild animals and pets alike.

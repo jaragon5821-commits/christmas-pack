@@ -8,8 +8,10 @@ navigation:
 
 # Things That Bite
 
-* **Christmas Creeper:** can turn up anywhere in the Overworld. Drops gunpowder, Candy Canes and Gumdrops.
-* **Frost Hound:** snowy lands, in packs of 2 or 3. Drops bones and snowballs. If you killed it, it may also drop blue ice, a **Frost Pelt** or a **Frost Shard**.
+<ItemImage id="festivity:frost_hound_spawn_egg" scale="2" />
+
+* **Christmas Creeper:** can turn up anywhere in the Overworld. Drops gunpowder, <ItemLink id="festivity:candy_cane" />s and <ItemLink id="festivity:gumdrop" />s.
+* **Frost Hound:** snowy lands, in packs of 2 or 3. Drops bones and snowballs. If you killed it, it may also drop blue ice, a <ItemLink id="festivity:frost_pelt" /> or a <ItemLink id="festivity:frost_shard" />.
 * **The Listener:** wanders snowy lands alone. Drops bones and string.
 
 ## Wandering spellcasters

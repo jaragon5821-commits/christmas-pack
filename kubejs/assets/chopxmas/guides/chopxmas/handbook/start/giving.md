@@ -8,7 +8,7 @@ navigation:
 
 # Giving
 
-Right-click a **Donation Kettle** with emeralds to give them to that town (sneak to give 5). Giving raises your Festivity.
+Right-click a <ItemLink id="chop:donation_kettle" /> with emeralds to give them to that town (sneak to give 5). Giving raises your Festivity.
 
 From **December 1st**, open an **Advent Calendar** door each day. If you miss one, you can still open it later.
 
