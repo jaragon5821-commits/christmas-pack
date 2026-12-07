@@ -12,7 +12,7 @@ Roads link the villages and towns. Ride a horse, a stagecoach, a sled or even a 
 
 * **Your map:** open it to see where you've been. Waypoints can be shared with your team.
 * **Compasses:** the Explorer's Compass and Nature's Compass find structures and biomes for you. The **Pet Compass** finds your pets (see the Hearthkin Guide).
-* **Share a waypoint with your team:** `/teamwp add <name>` saves a spot for your team, and `/teamwp share <name>` sends it to them in chat with an **[Add]** link. `/teamwp list` shows what you have. More on the Map & Waypoints key page.
+* **Share a waypoint with your team:** `/teamwp add <name>` saves this spot for your team and shows it to everyone online. `/teamwp share` (or `/teamwp share <name>`) puts your team's waypoints on your own map, for example after you were offline. `/teamwp list` shows what you have. More on the Map & Waypoints key page.
 
 * **Flying:** tamed reindeer and the Flying Sleigh can take to the sky. See [Flying](flying.md).
 

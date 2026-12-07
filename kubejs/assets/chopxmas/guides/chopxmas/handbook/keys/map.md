@@ -40,8 +40,8 @@ Your minimap, world map and waypoints.
 
 Your team can share waypoints through chat. These are commands, not keys.
 
-* Save a spot for your team: `/teamwp add <name>`
-* Send it to your team: `/teamwp share <name>`. It shows in chat with an **[Add]** link that puts it on your map.
+* Save a spot for your team: `/teamwp add <name>`. It is shown to everyone on your team who is online.
+* Get your team's waypoints on your own map: `/teamwp share` (or `/teamwp share <name>`), for example after you were offline.
 * <CommandLink command="/teamwp list" close={true} title="Lists your team's shared waypoints">List your team's waypoints</CommandLink>
 
 ## Set your own keys

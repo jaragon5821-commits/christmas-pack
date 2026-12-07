@@ -458,7 +458,7 @@
 		"[\"\",\"Make a waypoint with \",{\"keybind\":\"key.diorama.new_waypoint\",\"color\":\"gold\"},\" and list them with \",{\"keybind\":\"key.diorama.waypoints\",\"color\":\"gold\"},\".\"]"
 		"[\"\",\"Show or hide the minimap with \",{\"keybind\":\"key.diorama.toggle_minimap\",\"color\":\"gold\"},\".\"]"
 		"[\"\",{\"text\":\"(no key yet: set one)\",\"color\":\"gray\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/chopkeys diorama\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"Opens Keybind Atlas\"}}]"
-		"[\"\",\"Share a waypoint with your team: \",{\"text\":\"/teamwp share <name>\",\"color\":\"gold\",\"clickEvent\":{\"action\":\"suggest_command\",\"value\":\"/teamwp share \"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"Click to start the command\"}},\".\"]"
+		"[\"\",\"Share a waypoint with your team (shows to everyone online): \",{\"text\":\"/teamwp add <name>\",\"color\":\"gold\",\"clickEvent\":{\"action\":\"suggest_command\",\"value\":\"/teamwp add \"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"Click to start the command\"}},\".\"]"
 	]
 	quest.34057A5E50097C56.title: "Map and Waypoints"
 	quest.34057A5E500C40BD.quest_desc: [
