@@ -37,7 +37,7 @@
 
   "howtolink": {
     // Set the link used to guide players to a website with instructions to change memory allocation
-    "howtolink": "https://apexminecrafthosting.com/how-to-allocate-more-ram/"
+    "howtolink": "https://github.com/jaragon5821-commits/christmas-pack#memory-and-performance"
   },
 
   "warningTolerance": {
@@ -54,8 +54,8 @@
       "6000:3700",
       "8000:4200",
       "10000:5000",
-      "12000:8192",
-      "16000:9216",
+      "12000:7168",
+      "16000:8192",
       "20000:9216",
       "24000:9216",
       "32000:9216",
