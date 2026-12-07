@@ -3265,12 +3265,36 @@ file = "blueprints/loreichop/pack.json"
 hash = "80d01eb6bbb96822c63e37525af4b0b6f2b86d3188c2cfdba4823829d3441249"
 
 [[files]]
+file = "config/BBEConfig.json"
+hash = "a1bdbd84f5af95c2de06cb8e8d05a9b34595a2f8bffc8a34590e605ac66f3eb9"
+
+[[files]]
+file = "config/MouseTweaks.cfg"
+hash = "4069ce1a439d8c37453c1b1e9f2037e0942674c7e48723a39b37eab245792ad4"
+
+[[files]]
+file = "config/NoChatReports/NCR-Client.json"
+hash = "edfe78d985fe67dce28104f3d87673e94c89134144451c291ecedcd2e2c3b480"
+
+[[files]]
+file = "config/NoChatReports/NCR-Common.json"
+hash = "0eaad2630bd70ade719f7810e805810ada25379269ea194e43d3eea30c51dec0"
+
+[[files]]
+file = "config/NoChatReports/NCR-Encryption.json"
+hash = "0f61ac30bfc78653a30d715f793e30a6a43d6715106706487efd0aea5d43a84c"
+
+[[files]]
+file = "config/NoChatReports/NCR-ServerPreferences.json"
+hash = "df32843b853e0a493ef3a9b1e39276818294353fbb0d833f7f61e77da0f5bca1"
+
+[[files]]
 file = "config/advancementplaques.toml"
 hash = "d50c826440bb55c2070fc1da386dcadfb88fa5d6af47920d3a5c3c19b101979a"
 
 [[files]]
 file = "config/alltheleaks.json"
-hash = "2437057bda7e53d91e7a8c400da308a8d848fbdcc80ed845a9c8dbdabd071482"
+hash = "04ed17c4ddaeb3e5f6e31e3e86ae4ddd117143fbcd286288c5febf6400f8331b"
 
 [[files]]
 file = "config/alpinewhispers-common.toml"
@@ -3317,12 +3341,12 @@ file = "config/asynclogger/default.toml"
 hash = "dee286337f4d870b63bb0a4c8d9add6385b363f1edd04209e6a74ff9fd7d9d6e"
 
 [[files]]
-file = "config/asyncparticles/asyncparticles.json"
-hash = "4aa222824c07287a7304e139c10955f45ccb43ded5785efd09419915718536c2"
-
-[[files]]
 file = "config/asyncparticles/asyncparticles-mixin.properties"
 hash = "e4c14bd5ed97a0900b5fc5324e7fe48a603c8b99ef1639da69bf416b3b6f4ef3"
+
+[[files]]
+file = "config/asyncparticles/asyncparticles.json"
+hash = "d7d513f7ae82731859e14258716b913a509f2e0e0671a888407da9a3eee6c7f0"
 
 [[files]]
 file = "config/badoptimizations.txt"
@@ -3331,10 +3355,6 @@ hash = "cae5ba66971b2f61e0b523c5aeb8b8d4fa806f0bea8a1709860e4fea94426ac9"
 [[files]]
 file = "config/bakery-common.toml"
 hash = "a33bbf2ac7e8ad71c4b377e114c2560be24493b019f5e4aa7cebce5ebcea38b2"
-
-[[files]]
-file = "config/BBEConfig.json"
-hash = "a1bdbd84f5af95c2de06cb8e8d05a9b34595a2f8bffc8a34590e605ac66f3eb9"
 
 [[files]]
 file = "config/bcc-common.toml"
@@ -3419,6 +3439,10 @@ hash = "7441a2bea4a4cb96119fe5270d522d41bdc6583121259025c7b019d865b82563"
 [[files]]
 file = "config/burnt/mappings/Burnt Block Mappings 1.21/.burnt_seed"
 hash = "7f1a1e5a3451a01221732b7d4f71c246bf07877501a16a7a2f95a5aeaf4f7433"
+
+[[files]]
+file = "config/burnt/mappings/Burnt Block Mappings 1.21/README.txt"
+hash = "4994830bc8e3e0e1579cb765c007a9d83f7f1f001de8eaae7634cf3e669c1818"
 
 [[files]]
 file = "config/burnt/mappings/Burnt Block Mappings 1.21/data/burnt/burn_mappings/overrides.json"
@@ -3597,10 +3621,6 @@ file = "config/burnt/mappings/Burnt Block Mappings 1.21/pack.mcmeta"
 hash = "998c6e1a0a388d86755e79d27615290f5929a85a52a85eb4e9cbcdeb219aa0ed"
 
 [[files]]
-file = "config/burnt/mappings/Burnt Block Mappings 1.21/README.txt"
-hash = "4994830bc8e3e0e1579cb765c007a9d83f7f1f001de8eaae7634cf3e669c1818"
-
-[[files]]
 file = "config/burnt/mappings/README.txt"
 hash = "e93ca02a90694848e0804522b0429e2b87addb44d22a403a14557f8d09754b09"
 
@@ -3697,6 +3717,10 @@ file = "config/chopblueprints/previews/park_bench.png"
 hash = "2d397ba44e17c7538280ca11849909f50397f43eadf82178259a411762c0ae46"
 
 [[files]]
+file = "config/chopblueprints/previews/schoolhouse.png"
+hash = "6eb28141139e5ff68292f25e96462b8e6a72cbbf9545b11922d369979869f58d"
+
+[[files]]
 file = "config/chopblueprints/previews/smithy.png"
 hash = "02032f49eeba4b7456063b536d0bfb54794fe807fe2b21a5f67d76ae701ed289"
 
@@ -3729,6 +3753,18 @@ file = "config/chopblueprints/schematics/alpine_chalet.litematic"
 hash = "641351b43cdb0970d344dd6ca83cb7f7d737e0f73b38d0174dc781e14114af22"
 
 [[files]]
+file = "config/chopblueprints/schematics/angel_statue.litematic"
+hash = "e2feb19f291022d50e479cd6fc0659168f98740cca1036d1882e504955e2d98c"
+
+[[files]]
+file = "config/chopblueprints/schematics/animal_rehab.litematic"
+hash = "eadeb22e67869f9f6c40ace1f7ab444ff23a1f3c15dea82a1a677117528970a4"
+
+[[files]]
+file = "config/chopblueprints/schematics/apothecary.litematic"
+hash = "c06fef57f185eb28f55aa24f8fdcc16807080823f4526b4d8d752cdfa84a64ff"
+
+[[files]]
 file = "config/chopblueprints/schematics/arch_gate.litematic"
 hash = "453160a49cf1ec96f9b1a44b49037518f8c175b77a4ba442500b88e0900907e8"
 
@@ -3737,12 +3773,132 @@ file = "config/chopblueprints/schematics/bakery.litematic"
 hash = "f204e5eff39257d131847a74e989f329c2533459578364270ff4e69af87393fe"
 
 [[files]]
+file = "config/chopblueprints/schematics/clock_tower.litematic"
+hash = "1d596e2771e605fe94a37bafb99386648259221c8a977c19209976b055baed7a"
+
+[[files]]
+file = "config/chopblueprints/schematics/country_schoolhouse.litematic"
+hash = "d29d7fcb9e90909e8862f4c50774ae6ad4a3d1bd8577085f3b9227e028556389"
+
+[[files]]
+file = "config/chopblueprints/schematics/enchanter_library.litematic"
+hash = "6b24a171db8826e87ef7020c1e75d3a4ccdc490e1716d0ed6b0d55ad9eaf5d51"
+
+[[files]]
+file = "config/chopblueprints/schematics/fa_barn.litematic"
+hash = "16389cdbb1bb1de5b6fe434f0826d1ef1808e5f7ca8e1fe849a24e9b576c494c"
+
+[[files]]
+file = "config/chopblueprints/schematics/fa_barn2.litematic"
+hash = "360c9fb31b52c9fb3411c83e7f8a611d627a4263004b5362137902a71f0bc2df"
+
+[[files]]
+file = "config/chopblueprints/schematics/fa_coop.litematic"
+hash = "6f5c5528c2b6eb3e14f8601e28037586db56801a991f0a7880c2a9bb06e2a0be"
+
+[[files]]
+file = "config/chopblueprints/schematics/fa_coop2.litematic"
+hash = "6708b473ff26f16b5280a27f2346043ec98e2fe43c27c94f0e8ea3e2fab4f0e7"
+
+[[files]]
+file = "config/chopblueprints/schematics/fa_farmhouse.litematic"
+hash = "d8671dc0da60aeb319214b48abe2e197b715bce2345297fadc0b577af08df1e5"
+
+[[files]]
+file = "config/chopblueprints/schematics/fa_farmhouse2.litematic"
+hash = "0107dddd6e45bbe09efc8ff1f2521c626ce55711e0ad64fe6e8030b6749da0ce"
+
+[[files]]
+file = "config/chopblueprints/schematics/fa_stable_pen.litematic"
+hash = "311c6a539ee7ce9e4ca499e082c3449b5189bc9b586e0d9241ec4c825e454b1f"
+
+[[files]]
+file = "config/chopblueprints/schematics/fa_stable_pen2.litematic"
+hash = "cf158cfd49da6e5b2941afa681a7bcaf435d5a0eddab4ecba835e872304ea997"
+
+[[files]]
+file = "config/chopblueprints/schematics/family_home.litematic"
+hash = "78d7b29e4f7d6ae4371c2530cf705da405f9b611ad44fff9f8bbabf54b0e098b"
+
+[[files]]
 file = "config/chopblueprints/schematics/family_house.litematic"
 hash = "7b002a795ee54066bc0e67f683aef45db92472f7ee1ea43ca4ed1276250fca96"
 
 [[files]]
+file = "config/chopblueprints/schematics/fb_crop_field.litematic"
+hash = "f01ef402666fb71f1c0f1d5e061f2e558a9bfb219d3828d8dce821d3e6f94cdd"
+
+[[files]]
+file = "config/chopblueprints/schematics/fb_crop_field2.litematic"
+hash = "a7f4a7a09a3b33d6ce63bcda305d2a354e9e8a9e0ac6c1d66c864e90345c86ea"
+
+[[files]]
+file = "config/chopblueprints/schematics/fb_greenhouse.litematic"
+hash = "fc04cf73d1d1fe600274ab8b527fc49acc562c5d94cc5ac2ae3b06420eb438e1"
+
+[[files]]
+file = "config/chopblueprints/schematics/fb_greenhouse2.litematic"
+hash = "e411619d05d8de422d06767967376301c5f290dc1626a0e6586e3c3a40f0a854"
+
+[[files]]
+file = "config/chopblueprints/schematics/fb_kitchen_garden.litematic"
+hash = "dc2f145e750365ad857e6ede41adbbf3d4360cdb1a7866185bfa52859b349101"
+
+[[files]]
+file = "config/chopblueprints/schematics/fb_kitchen_garden2.litematic"
+hash = "7dff44c62ae2231102f4e52d29f1e58650b080bacc33c75cf52139d46b634e3d"
+
+[[files]]
+file = "config/chopblueprints/schematics/fb_orchard.litematic"
+hash = "1bb0713f3b5ebdfa4f99e8f711a7eb53d18fa733e1b91afc4ab1a8fdbbcda3f0"
+
+[[files]]
+file = "config/chopblueprints/schematics/fb_orchard2.litematic"
+hash = "9afae0c35158964a14925820b2227fa5366006f919d994d3d71f0b39bddead1f"
+
+[[files]]
+file = "config/chopblueprints/schematics/fc_beehive_yard.litematic"
+hash = "07119c1010bce41ca5bec0b66503c556d05e816d806d2a7a43a4a0f7341045fd"
+
+[[files]]
+file = "config/chopblueprints/schematics/fc_beehive_yard2.litematic"
+hash = "e1fb9066872f48096e5d8820fb5b7ec87f4d3a5af4cdae1daf80f982eba6a972"
+
+[[files]]
+file = "config/chopblueprints/schematics/fc_mushroom_cellar.litematic"
+hash = "bfb22cc9b8c444306f8f0a7a9d16a93969fa6e04564011d4ece98c9e192de8ac"
+
+[[files]]
+file = "config/chopblueprints/schematics/fc_mushroom_cellar2.litematic"
+hash = "3dc9a15d2e4655b8b680e8f1ffd690ce5973b9d83ecbfe81786ce232479e355e"
+
+[[files]]
+file = "config/chopblueprints/schematics/fc_root_cellar.litematic"
+hash = "a7b54635145e174082107ab8efeae9cd2341c95125a0ffccbb7bf95f2e1c0f0f"
+
+[[files]]
+file = "config/chopblueprints/schematics/fc_root_cellar2.litematic"
+hash = "5bfb7c23474dc4dd1b566e592a85fcdeea95f512033352a5bdd87864073b7e07"
+
+[[files]]
+file = "config/chopblueprints/schematics/fc_silo_granary.litematic"
+hash = "b70ac6eb6c7c8b54ba930c2a633345e65038f4d092a5911667f2e8062f24f9ee"
+
+[[files]]
+file = "config/chopblueprints/schematics/fc_silo_granary2.litematic"
+hash = "4669a8918c37889143ba6f2d5843bc409f2b34f3ad7cf74f1af84c3e60b08cf3"
+
+[[files]]
 file = "config/chopblueprints/schematics/fishermans_cottage.litematic"
 hash = "e5f87d1c22ef099bcf04f938c0686fed476531c147c7e79127200c6f76872619"
+
+[[files]]
+file = "config/chopblueprints/schematics/flyers_roost.litematic"
+hash = "6c37f9202cea12f08449995c92b90d998d1172a85879079850adacbf59db5ab4"
+
+[[files]]
+file = "config/chopblueprints/schematics/garden_arbour.litematic"
+hash = "5aec727b5d0bca226cc2e3760bd8afd112af045a55f96f89d261706b4b21823f"
 
 [[files]]
 file = "config/chopblueprints/schematics/gazebo.litematic"
@@ -3753,8 +3909,28 @@ file = "config/chopblueprints/schematics/general_store.litematic"
 hash = "010951878b52079b6193108e245c7bf008f23c83d327e589dea2079869edf2cf"
 
 [[files]]
+file = "config/chopblueprints/schematics/hillside_burrow.litematic"
+hash = "de77b5e7d53aad5aa446b80ec7c43eebfa94f0f8308a736055377c67e7d10a55"
+
+[[files]]
+file = "config/chopblueprints/schematics/knight_statue.litematic"
+hash = "bb7ea536c08de8ea969a7b5dcfdc7197504d130a256d7dcf7d3a83f3d21ac23a"
+
+[[files]]
 file = "config/chopblueprints/schematics/lamp_post.litematic"
 hash = "eda12240fb315f55ae39f73bb14f09462ef11aad70c3d6ad914557b037a6eed4"
+
+[[files]]
+file = "config/chopblueprints/schematics/lamp_sign_set.litematic"
+hash = "41fc3601b6debc99cbbfabd0892a6cecc11bc6fe229f676b341fefc3a6ef6819"
+
+[[files]]
+file = "config/chopblueprints/schematics/lighthouse.litematic"
+hash = "57ebdbb9a5bb7f89a82043e31cc24b1ff07d56f7f678c82072ce5f3b74ddf0ad"
+
+[[files]]
+file = "config/chopblueprints/schematics/mage_spire.litematic"
+hash = "0020964664903e04fc9048131b099768ab77f21ae82dddae31f20941738cfa1e"
 
 [[files]]
 file = "config/chopblueprints/schematics/market_stall_green.litematic"
@@ -3765,8 +3941,56 @@ file = "config/chopblueprints/schematics/market_stall_red.litematic"
 hash = "07620ef30055e52170b3bbfef53cabc42f1e3562e54ed75d7200fe44b640c5fa"
 
 [[files]]
+file = "config/chopblueprints/schematics/market_stalls.litematic"
+hash = "a4dd6fe08383d946438ba0ddb1ee14a9defac1c5e9d6ecc15f75984d703010aa"
+
+[[files]]
+file = "config/chopblueprints/schematics/medium_house.litematic"
+hash = "efa886a909563dc0811c764d2f784947e14ed18e37519c1c05fa1c05e2195408"
+
+[[files]]
+file = "config/chopblueprints/schematics/mushroom_cottage.litematic"
+hash = "f37897e92e543e3b8adbe702d2516a868901307625157d384cd856eaadd63e3c"
+
+[[files]]
 file = "config/chopblueprints/schematics/park_bench.litematic"
 hash = "6cbaa934d79fbf9f721383eabd96daf11ea8a1cfbae11c13872c8dbdf2fb64f8"
+
+[[files]]
+file = "config/chopblueprints/schematics/sb_supply1.litematic"
+hash = "cc87f41c4ea24a1cc69eb34a4a870b5b029546d97bf3d91898f111ee98193924"
+
+[[files]]
+file = "config/chopblueprints/schematics/sb_supply2.litematic"
+hash = "a041c0e6a2ec83b9a6b18b10af01dc67d9c8ebf2dee5615c757d947877c133ca"
+
+[[files]]
+file = "config/chopblueprints/schematics/sb_supply3.litematic"
+hash = "78e7b528420b454a06aedc1694867a37dfb29f93a9b9722a7243e8d0e3f9698d"
+
+[[files]]
+file = "config/chopblueprints/schematics/schoolhouse.litematic"
+hash = "d3ef221d41f6386351833a26c4af71991e68ee96bd3685023653d87edacb3962"
+
+[[files]]
+file = "config/chopblueprints/schematics/schoolhouse_v3.litematic"
+hash = "73734a6b4997c82fb8de05e9890605b572a25fd1272a45693b2e8a1c38ad7f28"
+
+[[files]]
+file = "config/chopblueprints/schematics/sg_store1.litematic"
+hash = "eabf9b22d9d781d065cb5b1f0b8a173e0e339cafccdc20c91247a5d2be9853df"
+
+[[files]]
+file = "config/chopblueprints/schematics/sg_store2.litematic"
+hash = "1d15f10e98f6451bba2d67b3e34cd9f24e5adc8d77d01c798430cf22cfef5b80"
+
+[[files]]
+file = "config/chopblueprints/schematics/sg_store3.litematic"
+hash = "c100f1db4fd3876f902b12138b503e0853acd2298d8ecfb50ae59b3b9ed1d825"
+
+[[files]]
+file = "config/chopblueprints/schematics/small_cottage.litematic"
+hash = "397835643e88f65cb5e9bcea2194170c2fb5459298b0a03e543303177d4ed2a3"
 
 [[files]]
 file = "config/chopblueprints/schematics/smithy.litematic"
@@ -3777,24 +4001,140 @@ file = "config/chopblueprints/schematics/snowy_cabin.litematic"
 hash = "7e577580f63bb41ec1c41c44a19813568cb86b959144522486b048befa0ab0c8"
 
 [[files]]
+file = "config/chopblueprints/schematics/sr_restaurant1.litematic"
+hash = "840fdf7b07b133dda59ecab88c92e81bc1c2f24f9350353078316673b24c8364"
+
+[[files]]
+file = "config/chopblueprints/schematics/sr_restaurant2.litematic"
+hash = "bea52bb0b3a43a1e501a52b51ed49bd0adc1d883bce2ab6007a71f0d54b45814"
+
+[[files]]
+file = "config/chopblueprints/schematics/sr_restaurant3.litematic"
+hash = "4fc2edf335ac9257536bc4e74a447dd6318308b86884206d94f6bc385324e84f"
+
+[[files]]
 file = "config/chopblueprints/schematics/starter_cottage.litematic"
 hash = "85bb709a4058e7472ddda18923dd45953627152fa7b7e28df0e333f8b04cca55"
+
+[[files]]
+file = "config/chopblueprints/schematics/starter_hut.litematic"
+hash = "efb635143bf40fec1b7ca9ff50c17773d3df98f21d04a182634acb1fbfe71a92"
 
 [[files]]
 file = "config/chopblueprints/schematics/stone_manor.litematic"
 hash = "064f7f9458861ccc07cb71723bc7395afae0f999e321f16280f202767a1b4bcf"
 
 [[files]]
+file = "config/chopblueprints/schematics/stone_watchtower.litematic"
+hash = "1bfbed1db5a4583dd636926ecf0ef25a1a9288421fa0d1700f75838243fbc5b8"
+
+[[files]]
 file = "config/chopblueprints/schematics/tavern_inn.litematic"
 hash = "c7c87082c59fb024639f1e3cc86e9b40d8b4d1bb93eb103d259aa3610b19848e"
+
+[[files]]
+file = "config/chopblueprints/schematics/tiered_fountain.litematic"
+hash = "a3ea0b7c6c484dddea7f486aff2bf4f8c82cedf905352aa15c128c208c89ef8f"
 
 [[files]]
 file = "config/chopblueprints/schematics/town_well.litematic"
 hash = "adb33b5975761bfa9d14e99549d42ec374c5867da5f46867964e268b67968134"
 
 [[files]]
+file = "config/chopblueprints/schematics/townhouse.litematic"
+hash = "a938d4c9180afbb3ab07cd25aefabe18a456e38adeacb9a44ecf610592e79eb2"
+
+[[files]]
+file = "config/chopblueprints/schematics/toy_workshop.litematic"
+hash = "1f46877da50d11fdb9ae971bd2bd507d81143c9fe45a58b5117a1fc39bc3e3e4"
+
+[[files]]
 file = "config/chopblueprints/schematics/tree_plaza.litematic"
 hash = "34c697db213d680a137a872a35fcd696ca7bd8ce5acb06a67c30c1dfaaf4c598"
+
+[[files]]
+file = "config/chopblueprints/schematics/treehouse.litematic"
+hash = "54d10110b2202c49116922e88ea529bf93db502e26300549a1da8ccff65dd723"
+
+[[files]]
+file = "config/chopblueprints/schematics/village_stone_school.litematic"
+hash = "8af8e6e0cb3991500ee26bf54547303c4ea6cdbd715aefa70cc890bb5e4d2140"
+
+[[files]]
+file = "config/chopblueprints/schematics/villager_armorer.litematic"
+hash = "8769d6d43b2df4f2bfc025697ab1f9c526c93cd7bdf4e9e909ddde4500668192"
+
+[[files]]
+file = "config/chopblueprints/schematics/villager_butcher.litematic"
+hash = "e5d2c9b3a6cab54aa25c5e717e4067bb83e4263cb30d22e7cd0c8064b69610f4"
+
+[[files]]
+file = "config/chopblueprints/schematics/villager_cartographer.litematic"
+hash = "8f1407f18a1174691b1997ae0770bbc4bffc35e08477d465ea03214a356781fc"
+
+[[files]]
+file = "config/chopblueprints/schematics/villager_cleric.litematic"
+hash = "4bbe2c75afda210aa75ad28805484322587a1f0aacf3c38983e00d178861b9c8"
+
+[[files]]
+file = "config/chopblueprints/schematics/villager_farmer.litematic"
+hash = "59bf94ce75ea81cc1660cbe5fc3c1edf3b4d334f945d9adccc1743166c77edf8"
+
+[[files]]
+file = "config/chopblueprints/schematics/villager_fisherman.litematic"
+hash = "b26c4afb59f53f884b9ef52a099a4757e93b4bb7e746c83d92992d510d96449e"
+
+[[files]]
+file = "config/chopblueprints/schematics/villager_fletcher.litematic"
+hash = "60f4a1d16d902ecca920b98f58dee7e0e040b64012e1f737a28186791f807abd"
+
+[[files]]
+file = "config/chopblueprints/schematics/villager_leatherworker.litematic"
+hash = "98cbff4a2eceb1796ad76395a00d354a6be13792616a630b7ae3c37ec3d16179"
+
+[[files]]
+file = "config/chopblueprints/schematics/villager_librarian.litematic"
+hash = "b3d9d87cb0363662f14f5da30cd13950740c3562edf035d748e2f6eea25fbda8"
+
+[[files]]
+file = "config/chopblueprints/schematics/villager_mason.litematic"
+hash = "6ba66ad2115feb25e4b7b0ca479d5b10dfe6645cf1f19ccf208c85ef4befa07a"
+
+[[files]]
+file = "config/chopblueprints/schematics/villager_nitwit_a.litematic"
+hash = "27915f633f300f7374fde3c3093f042d4e77d68bb31d76b56f46f31143ffcd3d"
+
+[[files]]
+file = "config/chopblueprints/schematics/villager_nitwit_b.litematic"
+hash = "bc9d386bdd0b31f9b4fd031c23b2efcadf9ecf8eb1b6c0c80426a3a3864eb9c9"
+
+[[files]]
+file = "config/chopblueprints/schematics/villager_nitwit_c.litematic"
+hash = "6f892a5b3e529f784f9dd91b1f0b991ce960e2b52da7d42b576b81f46aeeca4b"
+
+[[files]]
+file = "config/chopblueprints/schematics/villager_shepherd.litematic"
+hash = "0a0a9bf5a44a68a4510e13fad298d92018f431391c0d6226e9d5f96b5910d08a"
+
+[[files]]
+file = "config/chopblueprints/schematics/villager_toolsmith.litematic"
+hash = "b8ab2fdd1463908ca4e79358f4806e71e53b5bbf4c5d5eb6b47d17b188d375b8"
+
+[[files]]
+file = "config/chopblueprints/schematics/villager_weaponsmith.litematic"
+hash = "322480c2acf9957c4155d8e4b5845cbeb372f6556c1ee02c1828ff2d1a73967c"
+
+[[files]]
+file = "config/chopblueprints/schematics/windmill.litematic"
+hash = "ae7d5beefda9e483d078881fb0b2cd35ad13148d4bdf415c0b304fd7a57ad76f"
+
+[[files]]
+file = "config/chopblueprints/schematics/wishing_well.litematic"
+hash = "aab8b1b93e5a5b4d2d51865340626c427bf0591fa03929bf2d1c34bfd686123d"
+
+[[files]]
+file = "config/chopblueprints/schematics/wizard_tower.litematic"
+hash = "5ac2f5681d503b63d753e59cbca0435b12e53c79b648dbac5a259864ccc0d484"
 
 [[files]]
 file = "config/chopcolonylooks-common.toml"
@@ -3821,16 +4161,16 @@ file = "config/chunky/config.json"
 hash = "c7384a22595488f79f3125b22cc175eb729267267807a084479419349797abc8"
 
 [[files]]
+file = "config/cinematic-client.toml"
+hash = "d2d5ff2fe2b4e06107ed0969d932774a6a5c4eeed925bd1e4c8f3697be3b351f"
+
+[[files]]
 file = "config/cinematic_delight.properties"
 hash = "3484705f08233f01ba63504874a0723c045bb4c7193e204ba90a038cb97cb046"
 
 [[files]]
 file = "config/cinematic_respawn.properties"
 hash = "609c32f8008d0e994ded408beeae55783bfdfdffbdfb0a23417448cbef8cd996"
-
-[[files]]
-file = "config/cinematic-client.toml"
-hash = "d2d5ff2fe2b4e06107ed0969d932774a6a5c4eeed925bd1e4c8f3697be3b351f"
 
 [[files]]
 file = "config/cinematiczoom-client.toml"
@@ -3851,7 +4191,7 @@ hash = "9d7e2db3fb92440a7acb2b9af73f7b2e01817b6ee07d306edf929040b967680a"
 
 [[files]]
 file = "config/colonyautopilot-server.toml"
-hash = "16687cb583bb8fbc2cfc2e7b2d03920c8d7b2a526102d6ed3e949bad92088a64"
+hash = "14d62a71384df4f5b1051d4dd4257a0aa77d1b563688faec057e8f7682c135ec"
 
 [[files]]
 file = "config/comforts-common.toml"
@@ -3902,10 +4242,6 @@ file = "config/crash_assistant/config.toml"
 hash = "44c653e1cb4b4aeffadf676729566c1770b6130f29fd46ade9765b91aa04edde"
 
 [[files]]
-file = "config/crash_assistant/crash_assistant_localization_overrides/README.md"
-hash = "943e1c3672b8a03f27519b357091133205119c7b3db2fcc4c25b597cabf8926d"
-
-[[files]]
 file = "config/crash_assistant/scripts/log_analysis/example.jexl"
 hash = "adde7e5e42b9d716f14a9bc49797999a21a0ee05cc67e71410a232f830115b3b"
 
@@ -3918,12 +4254,12 @@ file = "config/crashutilities-server.toml"
 hash = "abbfc316f0390d239613ba0573af531e3fb4d56349c7b373a04eedf2ea9fdaab"
 
 [[files]]
-file = "config/creativecore.json"
-hash = "5f08d0878d7f89c6b4c947a49dce368d7738255d44fecf9aad59ec6ae8a4fcef"
-
-[[files]]
 file = "config/creativecore-client.json"
 hash = "acb6c8c1394d4d6f2d0c98d5c314c5ef8ad34b8a76f0a420fc596733bcbc51ac"
+
+[[files]]
+file = "config/creativecore.json"
+hash = "5f08d0878d7f89c6b4c947a49dce368d7738255d44fecf9aad59ec6ae8a4fcef"
 
 [[files]]
 file = "config/cristellib/auto_config_settings.json5"
@@ -4139,12 +4475,12 @@ file = "config/enhancedcelestials2core/mixins.properties"
 hash = "36b0d118a1924aa3f2436fa16cc46a366c9a7f138765ae86caec05977be98bd5"
 
 [[files]]
-file = "config/enhancedcelestials2core/translations.json"
-hash = "ca187fe5c82c892b512d33479b28c0ade281734322ad2261732654cb3fb52d88"
-
-[[files]]
 file = "config/enhancedcelestials2core/translations-cache/en_us.json"
 hash = "55fc6a4af772125855fda14dd2553f84f0a1da5d8371c266f794355903acb2d8"
+
+[[files]]
+file = "config/enhancedcelestials2core/translations.json"
+hash = "ca187fe5c82c892b512d33479b28c0ade281734322ad2261732654cb3fb52d88"
 
 [[files]]
 file = "config/enhancedcelestials2defaultlunarevents/translations-cache/en_us.json"
@@ -4223,12 +4559,140 @@ file = "config/fancymenu/assets/chop/icon_64.png"
 hash = "d69cc1a6165fe27bd8b5bef37b7fd6797bce67060b02441ab6eb3628b16535a7"
 
 [[files]]
+file = "config/fancymenu/assets/chop/starlight/aurora.apng"
+hash = "4cfd3e0f9a88a24ff7d673dd09840aaf11df70292c70f0ed12eb79356bedabf9"
+
+[[files]]
+file = "config/fancymenu/assets/chop/starlight/btn_a.png"
+hash = "00a12bfdcf1eacf7742f5ccce3d0e93f944453bb37833d4b7ba0a3f7740ac7ed"
+
+[[files]]
+file = "config/fancymenu/assets/chop/starlight/btn_a_hover.png"
+hash = "c7db2df9ba0dc5d6f7e2f6344566159c788e7bb799a01411af326c8fbd980c67"
+
+[[files]]
+file = "config/fancymenu/assets/chop/starlight/btn_b.png"
+hash = "f22851c73a9ee86bd39967dafca70f0e9db134aa1ef54efaa56f3f6330857ca0"
+
+[[files]]
+file = "config/fancymenu/assets/chop/starlight/btn_b_hover.png"
+hash = "9eb3857e99cb46114570db686c050d61539bd63c35ec5d4082d9b6610e307b53"
+
+[[files]]
+file = "config/fancymenu/assets/chop/starlight/btn_c.png"
+hash = "325f7f1f6e55fddd40a6a7890225c4c0f82565d3a2ca02980f5418d5b08690cd"
+
+[[files]]
+file = "config/fancymenu/assets/chop/starlight/btn_c_hover.png"
+hash = "1710d99d6a17a9dca7124f22a2e21eb73793d4502375c9cec8ac281dce749068"
+
+[[files]]
+file = "config/fancymenu/assets/chop/starlight/btn_d.png"
+hash = "17864c7682f3a1d4e92e154b3b45efc1cb3fd51ab0328be9ce1e56e023202cf2"
+
+[[files]]
+file = "config/fancymenu/assets/chop/starlight/btn_d_hover.png"
+hash = "767a0f12829ff80568408eed7e00d923f04ee8795ed32cd9d6e8ec1b73fc6635"
+
+[[files]]
+file = "config/fancymenu/assets/chop/starlight/btn_e.png"
+hash = "dc9bdb83dc7dfcd1413e89f32ed7f5ea07bb278602a8addab1c9c7271289cf70"
+
+[[files]]
+file = "config/fancymenu/assets/chop/starlight/btn_e_hover.png"
+hash = "a4eefc3f12cffb3aae4c8f6e19bf2a6667de24e2fb979c023478e9ea24f64681"
+
+[[files]]
+file = "config/fancymenu/assets/chop/starlight/btn_half_a.png"
+hash = "5bb1ac661ed7800ac6760e699d3396c666afddce285e68fa60e90219f508bb5f"
+
+[[files]]
+file = "config/fancymenu/assets/chop/starlight/btn_half_a_hover.png"
+hash = "2d3c7fc158c04a569f54ad573beae92e334dd49b20d0746be5f3cf707ade547b"
+
+[[files]]
+file = "config/fancymenu/assets/chop/starlight/btn_half_b.png"
+hash = "c24e0b1522ca622e8e2e19ef70a39705bb4667cc9f3039d53bbcbd62c7a9b2bc"
+
+[[files]]
+file = "config/fancymenu/assets/chop/starlight/btn_half_b_hover.png"
+hash = "8553d3879a7e3f0ada723b46cb41634afaa924ec08ac7a45ec9e896db388f99c"
+
+[[files]]
+file = "config/fancymenu/assets/chop/starlight/btn_square.png"
+hash = "966b00b3f9215561b7a1d818d5a49b1841f96e1b6b655244cfc20d3ba9832835"
+
+[[files]]
+file = "config/fancymenu/assets/chop/starlight/btn_square_hover.png"
+hash = "df0af45cefa070d3b25249ea4e53956e363462edbf9a5493efd2744118821c2d"
+
+[[files]]
+file = "config/fancymenu/assets/chop/starlight/footer_shade_l.png"
+hash = "f62321083e5515076c4839420a8ffe8eede7eebbe5faf8d95815963aa17674c4"
+
+[[files]]
+file = "config/fancymenu/assets/chop/starlight/footer_shade_r.png"
+hash = "0b30fc188ff9438cf5f812c4e0a6c3f5aae34726855dbdfbeb733c88c6e5bd03"
+
+[[files]]
+file = "config/fancymenu/assets/chop/starlight/foreground.png"
+hash = "f6023ff378dedf3af0c6d427f1676a0eee7eaba717049ff71e6025c8c6b0b374"
+
+[[files]]
+file = "config/fancymenu/assets/chop/starlight/intro_star.apng"
+hash = "9cbbd44de549dab68844551e125c2398a0cb06245dc55b9e17af80ca1d970af0"
+
+[[files]]
+file = "config/fancymenu/assets/chop/starlight/lake.png"
+hash = "2ad59aada7c803ea49bfd789ae4ba12ee71bd1dc1f2048e7d7fc82d76c02fb30"
+
+[[files]]
+file = "config/fancymenu/assets/chop/starlight/lake_glow.apng"
+hash = "4e343f991fe6c2ac5731bedceaf0b6e780753321538cc463f5de4459a6edd9be"
+
+[[files]]
+file = "config/fancymenu/assets/chop/starlight/logo.apng"
+hash = "c4c0143d451a69436a13924b9328d9233aa92b6f2884701b3421bc77d9d909ba"
+
+[[files]]
+file = "config/fancymenu/assets/chop/starlight/logo.png"
+hash = "6f09aed583bf231ba6ebd3a20502cbcb9b4c95aec1ba29dd0c807c91d3b8e346"
+
+[[files]]
+file = "config/fancymenu/assets/chop/starlight/menu_shade.png"
+hash = "b2454ad9c4d777d653579b0b396d0b801167fb84ac976f55d3fc668f52e86169"
+
+[[files]]
+file = "config/fancymenu/assets/chop/starlight/mountains.png"
+hash = "abb2acfab14fb8e01bbb90ae5becd0446d75470bc37b560cb67e778a3d50097f"
+
+[[files]]
+file = "config/fancymenu/assets/chop/starlight/shore.png"
+hash = "91ffb924a77ae2488dfe64b69b84d40940518b980ec9a308bd17e249fa7abc23"
+
+[[files]]
+file = "config/fancymenu/assets/chop/starlight/shore_lights.apng"
+hash = "553616abd771ff6a2bc19303e715b0deb2fbdf6c61aa75e3009d9559bc785ac7"
+
+[[files]]
+file = "config/fancymenu/assets/chop/starlight/sky.png"
+hash = "e81c5951d269d2223e4d0cc542c98d6f060b35e0bdb2cdaf7af503ee1e3120e6"
+
+[[files]]
+file = "config/fancymenu/assets/chop/starlight/sleigh.apng"
+hash = "8df32af6e9fd20b3f25c22193c85c95b18942ee79af7e5c939708f1380ea75e4"
+
+[[files]]
 file = "config/fancymenu/custom_gui_screens.txt"
 hash = "ff492043eaf454c46e949d5eef32ece90cc5a19feb50a161dd29a43b5732c880"
 
 [[files]]
 file = "config/fancymenu/customizablemenus.txt"
 hash = "9f0ada5a7f0193d2d717d1c1736f545f5235c2597213731493b97488617ebbf2"
+
+[[files]]
+file = "config/fancymenu/customization/chop_starlight_title.txt"
+hash = "7bc929fe0d12374e8649ff527fdc376e479578834f942d4dea037f3ffa99b944"
 
 [[files]]
 file = "config/fancymenu/legacy_checklist.txt"
@@ -4304,7 +4768,7 @@ hash = "d1403e0740a32154a671d919d03674b27168b3d37353a5c1e365c7069808f920"
 
 [[files]]
 file = "config/festivity-client.json"
-hash = "f0c8757ec9ea7047e0f84a7b17fb77dc5e84e0efa15c3864fbbd57e741965f2b"
+hash = "80c2e1ad197bdfed9ca8ce36d86e40453936d73121053f68d152f6367a4b2af0"
 preserve = true
 
 [[files]]
@@ -4330,6 +4794,10 @@ hash = "586b35a2681e6326a6ecde72509d6c1554f5b18b41defb768d6d1570b7c71f8e"
 [[files]]
 file = "config/ftblibrary-client.snbt"
 hash = "c3bd09d697069d294aa3805ce3105c48a80333aa2eb5b8464e2f2c1ba35e64c4"
+
+[[files]]
+file = "config/ftbquests-client.snbt"
+hash = "1032e8651b80ddc5ddc712a56ae0d5a3408e9c28d5dcac2578705cce9ea4bcd0"
 
 [[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
@@ -4480,10 +4948,6 @@ file = "config/ftbquests/quests/lang/en_us.snbt"
 hash = "084a1cb1421745b5c10aac5aff82b71476a537dbde84b6b85aae55d9495335e7"
 
 [[files]]
-file = "config/ftbquests-client.snbt"
-hash = "1032e8651b80ddc5ddc712a56ae0d5a3408e9c28d5dcac2578705cce9ea4bcd0"
-
-[[files]]
 file = "config/ftbteams-server.snbt"
 hash = "61b37c30c24d841f4d993e933df0d60f198fbcf06671a87a73b9a23f8434858d"
 
@@ -4605,7 +5069,7 @@ hash = "500a25894da7e973ca30987b10b52c21962a16cc1b7e09323ebd2e0ab03dc060"
 
 [[files]]
 file = "config/immersive_optimization.json"
-hash = "3c61da907d33f559887f9832c679bfef05e91cf4eb67271638fa2ea02e317a0b"
+hash = "57f42d02b7ae5f08239edd8d03431a39ac83e87d29ac101c4f7d131a2ee0aa39"
 
 [[files]]
 file = "config/immersiveoverlays.json"
@@ -4616,13 +5080,13 @@ file = "config/inventoryessentials-common.toml"
 hash = "440658632c045fbcf64cdf6cbd48a64c46e882e3b6dff6aaff2610fffee564ed"
 
 [[files]]
+file = "config/iris-excluded.json"
+hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
+
+[[files]]
 file = "config/iris.properties"
 hash = "bbe5c75e8e677df9d322f1b33f6f5fcbe311470c373e1cf08a17e2fc085a1efd"
 preserve = true
-
-[[files]]
-file = "config/iris-excluded.json"
-hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
 file = "config/ironfurnaces-common.toml"
@@ -4633,20 +5097,20 @@ file = "config/irons_jewelry-server.toml"
 hash = "c1322190d23589bd63d45577b340904f45f73a246690b514d468e68f4b24d350"
 
 [[files]]
-file = "config/irons_spellbooks_spell_config/global_config.json"
-hash = "7a8fd5e37e183cccd59a72a4af0b9e1fe1b4d930cd034b2f11da7307a8741580"
-
-[[files]]
-file = "config/irons_spellbooks_spell_config/irons_spellbooks/example.txt"
-hash = "a28ee744fae8091e9124f76e6261610ec7af89c51c75ed6c6f5df86d3ae15491"
-
-[[files]]
 file = "config/irons_spellbooks-client.toml"
 hash = "6beb668c942a607fd602e65ebec4281939eb0122c4fff02f01336bb47d257963"
 
 [[files]]
 file = "config/irons_spellbooks-server.toml"
 hash = "60433b671b895f0de388c1baa7aeb7c1dcd2dbd93622e0f3d7128b77daf8be11"
+
+[[files]]
+file = "config/irons_spellbooks_spell_config/global_config.json"
+hash = "7a8fd5e37e183cccd59a72a4af0b9e1fe1b4d930cd034b2f11da7307a8741580"
+
+[[files]]
+file = "config/irons_spellbooks_spell_config/irons_spellbooks/example.txt"
+hash = "a28ee744fae8091e9124f76e6261610ec7af89c51c75ed6c6f5df86d3ae15491"
 
 [[files]]
 file = "config/item_descriptions.toml"
@@ -4862,6 +5326,18 @@ file = "config/midnightlib.json"
 hash = "b14c45c6447f9ee5474d70784a2ef96731abbeca1e92485b7599e76e9dce1444"
 
 [[files]]
+file = "config/minecolonies-client.toml"
+hash = "a08b7311d200f0c4576c774d3ce2573c9c28df2faa959b5428bcdf074a228964"
+
+[[files]]
+file = "config/minecolonies-common.toml"
+hash = "b7308712fbb5044fff1f8354302921fad9e19b053da60d5c0c69f4c4c819a37a"
+
+[[files]]
+file = "config/minecolonies-server.toml"
+hash = "9b9d37f333a23e4ba5f65e3f744c6d51d5d88e18c7635e4cb846db9842db65df"
+
+[[files]]
 file = "config/minecolonies_compatibility-server.toml"
 hash = "7a888c4771e22c2b98f6a71e4974bfa61bd5b8b5aeac9545cb9aea42732618b5"
 
@@ -4882,18 +5358,6 @@ file = "config/minecolonies_tweaks-server.toml"
 hash = "2756f2acfc48739174ab42dd53fabb8deabb75a8e876215ad675829da2c85580"
 
 [[files]]
-file = "config/minecolonies-client.toml"
-hash = "a08b7311d200f0c4576c774d3ce2573c9c28df2faa959b5428bcdf074a228964"
-
-[[files]]
-file = "config/minecolonies-common.toml"
-hash = "b7308712fbb5044fff1f8354302921fad9e19b053da60d5c0c69f4c4c819a37a"
-
-[[files]]
-file = "config/minecolonies-server.toml"
-hash = "b8bf4f8cabc38ad7633c64ccc71558477fa9a504a867883fd6af7a19f425fc70"
-
-[[files]]
 file = "config/moblassos-server.toml"
 hash = "8f98948d3267bd75dae7a09c788cc731adb6f3ffe9fd3565c63186e8c76691cc"
 
@@ -4907,7 +5371,7 @@ hash = "72ca2bcea2a9946a3a54842f14eff6f7b47d8fc96ef497c1b56406643b153fd7"
 
 [[files]]
 file = "config/modernfix-mixins.properties"
-hash = "05fdaba6ae0068beb33b5e3c37c8b45e2285f5f6ea1c76ab534757f65e3449cd"
+hash = "76b5fdc8f3af2f29cee57194290874d715f0f627b3bdbc9d9093b5b5e85bfa58"
 
 [[files]]
 file = "config/moonlight-client.toml"
@@ -4920,10 +5384,6 @@ hash = "a6d5e783dc1469e925d4cf62f17a94ee2dff4ff025d9ed9e61b129581019cdf3"
 [[files]]
 file = "config/moreculling.toml"
 hash = "5ed4b2cebc79ba68039e13f409b4b8d9fd12d9b131fd7f58724af1e4ad976f52"
-
-[[files]]
-file = "config/MouseTweaks.cfg"
-hash = "4069ce1a439d8c37453c1b1e9f2037e0942674c7e48723a39b37eab245792ad4"
 
 [[files]]
 file = "config/music_delay_reducer.json"
@@ -4962,36 +5422,12 @@ file = "config/neruina.json5"
 hash = "bfa343775801d4708d39e86b5fa4893a18185f190f2799a8b6ad828e96027073"
 
 [[files]]
-file = "config/NoChatReports/NCR-Client.json"
-hash = "edfe78d985fe67dce28104f3d87673e94c89134144451c291ecedcd2e2c3b480"
-
-[[files]]
-file = "config/NoChatReports/NCR-Common.json"
-hash = "0eaad2630bd70ade719f7810e805810ada25379269ea194e43d3eea30c51dec0"
-
-[[files]]
-file = "config/NoChatReports/NCR-Encryption.json"
-hash = "0f61ac30bfc78653a30d715f793e30a6a43d6715106706487efd0aea5d43a84c"
-
-[[files]]
-file = "config/NoChatReports/NCR-ServerPreferences.json"
-hash = "df32843b853e0a493ef3a9b1e39276818294353fbb0d833f7f61e77da0f5bca1"
-
-[[files]]
-file = "config/NoChatReports/README.md"
-hash = "c52b76ccad2bd1063a22c7f6bb9e7c5db6b00fb53a6fd605585972ee0e5fc01f"
-
-[[files]]
 file = "config/notenoughanimations.json"
 hash = "f72dc2bce12a55066bd33e50c47b1ad33b1bdda65778cb5653d876e1fec3694d"
 
 [[files]]
 file = "config/openloader/options.json"
 hash = "aecd2d223c33257182654d3e8d5286c414508706fa0f0f33b868d4c1c9b7b786"
-
-[[files]]
-file = "config/openloader/packs/1_FreshAnimations_v1.11.2_1.20+.zip"
-hash = "3a36e09638aa72f3b6e36fcfbcb4f9a3ba31a03b09e777466034bf75827c157e"
 
 [[files]]
 file = "config/openloader/packs/10_Chops_No_Blood_Moon.zip"
@@ -5022,16 +5458,16 @@ file = "config/openloader/packs/17_chop_christmas_caves_v1b.zip"
 hash = "855970bc80fe167b0e79cbceec3176e2d74a7257d9bf428810ca21a5f9346253"
 
 [[files]]
-file = "config/openloader/packs/18_chop_festivity_pets.zip"
-hash = "bf52e19d3e73f7b32dfbb820eee7df8bc170f38cef760e0dbb86ddd103c25e3b"
-
-[[files]]
 file = "config/openloader/packs/18_Chops_Large_Dungeons_v6.zip"
 hash = "4e41cb0aa54fd11474795776400027c954f54acdb92135f131b44f5b7ea8168d"
 
 [[files]]
-file = "config/openloader/packs/2_FreshCompats_v1.6.zip"
-hash = "0fe5e8edb0d7806fe8aa703ce61a6f2f2ec6ed0dd2e1afbf7ee617a33321445f"
+file = "config/openloader/packs/18_chop_festivity_pets.zip"
+hash = "bf52e19d3e73f7b32dfbb820eee7df8bc170f38cef760e0dbb86ddd103c25e3b"
+
+[[files]]
+file = "config/openloader/packs/1_FreshAnimations_v1.11.2_1.20+.zip"
+hash = "3a36e09638aa72f3b6e36fcfbcb4f9a3ba31a03b09e777466034bf75827c157e"
 
 [[files]]
 file = "config/openloader/packs/20_Chops_Winter_Critters_Spread_v2c.zip"
@@ -5043,7 +5479,7 @@ hash = "bc95a98b8e7c0a96e21dd116018a1e5989b9c7303310c6a55a8d4735df6f4b4c"
 
 [[files]]
 file = "config/openloader/packs/21b_Chops_Christmas_Music_Ambient_RP.zip"
-hash = "25d643ccd4a7951319a52f8739601c097c9caccd549f6cd023fbd923d24ba1dc"
+hash = "ebefcc1daca139fd1b78456fda20486107d5953618754f9590e7b12983436406"
 
 [[files]]
 file = "config/openloader/packs/22_Chops_Botany_Pots_Crops_v4.zip"
@@ -5090,20 +5526,8 @@ file = "config/openloader/packs/29_Chops_Secret_Structure_Tags_v1.zip"
 hash = "2ad9b8f33c4fcd1651c1b312c8655f3ef339802e98df6c6d4883ee81fbad8ea5"
 
 [[files]]
-file = "config/openloader/packs/34_Chops_MCA_Dungeon_Quests_v1.zip"
-hash = "dd9519f491608b1e527428eea031f6ef42ebf5b99bf4b1a9b6c35ec3734e7968"
-
-[[files]]
-file = "config/openloader/packs/35_Chops_Festive_Lootr.zip"
-hash = "c854d188fd66bc85dbc2502ec100ba85b9ccd47e77a07d668cab01f1b4f73c6b"
-
-[[files]]
-file = "config/openloader/packs/36_Chops_Creature_Pages_v1.zip"
-hash = "adad4d761d47b3cc3402ba8c430b4a11006a675dd566d3cd670cccbb1077827b"
-
-[[files]]
-file = "config/openloader/packs/3_FA+All_Extensions-v1.10.1.zip"
-hash = "10bcd8cfec9c70694ceaf37ec52e4b69f3a9b2fcab2ba67f202d6cbfcb7a38c9"
+file = "config/openloader/packs/2_FreshCompats_v1.6.zip"
+hash = "0fe5e8edb0d7806fe8aa703ce61a6f2f2ec6ed0dd2e1afbf7ee617a33321445f"
 
 [[files]]
 file = "config/openloader/packs/30_Chops_Minimap_Faces_v6.zip"
@@ -5124,6 +5548,30 @@ hash = "bf28678d5f43f56cf3f81b750a418905ed894b6ea00ad88d7abf0f137dc92135"
 [[files]]
 file = "config/openloader/packs/33_Chops_Weeping_Witch_Camp_v3.zip"
 hash = "5729176ac0397c01cf09277969a70d206c5332a22654d2d02ea3358b6c7a4721"
+
+[[files]]
+file = "config/openloader/packs/34_Chops_MCA_Dungeon_Quests_v1.zip"
+hash = "dd9519f491608b1e527428eea031f6ef42ebf5b99bf4b1a9b6c35ec3734e7968"
+
+[[files]]
+file = "config/openloader/packs/35_Chops_Festive_Lootr.zip"
+hash = "c854d188fd66bc85dbc2502ec100ba85b9ccd47e77a07d668cab01f1b4f73c6b"
+
+[[files]]
+file = "config/openloader/packs/36_Chops_Creature_Pages_v1.zip"
+hash = "adad4d761d47b3cc3402ba8c430b4a11006a675dd566d3cd670cccbb1077827b"
+
+[[files]]
+file = "config/openloader/packs/37_Chops_Creature_Rumours_v1.zip"
+hash = "926fdd998c999b6f041c0de3c934b36d51d1a7f89ebd46608ebc66e46dd70e3f"
+
+[[files]]
+file = "config/openloader/packs/38_Chops_Hearthkin_Quests_v1.zip"
+hash = "fcf8a341a1a61978c6e2e018f4070b86a65d8ff36ecf1e781af6a1e121ac059a"
+
+[[files]]
+file = "config/openloader/packs/3_FA+All_Extensions-v1.10.1.zip"
+hash = "10bcd8cfec9c70694ceaf37ec52e4b69f3a9b2fcab2ba67f202d6cbfcb7a38c9"
 
 [[files]]
 file = "config/openloader/packs/41_Chops_Animal_Spawn_Groups_x06_POSTPREGEN.zip"
@@ -5182,16 +5630,16 @@ file = "config/patpat/patpat/ignore_mob_list.txt"
 hash = "d491d7b4e466e26a446950eacb0b3bea39d7593e7d384c81b4f7b26032aaf775"
 
 [[files]]
-file = "config/patpat/patpat/patpat.json5"
-hash = "3976038ba6a75a535ed0f6eb9860dd77390bb967982cc291648ebfc2beb2ae92"
+file = "config/patpat/patpat/patpat-client-stats.json5"
+hash = "50d2d849ecaeffdabe0d4e3528797a5094efd3c1dcba553b26b1467fca650a00"
 
 [[files]]
 file = "config/patpat/patpat/patpat-client.json5"
 hash = "a95f20656b64b6535dbb5b59c7a6081e72dec4fbed106a09fe4405eba59f4fbf"
 
 [[files]]
-file = "config/patpat/patpat/patpat-client-stats.json5"
-hash = "50d2d849ecaeffdabe0d4e3528797a5094efd3c1dcba553b26b1467fca650a00"
+file = "config/patpat/patpat/patpat.json5"
+hash = "3976038ba6a75a535ed0f6eb9860dd77390bb967982cc291648ebfc2beb2ae92"
 
 [[files]]
 file = "config/patpat/patpat/proximity_packet_servers_whitelist.txt"
@@ -5560,7 +6008,7 @@ hash = "d953af1457a8cb242fa5cde67a51ce0ce8717031c4adc786b522118c2cc573c5"
 
 [[files]]
 file = "config/roadweaver/roadweaver.json"
-hash = "059f806a3eb5acc5230d7ceaf244b654833a36c2111384f922154f6a00ea4bb1"
+hash = "7b1865a1aca1fb46aaf5e5aab3acba4c4298dd612756c3ab62f9f942eadd3425"
 
 [[files]]
 file = "config/roadweaver/structure_selection.json"
@@ -5635,13 +6083,13 @@ file = "config/snowundertrees-common.toml"
 hash = "a2ae12b7afaa50dc684bca952bc81afef46cc83fa43579627a092ed0173b2064"
 
 [[files]]
-file = "config/sodium-extra.properties"
-hash = "a2f1b47c1eaa119ab34727f1d43c2506cb3d7f17ba8fb4efb49e20c8e0b58e70"
-
-[[files]]
 file = "config/sodium-extra-options.json"
 hash = "51c21638ecf94651916ae52127579454dedd2ad553a69c13be757a8b5f0c0b1e"
 preserve = true
+
+[[files]]
+file = "config/sodium-extra.properties"
+hash = "a2f1b47c1eaa119ab34727f1d43c2506cb3d7f17ba8fb4efb49e20c8e0b58e70"
 
 [[files]]
 file = "config/sodium-fingerprint.json"
@@ -5709,16 +6157,16 @@ hash = "bfe02207bb7aec1bac8a25755a97f3a74621f8f92cacde4125a8b459c7cc2aa7"
 
 [[files]]
 file = "config/sound_physics_remastered/soundphysics.properties"
-hash = "d29dede3f214ee4b1aa03314f92c3f973c21ee6e26d173eba3d01a2083237b6d"
+hash = "8e49c06110fdae219c0cb0a80b84d9ef25a9c1028a176f74d8c3dd95ed11177e"
 preserve = true
-
-[[files]]
-file = "config/stagecoach.json"
-hash = "b61808a75a29d37e61afc1fec1320e38311caa8a2daf6f5c72e30a0fae0d0be1"
 
 [[files]]
 file = "config/stagecoach-client.json"
 hash = "40005824391f5b9c5b2d2c8bc1bfe074bebacdbad21aa0464bed7e1e32ba1b4b"
+
+[[files]]
+file = "config/stagecoach.json"
+hash = "b61808a75a29d37e61afc1fec1320e38311caa8a2daf6f5c72e30a0fae0d0be1"
 
 [[files]]
 file = "config/stardew_fishing-client.toml"
@@ -5733,6 +6181,10 @@ file = "config/stoneworks-common.toml"
 hash = "82a5ceca05f3719f726c346c41ee6931df0be2f1cbc40b44e200b62e4832d3b4"
 
 [[files]]
+file = "config/streamsreflowing-client.properties"
+hash = "508f0f637a6822888af528bae8b0a45e6b71b02758ac2b1dc7303d31081eff3a"
+
+[[files]]
 file = "config/streamsreflowing.properties"
 hash = "b910813abf141114b5bd54e81ffa54acff921e448a40609ecdeaf9e471e7ff64"
 
@@ -5743,6 +6195,10 @@ hash = "915ae4e245a8938291ef90f1ed56a67e181036d0b3bde7bdad9db5f599e77449"
 [[files]]
 file = "config/streamsreflowing/bank_features/.withdrew_2_13_2"
 hash = "47b8a74a89873686ce4c3400289a2fe8cfc7ff7f1f7f25ef4fb781f101aaf9a2"
+
+[[files]]
+file = "config/streamsreflowing/bank_features/GUIDE.md"
+hash = "b0adf8e51e1c214172a26f7945fc65a0fc63ec49cf10af2f28fd44776244391c"
 
 [[files]]
 file = "config/streamsreflowing/bank_features/examples/definition_example.json"
@@ -5769,16 +6225,12 @@ file = "config/streamsreflowing/bank_features/examples/riverside_stumps.json"
 hash = "3fefd4ede5d87fe46e74c19e642fb8ffc90dffee1b8ee255f1ae823a6bcb7178"
 
 [[files]]
-file = "config/streamsreflowing/bank_features/GUIDE.md"
-hash = "b0adf8e51e1c214172a26f7945fc65a0fc63ec49cf10af2f28fd44776244391c"
-
-[[files]]
-file = "config/streamsreflowing/bank_features/README.md"
-hash = "a83954d7f7b42ec5d3e856c493dfedc51fd9554ed3838533b2a49f28d27ec3b8"
-
-[[files]]
 file = "config/streamsreflowing/bank_styles/.guide_version"
 hash = "915ae4e245a8938291ef90f1ed56a67e181036d0b3bde7bdad9db5f599e77449"
+
+[[files]]
+file = "config/streamsreflowing/bank_styles/GUIDE.md"
+hash = "b0adf8e51e1c214172a26f7945fc65a0fc63ec49cf10af2f28fd44776244391c"
 
 [[files]]
 file = "config/streamsreflowing/bank_styles/examples/01_smallest.json"
@@ -5817,18 +6269,6 @@ file = "config/streamsreflowing/bank_styles/examples/09_old_2_13_format.json"
 hash = "0d26bd8200a585ac1556d2f91909ee4a9bdb0677aa7457e50dde697b92859e48"
 
 [[files]]
-file = "config/streamsreflowing/bank_styles/GUIDE.md"
-hash = "b0adf8e51e1c214172a26f7945fc65a0fc63ec49cf10af2f28fd44776244391c"
-
-[[files]]
-file = "config/streamsreflowing/bank_styles/README.md"
-hash = "cdd74c271d3d3683bc47c64a862165fdc423a2c8a73f85cbae29c511c3b94884"
-
-[[files]]
-file = "config/streamsreflowing-client.properties"
-hash = "508f0f637a6822888af528bae8b0a45e6b71b02758ac2b1dc7303d31081eff3a"
-
-[[files]]
 file = "config/structure_layout_optimizer.jsonc"
 hash = "5a9058652bc0b88b8810e0b94eba0e1a90cbff2472845c53a7e67442682a1579"
 
@@ -5842,7 +6282,7 @@ hash = "76b1f7a16add77265a6fffabb06b6cd2730be3d6959c425c62ebe1f1532e14e8"
 
 [[files]]
 file = "config/structurize-server.toml"
-hash = "52289b88d7f9891b47ac21551fef6481345d5e695ddbf348f0a9f3304bf136cc"
+hash = "e741d2a7872e85aa7d4c6ef4fdb0a06d5dddd5b187a51b45871b3e77e13901bb"
 
 [[files]]
 file = "config/subtle_effects/blocks.toml"
@@ -5987,6 +6427,10 @@ hash = "e63fbc2d25ccd2d86eb887562d3f5f544dadcb75b0c68dd7cc152f7197a1e2d7"
 file = "diorama/config.json"
 hash = "3c222390a1b9af080636868971d273f6675ab7602fcaccd2b15a82bd2f446767"
 preserve = true
+
+[[files]]
+file = "kubejs/README.txt"
+hash = "989f3737ae4621b8ff6730bce4cbeeee756921e7e510e0c281c8a350501d98af"
 
 [[files]]
 file = "kubejs/assets/chop/blockstates/advent_calendar.json"
@@ -11678,7 +12122,7 @@ hash = "ff190fef90256b9031d52b230198f48893fbb5dd0ad305ba096394aeff5f1a09"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/black_faceted_ornament_wall.json"
-hash = "1cec6edc2193235d47a5f6e669516bc036a00b709d59a3d986d904e085ffd639"
+hash = "897a7822ffa9a01891136459ff02fd6fcacdad102a77ef23f2a34b2825e0b7aa"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/black_gift_bow.json"
@@ -11698,7 +12142,7 @@ hash = "ca274d3fe60fc479e648456a1c2478224396d4be1afe79f65e98cd65332bd5dd"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/black_glitter_ornament_wall.json"
-hash = "c4929f5b5f3100b04e2286b5cbf22155f09f112fa9c6e2f6d8ac79c896cda766"
+hash = "2d68c037f76d0cfc2159bdd41f6d8e0e7736070f456e159950beb547559c1227"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/black_heart_sweater_wool.json"
@@ -11734,7 +12178,7 @@ hash = "baca7b392102d432c40bb2ee844dfa6632c3fd7731ca4fc5ecfc480126e21da4"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/black_jeweled_ornament_wall.json"
-hash = "dcbe91a1cad5f4c5a775ca09b85251f9ebdab40149caeaaa6ba81e92f95d68a1"
+hash = "5683e914fa53b3ffcc5ace657a05910b46ac46bdf05d7ce2af64e24c0ea4dd3b"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/black_large_ornament.json"
@@ -11758,7 +12202,7 @@ hash = "ecbac297910b4ff0cd9aba02b10783287c9022009e0b988acd8e44b49a79a9af"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/black_mercury_ornament_wall.json"
-hash = "ccd9bf0172085557baf365be9562904e3a3892d4dad7b6dfddcb35e612387c90"
+hash = "b2f19a292fa2beaf0c3dea3067e75e6bf29a9ccb554f0c70cba4bd7aea7bf1d0"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/black_ornament.json"
@@ -11770,7 +12214,7 @@ hash = "bf76ff6538647d283cdd9ce2c1d075a7a3ab4763659ddf75bdd5d22e2a38ada5"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/black_ornament_wall.json"
-hash = "891fc636320e397727aef9881f07bcb58daf5ca7143ebb4af783fbc154340982"
+hash = "b9654313dd78834e8b414cc9b8e960ef739d5677c682b246ae6c09977606569f"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/black_painted_large_ornament.json"
@@ -11786,7 +12230,7 @@ hash = "a98f6da2cfdafe882ee12455d0ee58ee19f16ee1025d4b6664d3bc5ecd391d15"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/black_painted_ornament_wall.json"
-hash = "45facd44630852a688e4997c8da4cc0503f99549ad5eb98e0bcd8289a8c9eb95"
+hash = "efa74b0b17d509fbc2d7571e65e2d0323791503e12705efb3b6483a75425e744"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/black_plaid_wrapping_paper.json"
@@ -11822,7 +12266,7 @@ hash = "6396aa5fce71e85d16843129d1f9659569dd3d07072a8e0efec4fa9945834729"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/black_ribbed_ornament_wall.json"
-hash = "890867ec97f20a06ab21db8780cf079fc43a4c3c01b2319a395bdc49639bdd3c"
+hash = "6a20358b04edc8ea69bda296df5e8078211e299bd8ea6a84f393646236ac5045"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/black_ribbon_block.json"
@@ -11846,7 +12290,7 @@ hash = "d8192aad253b9d5d14a8c46dbd82e8712530aa3b48f04fae815dd04feebc0a7b"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/black_snowflake_ornament_wall.json"
-hash = "282e2cdb9c605eb76fa883b2234fa18adefa7c6bacbaccf0948b7b124b7759e0"
+hash = "ca68f569a342a7b306675bbc04e1f9f2702266cf0273cdf3a9e00cdc2e249256"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/black_snowflake_sweater_wool.json"
@@ -11898,7 +12342,7 @@ hash = "d2b6271494bfe44e943b20581fab176422c89b97dbcc2f585d24f2cbe11a18f3"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/black_striped_ornament_wall.json"
-hash = "f33064c2242dccdb0207697dcc76b8b2eab17a0b810e56404e4d50c1e63f6261"
+hash = "d8bdd5d9c762eeeda10fd37a21d9e4c0a48fac37888e9f45f2b923502802fcd1"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/black_stripes_wrapping_paper.json"
@@ -11982,7 +12426,7 @@ hash = "7bb8bf73a1cd19403e07d874f1b432875f7f05c92ce91d682f5a3ab843b441ff"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/blue_faceted_ornament_wall.json"
-hash = "e5f89a0907d08bc9cf9c1a573a329d9cd22bd1d5e301a85a3d48097b030df30a"
+hash = "c29803694476d728e115a68aa70d0cf7e20de7c964ce16adb4cfd00f40c6e485"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/blue_gift_bow.json"
@@ -12002,7 +12446,7 @@ hash = "26dee67a5f21b5d9548291ce17b77679f25cde6209740ffe9c69b3bc59e2cab5"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/blue_glitter_ornament_wall.json"
-hash = "0fca10dfde01ddc247bdc64415103c725d3d26935f4a427cebcf4b548937e48a"
+hash = "0c8f73afa2a03191d6bd12147cd24f60e27ccbeb0accec8cc2c9a268eb311501"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/blue_heart_sweater_wool.json"
@@ -12038,7 +12482,7 @@ hash = "7b4beab52812ecc8f5f235a8a720db3b39fddfedf59d81029d3852c22c7435ee"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/blue_jeweled_ornament_wall.json"
-hash = "dea9aee0e11f64e004d402b4441ed5f00706138d3bc653984ae34e89fe5bfa05"
+hash = "7b9c30236b9b999b67b668505a7f5c13b1ce640a96ea61c27184b64ff62dd24d"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/blue_large_ornament.json"
@@ -12062,7 +12506,7 @@ hash = "e6e78c77846292aa31601d76ca37c08088eb04d8a4a038cbf729fcb0cc129d3c"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/blue_mercury_ornament_wall.json"
-hash = "9f3d205887a8c79df6a21a502261b2eda56cb8106ca3849e0ff4862b74c51394"
+hash = "4d1338c13d034b30a99292f23945ee8222ee351642acef61a0fe361c837cc5fc"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/blue_ornament.json"
@@ -12074,7 +12518,7 @@ hash = "5d0b43a26b50074d375a93ff5163250ed54a51950dd10de23e5aec2c941117db"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/blue_ornament_wall.json"
-hash = "df39ee2bdac29158ed0ad036756b398ee2eb46b7247d5a4559ff63e2566c0424"
+hash = "e32be94528146d645e18106769a21c54d795306c749268214f168365d6e8b11d"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/blue_painted_large_ornament.json"
@@ -12090,7 +12534,7 @@ hash = "6bb17a5bd0628741a5d90e17671ae281bc30590f8866ed017404f056997f9cf8"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/blue_painted_ornament_wall.json"
-hash = "76116ae85f8412ee23a8bbafebdd5bcf01e799c20ad2b0f77ab5e07c1a0f1070"
+hash = "5a5cd643dea1820330ee536852b516bda9d692d9c80021ebe617ca513e051181"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/blue_plaid_wrapping_paper.json"
@@ -12126,7 +12570,7 @@ hash = "8b0f1b2548bfef833810da3f9a503c28563375216adadbd556fd625523704614"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/blue_ribbed_ornament_wall.json"
-hash = "84d553b4a15d81d0e8425ae02678ca021c6f8d5f9fcdf95d585627b52280d62d"
+hash = "8e48d7d62b255c1398161f3940b8fc41ed0c0361bd0b1e296427bc5aee01c360"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/blue_ribbon_block.json"
@@ -12150,7 +12594,7 @@ hash = "9fee3c2542b0d579e2c0a74827db2f9e025078135e5994644ebf25f812db67eb"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/blue_snowflake_ornament_wall.json"
-hash = "0099245b47da695add7adf019e3e2a1e66dce6c9053949959cf5bb0396afd8b9"
+hash = "81c775b7518b53e505176c3ecd346decaa87e0b7284685e3093ec27429274664"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/blue_snowflake_sweater_wool.json"
@@ -12202,7 +12646,7 @@ hash = "02f2b8b744b834f596e2dbdd0b8636a2a789369b28bd708d0f51a1c7d407a3bb"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/blue_striped_ornament_wall.json"
-hash = "0da2948111762f1ce1f3f75b276bcf7e540b1b07e43ec3857bd139da9029d9b0"
+hash = "0201a08301569e1d53c8ea8c1d08e9173ae024f8c08c18bb35f8580054811530"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/blue_stripes_wrapping_paper.json"
@@ -12286,7 +12730,7 @@ hash = "be53fb3349ba18d352a20d72afe785111c5080e2da2f32b47636d98e16badc05"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/brown_faceted_ornament_wall.json"
-hash = "13c2cfbfc3ba2fdb43b1af9720d7a6fa7b67512098e787c9283bb5951e281ff4"
+hash = "4e493bf9018fbd15241ab18a54445369b1cf5e85febae987dd5c8dbfe9136df4"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/brown_gift_bow.json"
@@ -12306,7 +12750,7 @@ hash = "3e74a5bd236313a83e4afca39c6da705c9d145cc4a53405079074225d0120c67"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/brown_glitter_ornament_wall.json"
-hash = "8f51770521df7efa147f361c5ace75b5f4a07c0f0b4bddc75257825ed5479769"
+hash = "58e5537268a8a5e532733bd883ef6538d0e858b8e4c6f4edc02ba9a65a61ab43"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/brown_heart_sweater_wool.json"
@@ -12358,7 +12802,7 @@ hash = "b4c24bf76479a1482d4d7a78b9766bdbf71c45ea327659b9628ac96ed85f6e0f"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/brown_jeweled_ornament_wall.json"
-hash = "b6004567ce41b9074240802437e304e7dc4816d7948bdb6393700e269e324d2c"
+hash = "778b8ece526d067122c890d61b1858b50f73b916620ccb3eb00f6e4cbabd3381"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/brown_large_ornament.json"
@@ -12382,7 +12826,7 @@ hash = "8b027c7c174540ff79625d02b4394a8ec138ce9d8883dbc5cc9ce753fce22a32"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/brown_mercury_ornament_wall.json"
-hash = "3dca93bcbc26c5c93812675c735ebf5eae7db001c4616d893b621290b814b2fb"
+hash = "ebd80cf021509ed436c0973cb78700737a66e4802ef5a7d08f58b46f8f44a462"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/brown_ornament.json"
@@ -12394,7 +12838,7 @@ hash = "b307da74374e92320b805c541918f450e5be43d5e1549c3b97cf2ec0e9e4225f"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/brown_ornament_wall.json"
-hash = "28e6d65392434faecd8254f666d4011c0269130364ecc5530be203bcf3e42434"
+hash = "cbc578599f956921af5c85524704a46ac470b2ceaf31461d2a8ba679a996bd7f"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/brown_painted_large_ornament.json"
@@ -12410,7 +12854,7 @@ hash = "5cfb62cde438a1900006b2eff49edc7c836574e21f2cfd58863546bcdd9e6d8e"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/brown_painted_ornament_wall.json"
-hash = "aa864c6a3c506caedb4775f4044f72ab9caa7a8d464e52595ea8797d22c6c0ba"
+hash = "fee933039e0dc0e630426b9a606269a1152fbb686a0403a360badc2f3ef89a25"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/brown_plaid_wrapping_paper.json"
@@ -12446,7 +12890,7 @@ hash = "7bfb6370a02e6ee474b58c55c58c958d1bc3f16c21d8851a92dd7fac4c93ddc4"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/brown_ribbed_ornament_wall.json"
-hash = "4882b6ebe67c2c6741d5ed38fda0f48092e2c561018449b94420f311f6d46f79"
+hash = "2c6b0e49b5523216119e2810bbd9befcf1338faf39a05e9fe9667bd13e4613ed"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/brown_ribbon_block.json"
@@ -12470,7 +12914,7 @@ hash = "be5580e7cb124c8385941c9218fdf56b45759c26bd77b781fd944d0c23362335"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/brown_snowflake_ornament_wall.json"
-hash = "b7e5673425ea31dc7b41a6adaf382246806fb35b0ca7a72773718e6809d25ecb"
+hash = "b36cd9d3bb83ea3679caf3174a9b89b18eaa380147955e8049bdaf808bc54279"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/brown_snowflake_sweater_wool.json"
@@ -12526,7 +12970,7 @@ hash = "da278d3a66c34ce37a264d89c47ac10875ac7d0dc3173f8dd4f6c1e142050f63"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/brown_striped_ornament_wall.json"
-hash = "07e793f4900861f80da5fa2f0573f84115cc8f7c0e1acba465fcc3a3f0f2bcb2"
+hash = "f3681071fcb1ffba0f33ea6329910141a5ac50afbaebc0f953a2298cbe91fc35"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/brown_stripes_wrapping_paper.json"
@@ -12642,7 +13086,7 @@ hash = "091d526afca3bdea9c6d64d6e7ee24630a0a0f5a9280175f74e2a690a0cc0e3f"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/cyan_faceted_ornament_wall.json"
-hash = "64bc5b1bd9804089515e778f1dce3917640686da9d76bd195bf405c1f915c4a0"
+hash = "1e7bcba19c7242d25edd44e53b221d3d5f099ca2cde219ef8d32dd85b9558a59"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/cyan_gift_bow.json"
@@ -12662,7 +13106,7 @@ hash = "fa8de6e14855b932e9f8623981c94db4ea73c367cd3c5470578202499d7146cb"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/cyan_glitter_ornament_wall.json"
-hash = "376abedd76ab3d844a854e4d0c395ed9bf42121fa09c2785af777336473aff3d"
+hash = "4246fe34150f39e910c97869c6d7de1d2bdaf00e76f2b845497746f17d5f08c4"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/cyan_heart_sweater_wool.json"
@@ -12698,7 +13142,7 @@ hash = "6f1ef0aee9c54acfce41aac01355800983dcff8b0716c73f7f825c0fedd4d581"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/cyan_jeweled_ornament_wall.json"
-hash = "81e9f917ebf34dcecfadae4ac68a2b897c554d1a14861a33e4791975c2920c17"
+hash = "deff2bf1f9d329973df7315bd01c9d5b6c2a8a60639b28285988a921fd429732"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/cyan_large_ornament.json"
@@ -12722,7 +13166,7 @@ hash = "c2603aef278cda938b46dca195363b20612772afae3a0c5a8d9f11ff84fed0b3"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/cyan_mercury_ornament_wall.json"
-hash = "9a1daa78735a02123d686ff34cd9af6b2c6d0bddeca43aace8c2bbb7b88523e0"
+hash = "689ff978bde239f652589e72cf44a9c34c3815de01461dcc2e00e9b44c086190"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/cyan_ornament.json"
@@ -12734,7 +13178,7 @@ hash = "34fe375e0798167810c765a2f855cb1149d480f44c9c358b62806847e8d2a4e9"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/cyan_ornament_wall.json"
-hash = "d017e64d69b657b53be3e4785913d22f0ba8eeafc43695f343542b7f95db863a"
+hash = "3b8db9eb990a677af530d32933a35f9058db98bebb721cd93b0460b6c239a047"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/cyan_painted_large_ornament.json"
@@ -12750,7 +13194,7 @@ hash = "e4b2d39e141597153cc376433eb6e12d3e4ec35e1507922c6deca24335840f96"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/cyan_painted_ornament_wall.json"
-hash = "72d52ee35d917851707c1b23bf17010a437a12bcb48d1104aac23ffb00b794fe"
+hash = "c75b3ba9d8317b7ec1515244cd76d47236a1ab9a97c8011064728910e2af6828"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/cyan_plaid_wrapping_paper.json"
@@ -12786,7 +13230,7 @@ hash = "14a6230dde29c14fce29d308a8922e75e257997fda213249f869b1d8604fe2e4"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/cyan_ribbed_ornament_wall.json"
-hash = "2412dd2c17f6f06b0bbd8ddd83b1135b9617f31246e4f47996e0cd0b202c19d1"
+hash = "7566ef09f8bc2308be4ba64d93b4bd43ac0f968c616d3726120baeb72fb0cb28"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/cyan_ribbon_block.json"
@@ -12810,7 +13254,7 @@ hash = "29b3f9747d1719ab34feedfe52f3a836bf71b117648f1a9e45c94de5237e8606"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/cyan_snowflake_ornament_wall.json"
-hash = "64d16fb027552cbc99d4f6a809756e6bf2cc48a82e0501a15b5dc705b30c6238"
+hash = "a23a7fa901997cf15c64df86b6a501d09cbab14e7ab8e44357423055fe398709"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/cyan_snowflake_sweater_wool.json"
@@ -12862,7 +13306,7 @@ hash = "c786c6a535fd37f5569d9fa0ebc1c1f3147fee656754306dff925af56e416986"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/cyan_striped_ornament_wall.json"
-hash = "99876c582e813b8e06f157918be52ba8b6dab18538f97117ee4dc934c066a3d3"
+hash = "a7fa25640d29304749c3af06549aff3a928385eba16d5d9201a75d4365326cff"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/cyan_stripes_wrapping_paper.json"
@@ -12922,7 +13366,7 @@ hash = "9e95c5f01d3abd10a366ca42adcd097118c6ffb427802fde05a0f0a18f99bdc9"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/faceted_ornament_wall.json"
-hash = "2cf2b7ae576cbf732a8e4de4a4e2c3de1f23747807685fc232e0b6fbe35840ab"
+hash = "8a200f84e7a69252d1e89ee11b495f17370177e3482a18ab17fb8c0d802e8605"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/glitter_large_ornament.json"
@@ -12938,7 +13382,7 @@ hash = "458f890369e635248cc137107425f0df1f1bd55c8167ded0395a3cde39d17a32"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/glitter_ornament_wall.json"
-hash = "f9610c12cd9265cfac5034827df070905b9b3a4c42501ac239e98196c04d825a"
+hash = "9ffba356729fe7baf25272e76644b16070748fbc79ae89df58918ccb0aaadeb4"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/glowing_ice.json"
@@ -12998,7 +13442,7 @@ hash = "f5567c972307166271582b9319160eea09fa38b3ae2ea2811d550154f5c15218"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/gold_faceted_ornament_wall.json"
-hash = "ed9a6dbb8f0038147a3e05e709d541ca43a38c5eeaa637978c47fe0c49215880"
+hash = "7b80baaafc42c4f138dcab1ea88b1b08f58e9c0da7b661319e3684bec688e612"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/gold_glitter_large_ornament.json"
@@ -13014,7 +13458,7 @@ hash = "75015d5ceb1cf92f17c86e3dfb802c10db5b35f74172227fea49480c6d711d05"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/gold_glitter_ornament_wall.json"
-hash = "26f6cc0b49bafc02b57cc0d48f6baca21397ecf8113ab93e214dab6b0f46d9a8"
+hash = "281e77e859c649b9f55937c00a549c2c31c3c52a66b99d17759656524963ef0a"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/gold_holly_garland_window.json"
@@ -13046,7 +13490,7 @@ hash = "a5b4d8e86f08d60cba57a0a4d4b20f90d5a10f9536d20d70b0a6a850ac8da393"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/gold_jeweled_ornament_wall.json"
-hash = "d0170145903ed62a2894ee134e6eb573445672dbfd225539c8e37eb24dfa3c9c"
+hash = "021c05f682b81ce6085c7f2ee9993c1afc1dc2d09d1c6059596670157ce1dee8"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/gold_large_ornament.json"
@@ -13070,7 +13514,7 @@ hash = "28084f10f1718a9080e29e70037cd787dc24f5ce8e280d95f1edc5d79f17c34b"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/gold_mercury_ornament_wall.json"
-hash = "d0cf37e0002f275cdacb58c59160fd735a79ed5da913242ed97b086c45a6501e"
+hash = "42619d144597e2d2d5760e19d794540392e315aea07556344e8a0d3d4bef8de8"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/gold_ornament.json"
@@ -13082,7 +13526,7 @@ hash = "64efc2d6abacde4f36e09365bd06baad0b67bad8bb766ae7a11acbddd4632157"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/gold_ornament_wall.json"
-hash = "ac0c8f69bd475c2a65923c6420ff4f85329a868dd87c049af5d7326d39bf1c19"
+hash = "6f8c84bd10eea03595e34e23d34aad0b1367375e92faeee3144649ade54f4998"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/gold_painted_large_ornament.json"
@@ -13098,7 +13542,7 @@ hash = "fcc766382640e918de0bf7944f8da6a07670f701324e8dc65a2b9edf0baa415c"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/gold_painted_ornament_wall.json"
-hash = "fa5d12a253066e751f2768e7a8d65848e87903ec937baa5b2cf4251dbec20b64"
+hash = "6bfdcbda897f8a82a6be579350cd340090f34bd7d67a3905f005a73d59ef09e1"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/gold_reindeer_window.json"
@@ -13126,7 +13570,7 @@ hash = "1f7211e433d4274be8bcb9712bc743356d85442a16756e3c5e87732dd1a3eb11"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/gold_ribbed_ornament_wall.json"
-hash = "2d2a4a3ddf53245c68118a5af88dbbd01ed125ab35822da63380d6edc17180e2"
+hash = "ed1224880a95f6d43e976665cb9032c0ef3718d2c4c984192f1946c4a2bfedf5"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/gold_snowflake_large_ornament.json"
@@ -13146,7 +13590,7 @@ hash = "1d3dc9e71d2d40e3110b5a9e3bfb6d6b06d50748cc0fa75c39ebe487031338fd"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/gold_snowflake_ornament_wall.json"
-hash = "d0a9aea23daf9f1ddc74bf533e1b0e961b744b23d03b52fce8fd57ebf4d4978d"
+hash = "2f01b8ef5a7708b8637db55ef8664b438ae0c712e6a0459b658a733d0c90dd26"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/gold_snowflake_window.json"
@@ -13190,7 +13634,7 @@ hash = "2dc3264b30701485d67e09910f61b2badb073e306de48a96147cac72e55d3bc5"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/gold_striped_ornament_wall.json"
-hash = "be55abb043788168a4e9859b31ac490018e02c1ee33b4072a8fff81712c3c9ec"
+hash = "e412a94f1c14e457b110c7cb15364a8c289c3cc5375df7779cec94e07d20839b"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/gold_tree_window.json"
@@ -13262,7 +13706,7 @@ hash = "7a93361c52c57f204eb7b03a8bacbdf28412a9c3373d130828e5dd23aedabc4d"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/gray_faceted_ornament_wall.json"
-hash = "ced1d1de6a7154be64400b0091d198b172784ae04a57b1859dc1d8ff9b3ef87f"
+hash = "31849b1cb62c367e2576b9cc7fba085d8333c79f62c66c0f4357bf9d9495d861"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/gray_gift_bow.json"
@@ -13282,7 +13726,7 @@ hash = "0bf3608122cad4f211fbab9a860ee8511bda25713db1b2625e99e63d7fb1505c"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/gray_glitter_ornament_wall.json"
-hash = "2333e960fa49736165c6ad59da4de3cf3818870d4bc1765c46ba468cd682875b"
+hash = "e7884cbfb43d53f2ae526378984bd11aaae6062d979ff6939f3cb78b0f719baf"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/gray_heart_sweater_wool.json"
@@ -13318,7 +13762,7 @@ hash = "f620818f424bd449964a8e133c13ee497e5f4b6154e5d2358fc238e021a036a2"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/gray_jeweled_ornament_wall.json"
-hash = "a5dd66eb85c250f7a914ef8df9b2e75eed029165758ad6e6e5213c0e9b551fd6"
+hash = "812608a9af25b6d3f84737eccd184ba1985c046a94961e2e1f43cc8f0624b9fa"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/gray_large_ornament.json"
@@ -13342,7 +13786,7 @@ hash = "5a1063120e6fb985053142bc4744396ad15fc7598d6f9654010de3bb2aa2d0c6"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/gray_mercury_ornament_wall.json"
-hash = "b33bd7e3265680a4d5d6a5f9612419e5f87b1dedbda369be8509ce49fab6a778"
+hash = "3032d8d5403f6577d5690d93a18ffe5a4a97043fd965fd6c7434dec529826269"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/gray_ornament.json"
@@ -13354,7 +13798,7 @@ hash = "2029edd25e6e3687637592ed2762caa3556f25ae87cca68da15a95c41b12ac8e"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/gray_ornament_wall.json"
-hash = "92db4d01a6dd0e70a782d6269a546a28ba0f498a32a075480d2f8f37acd7143c"
+hash = "a9864dc82a80b13e2c6c81080e8c9fb68480294ad5a5c963150d70981da1e90b"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/gray_painted_large_ornament.json"
@@ -13370,7 +13814,7 @@ hash = "72a9367ae4d060344d8b221ef12c71da34066526c3dda68bc94b4a748d19b5d1"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/gray_painted_ornament_wall.json"
-hash = "6ba36ca0f546292f41646182be5d97ba33a4c2214b64dcfe0966fda380821f31"
+hash = "49ea733fc9994cf9797d3aa4d454d8dab7b36ef263d1dd2429973f7c22fd6542"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/gray_plaid_wrapping_paper.json"
@@ -13406,7 +13850,7 @@ hash = "8f61f0a418d4138ebacd6d25bf2ac5fe47f9a467b4a8b182aab6f5039fc066fc"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/gray_ribbed_ornament_wall.json"
-hash = "d6765e8ad97f5a4416e2cbc916943e4f62264bab5cb9f96965a8e4dd53690cb6"
+hash = "8628fa70be1a556f8b95c87ea61bda51218079d5dfcf41ecf612879c98b9c716"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/gray_ribbon_block.json"
@@ -13430,7 +13874,7 @@ hash = "2c7fd39447dbf9e3b850699031be3cdeaefffb28c942c122db2b78e64e01430b"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/gray_snowflake_ornament_wall.json"
-hash = "d479240b33dc3344b64d4c8e95690ce8065195b665cdb3cedff6ea1a98227731"
+hash = "c38ca8acc0f2ca203cc146e7987d3f1d969c4d8b5f3390bcae429930eda07ed3"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/gray_snowflake_sweater_wool.json"
@@ -13482,7 +13926,7 @@ hash = "aa1f4a479d202762efc7e3d53b377572677fc3b09f785f030e22573af55bfb7a"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/gray_striped_ornament_wall.json"
-hash = "2d2dedef755a489a6b01f54c4cc708c86c051e27abba18ac2f9369d56f0e380e"
+hash = "15ea61865e35a95dc3f4bb9c846a90d7b7752370676be1a6b752f6f4f2ab10b4"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/gray_stripes_wrapping_paper.json"
@@ -13566,7 +14010,7 @@ hash = "7a8a08f9185f26f0b38f898f441b825fe83974e699a96417ed63c61d0770e94a"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/green_faceted_ornament_wall.json"
-hash = "82993203a35da9613d4ee917281fdf8711d71688993cb30cc70ec6876dcc8d8b"
+hash = "6a8d77c91d7d6f7de346faf1611cf304698c919db58929ee9a128977b6ea9c3a"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/green_gift_bow.json"
@@ -13586,7 +14030,7 @@ hash = "d3b67a53ac3241b702997220e632681058b32324248a4b85cd4ec6cf0d926b5c"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/green_glitter_ornament_wall.json"
-hash = "c906702769d97c70289879456c90058f507bb247b138d33afb2d6e1ff646d967"
+hash = "7b1649f75cb6904c5c31d1f8ceb580e8c546edd7a8ed168085e4e0046712505b"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/green_heart_sweater_wool.json"
@@ -13622,7 +14066,7 @@ hash = "762766ce9152409f7bb8bc55a968e8b67f4439e5b1dab15b963381d53820f005"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/green_jeweled_ornament_wall.json"
-hash = "959658ab18a9341e9da2d534966d1d9db6461302334306aaa7f8f7f0fc7db157"
+hash = "89d68bd7708941103e9a385e9f9990168edbc27361c2f86d4aec4be9502b6566"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/green_large_ornament.json"
@@ -13646,7 +14090,7 @@ hash = "e1f6b81e3da62dd7f6652d304156a7f21fccfc7fdc5bfdbf55e85faea0981c19"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/green_mercury_ornament_wall.json"
-hash = "c4f9ceaabbc70151bf4adfb29b3aeda11b1890fa0b415154cbd7c7e652c64394"
+hash = "738de5cc5c110b0d336cdc4236338e972c9a15ff97420c1b04ee697260b56600"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/green_ornament.json"
@@ -13658,7 +14102,7 @@ hash = "0c2cef4f858fb149f11c9b33d0f3bf1165e89342aa7df69c5c3459c2e86ce2dd"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/green_ornament_wall.json"
-hash = "a1521f0e28c3f1ded226559ecb63d687c581d552e25b1454035ce25240421bb8"
+hash = "b35bcf9c7caeb5d6050fb91d032b016157f345ee0cfe5d73eab74a680036821a"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/green_painted_large_ornament.json"
@@ -13674,7 +14118,7 @@ hash = "1ca5861bff81b394456c94573df035e9d0fd5ee9bb7864645738ed148def5475"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/green_painted_ornament_wall.json"
-hash = "d0b29c3c2a1f0f398452b5049d980d505b0ada9cdd5474a082750fdc0bd76742"
+hash = "602a2d81373267e649e6734890ecb6f53534de87b27bd487f8399f888b5dcf82"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/green_plaid_wrapping_paper.json"
@@ -13710,7 +14154,7 @@ hash = "46102dd611eef3e958a4639f00109e9f3c209178a1ebbd63877b1a5e4e4c804f"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/green_ribbed_ornament_wall.json"
-hash = "4e10732baae709dbc758aef4d7ab8e9d087ca8be088aff251eb93bb99d112744"
+hash = "26dd773d0c8054724e3dbbb8679019c159a8434c9d7aa3fe464b5f803219c16a"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/green_ribbon_block.json"
@@ -13734,7 +14178,7 @@ hash = "d90882b08b0b77ad767a9b44676f81fc070981461d85c0497741ee543f972ccf"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/green_snowflake_ornament_wall.json"
-hash = "45df9ffb4bc48a01f1351ba02e343cd58c2bf8b9c8cb540cdc4b81d714a46973"
+hash = "0f7d75eba4b127d79f35ed1a12710b4daddfddcc2337885d4829c89f994106f2"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/green_snowflake_sweater_wool.json"
@@ -13786,7 +14230,7 @@ hash = "6ebe7ea778705567e9c950157c20dd83ec9e1c2579ad49e4f288f7af29ac44a0"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/green_striped_ornament_wall.json"
-hash = "dbcabd3ea9cd8e0e9ea1d6906ef63116ec2559f4ae610fb08e4949f60e7f7f86"
+hash = "2ae9c6f3de2dd05050785fe7a0b33cea32e6ee53dcc2856a0c62a3faacd9e75d"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/green_stripes_wrapping_paper.json"
@@ -13842,7 +14286,7 @@ hash = "1677ea08712e30d4cc191e1efb73bf200977714e187010e34b2c2891d890dece"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/jeweled_ornament_wall.json"
-hash = "ec396821c5f463f0192a35fac9952532a8c47822f7ff8fdaa0b3ce0f9d848fc5"
+hash = "c63e8ce37e2f936e0a6eebdafd50abd17465eed186a9105e6168311ed618fe51"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/large_ornament.json"
@@ -13910,7 +14354,7 @@ hash = "71f771a4eb72c11b460ef741bfa851a4fed9573de0a7adf97c601fbc318e375c"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/light_blue_faceted_ornament_wall.json"
-hash = "4d43a9448a3bb9944fef9cd9e91ce397658e1ebd58387fa8c77bad8d17e80bcc"
+hash = "49debab7ffa0a2ed94f9af140f941cd0371d1829d1b0378a3e7f6ad99c139e2d"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/light_blue_gift_bow.json"
@@ -13930,7 +14374,7 @@ hash = "18629af4e591751899073f00724dd2664dedfeef49b11aa6e10954d24e42a009"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/light_blue_glitter_ornament_wall.json"
-hash = "27233dfc2116e5727d778046dc3f2d8f21ed06f4d391e533356365973a6a1f6f"
+hash = "09342e3d51797a96e7bc695533dfc010fcf693ee93fa150b990b3ede497f10b2"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/light_blue_heart_sweater_wool.json"
@@ -13982,7 +14426,7 @@ hash = "b64b5a4fc56a6058d7d321fa16cd1948a3d233ec27961f60a900cc3b8e111825"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/light_blue_jeweled_ornament_wall.json"
-hash = "0d87616fea55f91df4561e5a1434f70aad6d5754e0fb8ea08f8b309ba814e4bf"
+hash = "c28c96ff9f5a0fae0cfd4e71a32f4dde02c32f02a206a1b475e1b0392c072600"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/light_blue_large_ornament.json"
@@ -14006,7 +14450,7 @@ hash = "54a456100fc1d780761b180c6d65173d8e5521b02d0933a364bc46c6adc17d3b"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/light_blue_mercury_ornament_wall.json"
-hash = "72520809a24630a3b47af553ee116c0de8795cdc35396c42df7f075367caaae0"
+hash = "dc50f28daa0093c37625da741a1615324237903c2b811fd8c17226a6515350eb"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/light_blue_ornament.json"
@@ -14018,7 +14462,7 @@ hash = "79aa95417ef28195589b9f1a9d55f038c1a03c8db3fde75ad2c4a0f2f260a058"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/light_blue_ornament_wall.json"
-hash = "c367517f88222491c2ecc722dccac3407be85ab3732c11eed29c4587b499492e"
+hash = "63fabfb1605db1ee0b721d0f2700b8ba6a35e82166d5b914333eb5203806b026"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/light_blue_painted_large_ornament.json"
@@ -14034,7 +14478,7 @@ hash = "ca69408d82b87c4334c7624640dc6c7e8d4afb63fbcc0eab61d59fc3895ec736"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/light_blue_painted_ornament_wall.json"
-hash = "e7f76418ae79186523a1a156580c4f38069c527c9cf91d6b6d743dc411baac5a"
+hash = "24211a163f02c43fd37ea759ee49de26d7e6ba1ef461ec63726a4bf55a23726d"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/light_blue_plaid_wrapping_paper.json"
@@ -14070,7 +14514,7 @@ hash = "51f143d09c6333856f808f8f121831375f4069c707a14315b7842b35cce97ec4"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/light_blue_ribbed_ornament_wall.json"
-hash = "d383fb8dc2ce12ce400b37fd913a406a8022e2878b76a953649f899c4f195adc"
+hash = "9f53824f8056f7eed7e1f423ac51cc05d079d296fb599e1b8c74b9de6cc6d8bc"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/light_blue_ribbon_block.json"
@@ -14094,7 +14538,7 @@ hash = "d15cc73676370a8fe4dd2d8037b3015806adc87a010221e11f284ff5159cb31c"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/light_blue_snowflake_ornament_wall.json"
-hash = "0ca9cb8fa1881fe95dc6305b3f0e2ac94c1e99481c5a422c5b2af66045638eb7"
+hash = "60d7dabc9a39635d78adcdabbd862fe6b3bca4c4b6dda6ad6d1092a8e166669c"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/light_blue_snowflake_sweater_wool.json"
@@ -14150,7 +14594,7 @@ hash = "352995d9cf721ec1e91ad6df8cf68fdfa2cdd79ee7675165541950b01ab481b6"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/light_blue_striped_ornament_wall.json"
-hash = "84a1c6d230359c5fd9ca69a8e77c2343eb4f248ce097e597873d44d6aaaa8867"
+hash = "8196283bae785367895d26f20ebdf1534889f8794deecd2c5cedc015db5ab8d9"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/light_blue_stripes_wrapping_paper.json"
@@ -14234,7 +14678,7 @@ hash = "ac779c36faa1f47ef7b756a12e90c9a34ceab4a11675153639dedfb22967725a"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/light_gray_faceted_ornament_wall.json"
-hash = "561d38acb995b7e37354dc919688e1193ac9d56bc1def2654c6b534ece3fa314"
+hash = "68b86054a7a9e924a4dcdf1d50c0c1a3f4bac31dfa5a513c857ddae485b6d009"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/light_gray_gift_bow.json"
@@ -14254,7 +14698,7 @@ hash = "02de90fd9b631c2a46b8672507c01385944f32985de1457cf95dca9ece620f01"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/light_gray_glitter_ornament_wall.json"
-hash = "c52497e2a3ff56307ddbe01d2aa7895698940131a1f4ac6231ac9786c1ab5d81"
+hash = "0c613701b9e3f615857ae7b76b9b66a78fd0a94945e5d6930d2433807745cc89"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/light_gray_heart_sweater_wool.json"
@@ -14290,7 +14734,7 @@ hash = "8f803f9048529124496da53495147c71991c9357f7ae9c465edb2de7b2a5548d"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/light_gray_jeweled_ornament_wall.json"
-hash = "8d2d3b2e9146be83770646a307f6cf18015954aee397050839bbd69d7f0f03a1"
+hash = "a4be051eaf0f7352268421110ff9fbb05451644c8d2746ec68db710a86d3e408"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/light_gray_large_ornament.json"
@@ -14314,7 +14758,7 @@ hash = "c2a5f2cc06b725b2750f63b50df50ae9e283fe5032c2085786974472c848f4a3"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/light_gray_mercury_ornament_wall.json"
-hash = "a8e7863ab703145141d14840535a9fed7f6a972c9bfd10e7199ae77bfc21bd2a"
+hash = "66d408c2f986c213aa4216ff619bd8052debdee49e999fddabb17f8b1f1fe3e5"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/light_gray_ornament.json"
@@ -14326,7 +14770,7 @@ hash = "718c9c23b318bcb084ef9372227ab6590a1655ebc85cd6f9bb9fe38cff766733"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/light_gray_ornament_wall.json"
-hash = "6375fadc941260b9bc17ebda1c1c884f162f365c6af699939d4cae3ad869ec1e"
+hash = "0eb252f090489ccb1fd30b0004b046ab62ca17773c856c84f63b9ed8e51a9003"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/light_gray_painted_large_ornament.json"
@@ -14342,7 +14786,7 @@ hash = "fbed776998ad1c92481dbd6cef7f78f0b82661e30b9d2dc8c071861edc13bbfa"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/light_gray_painted_ornament_wall.json"
-hash = "0452e7e1c29561fd349a11fba8b463647204adbfa8676ce22ed4e837a2a2ce93"
+hash = "7128eead2f6de8e0574c73351c7fac2a55b77ef97ce4923cc70b67dd874fa62c"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/light_gray_plaid_wrapping_paper.json"
@@ -14378,7 +14822,7 @@ hash = "86b91af490752719ba753ace00e9cd62d2b6e304904799c2945a3d6614b0d51b"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/light_gray_ribbed_ornament_wall.json"
-hash = "3b7bd50540e63a47ab0f9d07b414f9f2b52156461c7e0a39805ad13d012df837"
+hash = "dfe2e3f439877eef9fb621bfdc622c7d6ab61d76a560675faae6776099f1ce8e"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/light_gray_ribbon_block.json"
@@ -14402,7 +14846,7 @@ hash = "e87c800667ed2a8434a75a6ae4cdeb70b9fb5abec2eee01796531e10d84354cd"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/light_gray_snowflake_ornament_wall.json"
-hash = "c5a8af2ce4fe0881dcc3ca6b192666d0383ac46d4f05102b6bdd4d7da0eedab4"
+hash = "f7b3aec3421bca87ae2159521b42b0560615eaada25295e5e35fc7d55661990e"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/light_gray_snowflake_sweater_wool.json"
@@ -14454,7 +14898,7 @@ hash = "20003b68ac46c18a8f3855a16420d906cdd6e9a62d774eba9677c0b1c929f694"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/light_gray_striped_ornament_wall.json"
-hash = "c18824f2a26368379d6137184160fd3a391f8567815849071277147d01c8222b"
+hash = "fbc09c4084bd8b559cd95085ed699bd2f74b56ab78ad2145d9888c7556f68d5d"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/light_gray_stripes_wrapping_paper.json"
@@ -14538,7 +14982,7 @@ hash = "af52051749011096d693f168767edb5651f6984fcde1dd33f8fd4717b48d2f92"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/lime_faceted_ornament_wall.json"
-hash = "51a085dee2044021778d5924aea6988244c4d100b7531638f1686f1cf8d80ed0"
+hash = "88d5d1c8b4ad4532407e468bb0ac70d73f8f70b886d4beb31503eacb63969e1c"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/lime_gift_bow.json"
@@ -14558,7 +15002,7 @@ hash = "39e90fd152ecebfe6b02972752ea1aa82703d3be9c701136df32dc879c4ab816"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/lime_glitter_ornament_wall.json"
-hash = "602418d36b981b70e984d0455b9bacb1ba9e374186aa2accf0e4b38423124cbf"
+hash = "de40fd6b51869a82ff61ad26e12808428518bc10a25f9ee057758ba25c59134c"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/lime_heart_sweater_wool.json"
@@ -14610,7 +15054,7 @@ hash = "4b20833f7770944b214a8ea03f34913078ce495855a80fa8eddbb586af85460e"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/lime_jeweled_ornament_wall.json"
-hash = "fe442762ccdaeb89de4e0a2f210088cc7d213d131dd2d6b14da379d6191d507b"
+hash = "9dd1821a4ac44c8719b92a346662c8b9f9035803aee7e85e18bd025754246a80"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/lime_large_ornament.json"
@@ -14634,7 +15078,7 @@ hash = "ab36540ebcecffca92be6fd3874cc88c20303104dbb8f8e49f568a7a447f619b"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/lime_mercury_ornament_wall.json"
-hash = "eae3d17d94f690100fb1f633f1316efb3136d23028d91ee6d219453c612b0f3b"
+hash = "ff8e3d7ccfc1526e2b9bec3b87c38ec5c62eacabbdfef9e173094251983d36e3"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/lime_ornament.json"
@@ -14646,7 +15090,7 @@ hash = "b3967da80979aed0516073213aaa4624114ec557e55a3e5633579c60409d7850"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/lime_ornament_wall.json"
-hash = "135c67392ffe6403959623169889765176074a02125d710538e9d55278e7d715"
+hash = "344e2b96301d4cb063b2a3c11dddcb5e07ce9d07556205b8a3288df9ebbec20d"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/lime_painted_large_ornament.json"
@@ -14662,7 +15106,7 @@ hash = "52bc2fa4cd4b2095265521cd361a756684225f6eb5cec7ebf622d0c0dd3e7c8f"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/lime_painted_ornament_wall.json"
-hash = "6844c020daefe1b1c16bb3781b3af52346050a1c884c7c4711720cc7e48f4664"
+hash = "036c96b1946dc375c78a93933002e5b6f63234eb7b20bba5d85b87e668a69955"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/lime_plaid_wrapping_paper.json"
@@ -14698,7 +15142,7 @@ hash = "41e71acb546dbc2a38260755996ca0eb7ab02b5c3a5c3c2e246207f2d1063b0a"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/lime_ribbed_ornament_wall.json"
-hash = "308f15cacafcf499d12d659989d20b25ec84b8eec6f5151dd5ff349f5991fbb5"
+hash = "8b0820e6a83fb596deb03c5a0a8b7d519083bff40ba631dcff7ebfdf6cb6aec9"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/lime_ribbon_block.json"
@@ -14722,7 +15166,7 @@ hash = "04494fccab4bd1c39e9d5f49f3b9b973ac23ff32309039d011fc94ecebabc775"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/lime_snowflake_ornament_wall.json"
-hash = "7df4a27d082981dce20c201082b285e55497ae015e665a5de890a2f44822e6c2"
+hash = "32db2f04fc9baec9843a59b0c86f25f7e4d2ee14f242dbdcf570ae639091d85a"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/lime_snowflake_sweater_wool.json"
@@ -14778,7 +15222,7 @@ hash = "2dc41da57b409674ccc8ae700641c755fe126b66a664f20a68e56b3f166b9ab4"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/lime_striped_ornament_wall.json"
-hash = "0307bb92ebd1ddb4c2f8b5644ad73b10b423af8a6b0e3ea0a29564552704cc26"
+hash = "240891277d6568a2e8b39d6119a1b462e91281890c7dba05d3e7ff49991cfd39"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/lime_stripes_wrapping_paper.json"
@@ -14862,7 +15306,7 @@ hash = "ca47ed9863079d0510c248c35fc3fc5edbde3f3429517032c05f5eeca49bbff0"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/magenta_faceted_ornament_wall.json"
-hash = "789379b1fc3155b5565d2f8287e0dea6bfaf2478c399bbbb5e5eff4a9516e0eb"
+hash = "7576dafbf8d68bfef4135cc52d82d32cca7e167d50024ba5f7bdc7a9c2881e90"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/magenta_gift_bow.json"
@@ -14882,7 +15326,7 @@ hash = "d5f76684cfcc4d0377dc345445aac8b4029d420d2e5c49c93481865667def980"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/magenta_glitter_ornament_wall.json"
-hash = "5f0a83fcb88bb935e57d2ce2e372b43e7992d19277dcea6c0d8d5e8c208d8e24"
+hash = "dda99e2f285842c286d885dcd5f3c9723189fe61aed9274a2741a37dd649b4de"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/magenta_heart_sweater_wool.json"
@@ -14918,7 +15362,7 @@ hash = "7109850b296b55a2298e51db0a4ea15d34f884a1697a2c0db20e5e2d74e5712e"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/magenta_jeweled_ornament_wall.json"
-hash = "809784437ef5e76c054c6b4e594c1f26adcad22a92d7672af983612a3c7cb738"
+hash = "07298a176203695383281b56dd2f910c2fa7dd1f4fa3f5b8d78647e7396d661c"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/magenta_large_ornament.json"
@@ -14942,7 +15386,7 @@ hash = "9ea798bd40ea99479884480718808384d6340037cfbaded2adf16ac020c3cb47"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/magenta_mercury_ornament_wall.json"
-hash = "6e21c45b58b2b275ef7d44a6790252be83d4779fff5837b2797e3257d83f37db"
+hash = "f4682bb45fc2a4a179467cb7855158503b8a5b6a9584d7264474a29d0c0fce9e"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/magenta_ornament.json"
@@ -14954,7 +15398,7 @@ hash = "f3f31f16ba42ab232648c082e7ea989302f8ead96290e4c1022ba7a760b23968"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/magenta_ornament_wall.json"
-hash = "9992a594fe360f46789bde70c6df91b2abf0cbbc4b7763190383448d0179a1ad"
+hash = "7736e65f81f7848da663dcb1b99153ff19a35d4f875319493a603c2ac1c7d781"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/magenta_painted_large_ornament.json"
@@ -14970,7 +15414,7 @@ hash = "85a1410eaa40fbd90c48a8104f3a28dde98b1e242c68dc809e654fa188144d59"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/magenta_painted_ornament_wall.json"
-hash = "76ddadd45abba775e3bc27c2baa7927f2dff03bb2555878a656275276269d875"
+hash = "f02b4ac219b9185a0b76723aa7dc6bac2bcc7f0d0f889f8e44a6ecc13707e53b"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/magenta_plaid_wrapping_paper.json"
@@ -15006,7 +15450,7 @@ hash = "64b40a178372ba491ecb2c9b1a38dc253c14c454dc59f0d6de6caa8a6854fcdd"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/magenta_ribbed_ornament_wall.json"
-hash = "18e01466ba6f8f938a516831cfb2e92e0152b309ec93f7b8b26a62e86e1c0637"
+hash = "0aa5f8656f272fb4f5662c2700878e2eb27fb18d016c8cd47371987009b3def5"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/magenta_ribbon_block.json"
@@ -15030,7 +15474,7 @@ hash = "97b8fdb9d077b8466fad8354f98aa92259134dbe3f842c75a2cc17217b679634"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/magenta_snowflake_ornament_wall.json"
-hash = "37d34f69f78873989768748a31290715625586d0f4b054e693ed7c237fb0c67c"
+hash = "fafe2bc9f1988c0ad2ee7be9cc0aa1c95c889323385dd41bb052aba85204a2e3"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/magenta_snowflake_sweater_wool.json"
@@ -15082,7 +15526,7 @@ hash = "5a826f247ff461982dad74fd2584a2a0056a45534944cac1edbc293c33e1ad6b"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/magenta_striped_ornament_wall.json"
-hash = "64c9976a97622684e81eb076f707b8f085b00a9e23897372d7b10a50a2a8fe58"
+hash = "4913db6f2eb030ffd3696486df5298c75b5146a071887561a273561cf63148e3"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/magenta_stripes_wrapping_paper.json"
@@ -15122,7 +15566,7 @@ hash = "a3ed8357fe8834d5ed0d04ce8f96e93b46967b02fc464413aac1fbadfdeebeca"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/mercury_ornament_wall.json"
-hash = "fdf453997737bdc3d462d2e0dd778f4bd39fcc422eb97fc16de0bb8f825c05f6"
+hash = "077e6e80900c7ab2eda385b8cad6858f3921e219ffb9d91e21e6a252fbeec864"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/orange_bell_window.json"
@@ -15182,7 +15626,7 @@ hash = "a1573c11e21da7d9269e66ecaa24079c74ad0e89518df71a717596bae58acac4"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/orange_faceted_ornament_wall.json"
-hash = "c6436654c91476ce290b5e882f268bdcdb5cebc361f8289bfbd0f591e64ba8a8"
+hash = "e66bcdab86526ec6b0e8b0292ef4176e795cc549ce531e7e9bf450960bce9fbb"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/orange_gift_bow.json"
@@ -15202,7 +15646,7 @@ hash = "fb80082fd7c09b89f9896005055d5d53b9407e8641ef04e6104cf1615a5320fc"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/orange_glitter_ornament_wall.json"
-hash = "7d51f4e2657557886e0a9cd674bae992f8b5f9466f00b4a409862775b02e4ef0"
+hash = "7e3f24af80f2982c11334671af8e9e36c4eab4fe57faebee2441960a8b102684"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/orange_heart_sweater_wool.json"
@@ -15238,7 +15682,7 @@ hash = "f1e3d5850cf797cdfd153c34b9bc16905489a8d0d605407eae245d49da5e287c"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/orange_jeweled_ornament_wall.json"
-hash = "24ba8997961c0e804e3d43efe69ca1972cf7110209d8ceac6a15044dd2fdd477"
+hash = "0774d3ba4e9e3d340fc6602a7d727d9e40fead916f97a6c86d75e866f78ecb11"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/orange_large_ornament.json"
@@ -15262,7 +15706,7 @@ hash = "d6cdff3f94540bd603e9b9993e64a24e854316d0c0fe9c8177a89d1f931601ca"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/orange_mercury_ornament_wall.json"
-hash = "33b70e19a6f49c85d8b7551a130d66ad6fce1e852d00875db1db343ef732b37c"
+hash = "7cc4cd63a61ea66768ef3f5bc1cd5dc716f4ba8052a563011008355e0479ba42"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/orange_ornament.json"
@@ -15274,7 +15718,7 @@ hash = "8c5b656f39f360f6e739035bfb078024c766b4799bf9726c78aa454eb849c90e"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/orange_ornament_wall.json"
-hash = "4ec5a3bd91e6de83d54552c5bbd730cf6170e4c1ee182e52fbd6013b761440a5"
+hash = "974c988c0ea3d6f974f5f2bfc86b4afeb230553140372882b2857dbaa57a7b0e"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/orange_painted_large_ornament.json"
@@ -15290,7 +15734,7 @@ hash = "daa9fd407479c18a74de676d96aeffedb02f5977132ed980fcea404fc9005e5c"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/orange_painted_ornament_wall.json"
-hash = "3adbf3d1b0fcb6461f0ca4a631a46b553e160256a37eafa05cf58b5bb79ce5a3"
+hash = "4eda1920058113016868a46a5016af64d8a23fbd0125dcbc9a135e8748f19b4a"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/orange_plaid_wrapping_paper.json"
@@ -15326,7 +15770,7 @@ hash = "405abd5c2f7890fe5d6382aebd87ebd5151be1386eb0c04cc08d364cbc98c0fe"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/orange_ribbed_ornament_wall.json"
-hash = "4c3c4a9ce5d9d13169a66d3c723dccf733504ef5b6937c080be3deec6139e516"
+hash = "f70432aec4ef1694d5f9421f74ea4e7a508cb56110f2b429a04a3bf73779415d"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/orange_ribbon_block.json"
@@ -15350,7 +15794,7 @@ hash = "5f139da6c659b3c36ee36dd74ed859a507ad3296cc1ebba9b174c5ca2fb31e62"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/orange_snowflake_ornament_wall.json"
-hash = "d35c13ce077edcd458b65d938e0db2e99918fd1512357e87fd106c602a067454"
+hash = "01993b0c71107db9a72f0bd372a9866ecc793513634177067f7007f626139e39"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/orange_snowflake_sweater_wool.json"
@@ -15402,7 +15846,7 @@ hash = "c2888ccfdfcba0d9f25e7ebb2fc92a3e8999b6e6e3586845f4a5e8b10baaf5e5"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/orange_striped_ornament_wall.json"
-hash = "09e77bd2e4e8ad3e84490c490dcd4dd605c156235e0b2169ba64aad6606b8f69"
+hash = "c9e4e2afadc9fe03a4a3e094e2d6dc70160fb318b24fffec1e719236ebd0959f"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/orange_stripes_wrapping_paper.json"
@@ -15454,7 +15898,7 @@ hash = "ec1be64803af1d77e1e197945c92c2711617d776d477ee5d21816cc375be0052"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/painted_ornament_wall.json"
-hash = "acab4f833261df532b4dc248e77ff8ca73e1302e6cd26af3ab93d8792b95b2a1"
+hash = "aab33f58633843bdf209324a1ed18e391cc6fd9c9e6d8e1ffc748df5cb090bd4"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/pink_bell_window.json"
@@ -15514,7 +15958,7 @@ hash = "c6f75835715ff74ba67fcb330b206aa77f71b1fa4e87f6f995ead7a2948cddcd"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/pink_faceted_ornament_wall.json"
-hash = "c150fdcc3ff6f26752a0ff728a830e8fdd790595309d212f02605ac2ac878659"
+hash = "bd870a1b91878f693a1a9ecb5e8ebce3932902fe9e3258327986a28544a49d82"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/pink_gift_bow.json"
@@ -15534,7 +15978,7 @@ hash = "030844a861b38e8cc0f201cf7e68728714a218eb94f57dfccc7300b68965d334"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/pink_glitter_ornament_wall.json"
-hash = "34094467ec1852eff80b84791fbe428a41d09d8c23488d487c0569927ebd7b03"
+hash = "262f36c5ba2bd6f3aad81280d55208cf0b1a23016fe64136e951be851a8fc2e2"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/pink_heart_sweater_wool.json"
@@ -15586,7 +16030,7 @@ hash = "74c86e1103e5df9bfdd56c3616d07d2aa2837e8b52befe09f6d3a460af858fc1"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/pink_jeweled_ornament_wall.json"
-hash = "b852a3328a1ac2373d831ecd69627cbfb58504c47f52cbcee2f6d60ca480fc8a"
+hash = "6e1de1404f53054d8b5f12fb2e282d1411ee9eb668a2e5ac566f666de6c3a3c3"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/pink_large_ornament.json"
@@ -15610,7 +16054,7 @@ hash = "8267cbd77d0ac38c8f582f99bf9417646adf2fb7fb34b852ef663c54f82eb4ee"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/pink_mercury_ornament_wall.json"
-hash = "e52ab9bfde7ed4d2345f03cfb31e029da4d5843fc2b81696b812cd36339fa7fe"
+hash = "4cea29d29d0a20488d096892e0534117bfd92d89d469cbcd011ec1be7557194f"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/pink_ornament.json"
@@ -15622,7 +16066,7 @@ hash = "9e9594c004c16adc219692a80ac544c0017f6cb9cd3a63328a5e19538bf1ae52"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/pink_ornament_wall.json"
-hash = "8235adb5c1062b8cb2293395e5fb89b2541bf155c5e97283a6a924d218afa902"
+hash = "11b76e7a727d9f26de5a83e66df614b93deab0b93798e2e0e9818cda5a63ea95"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/pink_painted_large_ornament.json"
@@ -15638,7 +16082,7 @@ hash = "d4e1f9d3e1d8c2cff556231ae43be02c10318e498741378c847c76ef10c5d7ad"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/pink_painted_ornament_wall.json"
-hash = "1b679bdc8915cea557bf422188aaa8dff77d79ed103136cc0bc8a1b76a76a319"
+hash = "317b1c0bd81059a227f1226a89ee0b0722502acd99a1c7105367714d7cac5e76"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/pink_plaid_wrapping_paper.json"
@@ -15674,7 +16118,7 @@ hash = "ef288e2559753a97db5214376b9e1f92f8598896d0198044026e4592e8b8c7f5"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/pink_ribbed_ornament_wall.json"
-hash = "fdce9a3ddc0c7120c9c9f82deb57131a55428b7754f1af7c932ec00947f86c61"
+hash = "b5e429b27b6180ca5a2a907b81dff8280555f8b88913f42c68c4612bf0f5ead0"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/pink_ribbon_block.json"
@@ -15698,7 +16142,7 @@ hash = "d7d277695a9821d501c76212b54808d9c43548b184cabfac0f74132ba727c864"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/pink_snowflake_ornament_wall.json"
-hash = "3d678c62181e8aa97702d9df59694a6aebbad2da4c1b92cbc5d39c8ffab9a131"
+hash = "c8d7c058cc2603b24320694984d8d9e91deda582a3629dbd91a11f198034bb0d"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/pink_snowflake_sweater_wool.json"
@@ -15754,7 +16198,7 @@ hash = "a53a701239807b8a475da9c11694214104829fedddda20398763c1396fa00759"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/pink_striped_ornament_wall.json"
-hash = "2a56b18132fcfcd5cd41feb6c69b2855eca1f7f9f33078a98cf2ee2e2f1260e0"
+hash = "930b9d7c20a5b405400f5024c562492c8201c7aa00027477596a760472e28e52"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/pink_stripes_wrapping_paper.json"
@@ -15838,7 +16282,7 @@ hash = "9abb402f7fc2df03de8312578b8af113ce5ea99b596faa9c4758b7bfcfc26b7f"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/purple_faceted_ornament_wall.json"
-hash = "270d81cdfbf2ffbfd6489672e171c712719146b694d47b4908065dff9f0750c0"
+hash = "ab162bd8da87a6054c793361c581343fb0d210761903339c8dd7de9cf1236e88"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/purple_gift_bow.json"
@@ -15858,7 +16302,7 @@ hash = "f4afdc83cb72f78793c2c1f89ae0f05bcc4196886d0ce0942139e7a73183504d"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/purple_glitter_ornament_wall.json"
-hash = "111e30436130bd7214b231f5ecae1be5a3b290a8917c23ef770632716e3be5db"
+hash = "f2ca525809deea3ff746634ae917dc0ed574fe6688698ad09a5b09c66af2160d"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/purple_heart_sweater_wool.json"
@@ -15910,7 +16354,7 @@ hash = "8db5819f66911ff9b858b63a0ee7b9b750acba45ddc618a19447e846a8698013"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/purple_jeweled_ornament_wall.json"
-hash = "cfa9fd37b2e013f926a79644b5d121fdb269d8a2909da10c6cedc75c1e4d3bd4"
+hash = "087d036fd733432fd1649335897efa47e823bcadd6ce4ea2ceac5f99d244cc81"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/purple_large_ornament.json"
@@ -15934,7 +16378,7 @@ hash = "c7e31b4dff8c3c058602b037f8f316ba014302c33f087e8714babb78ecb74fa8"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/purple_mercury_ornament_wall.json"
-hash = "84ac1d5d461916d631cf7fbb3f4595b99cd2f5deb165fd511cdd7c3435730608"
+hash = "7e571d1d04a3f27b1effdeff537cc8dc4f75d539d453e6ae1333b48c7af0f5e4"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/purple_ornament.json"
@@ -15946,7 +16390,7 @@ hash = "61fe4a67f28508d9e55d1450509d1c1b0d3da02ff9e7c25f978eb0a1afba34b3"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/purple_ornament_wall.json"
-hash = "33a0f55f544dd0b1bb0fef5c0799c1353c714f9a36a974e9132166a7a4f8ea24"
+hash = "d46d87dd0e28d270339b7fdd40c74d0aefc38eafdc75f0e004e904341ae08149"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/purple_painted_large_ornament.json"
@@ -15962,7 +16406,7 @@ hash = "4c73f568dc69b90330a78165a8687c6a6cd7d720db6f85e235cf1f952b8ca036"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/purple_painted_ornament_wall.json"
-hash = "4ba3f58c19735f83435a64be2e2762b8c003685d54260721a56bcbea3a1b7546"
+hash = "184da45b1d806b8b5dbe5115eb0afc4925d1fa2b6c0f0f229f544ce6bb568c54"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/purple_plaid_wrapping_paper.json"
@@ -15998,7 +16442,7 @@ hash = "85eb21bb511d06ab37b8fd0e953a28cc59fd41f4432cd3e369b810da49e2818f"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/purple_ribbed_ornament_wall.json"
-hash = "54f373f92810522066c7ca05120d0aedb2876b05d643840f8846dc3314ba99db"
+hash = "b89ab3a2283c6cf826e3c4fbb71c4ed25a9782b341e8553f67c9e096abf0f2e6"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/purple_ribbon_block.json"
@@ -16022,7 +16466,7 @@ hash = "9d4794bd40b3724c2f7e5392d074db83b59468112091fc4d88134f75e5c24622"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/purple_snowflake_ornament_wall.json"
-hash = "594725b1df9215c8631206b18aa2b42a9b1e3ad777d5cbb44a3a19e89b2405e6"
+hash = "4388835d1184a578e9b1cf390c713f8b1b65781f65cafb2b1aa33ef938ae8f07"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/purple_snowflake_sweater_wool.json"
@@ -16078,7 +16522,7 @@ hash = "1bbd05a592319fe76691233d04f7108c3b1f97711b4c87b3453dafee5d13aae2"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/purple_striped_ornament_wall.json"
-hash = "510aac56f5287f3ec7df526c5776d1440df2578cb54b2d1975d11ffd165df4b8"
+hash = "6f349a25638811d8e55d9f31177f5d605a5da561be9512163c3440f2bfd714fe"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/purple_stripes_wrapping_paper.json"
@@ -16162,7 +16606,7 @@ hash = "26544a95b89b7d841eadb497c3e4984236127a829c9eb488a6793ce9ae154c86"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/red_faceted_ornament_wall.json"
-hash = "8526cb10a981f7193cd8b5ef692cdff2fa48f0ad3d563826c6f543f23cce0d66"
+hash = "ba4eeb1b18da2a1a2d1c0b0551baed834dc0763f12803b5ba752b726fc364bbf"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/red_gift_bow.json"
@@ -16182,7 +16626,7 @@ hash = "e0b1126dc69ae518a26f492bd9b0daf07d4efb27eaee4abecc75916f13e836b0"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/red_glitter_ornament_wall.json"
-hash = "be27dca05ccab59cbebd044e01bc65073487ebb2f6f4488e8715a18d5659d254"
+hash = "e58e9cddccda4414751a03d1ccc0d14424858b24771403866ac2ee22f4486ad3"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/red_heart_sweater_wool.json"
@@ -16234,7 +16678,7 @@ hash = "a6174c86800c8689c0226ca9abe3bb66b5b285e56954663426c5fde91e609b31"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/red_jeweled_ornament_wall.json"
-hash = "efe9ffe8f9a9f9e7a67991ed2699e167499db0e99435f07b40bc819a9eb1d30f"
+hash = "8521053d8a1f61234a44b16b189c6269c30f34718b4242264ed26feb5543e0e3"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/red_large_ornament.json"
@@ -16258,7 +16702,7 @@ hash = "37d37d526ba5cf56497bc71a52cd7bb17bababed7a85f35cf32b426704cba328"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/red_mercury_ornament_wall.json"
-hash = "4b5edb9bb857d58821e11380e7a168ab033d31f4126e71d73f963559a0019c78"
+hash = "d5948324d352ea6a56ae7f3201c70d05a8b61fb54c8928127630e86a77278def"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/red_ornament.json"
@@ -16270,7 +16714,7 @@ hash = "d530e5e6b7812cf50bdc285da60bef61a50c2939869e1d9e24c0acf8832c6f22"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/red_ornament_wall.json"
-hash = "765cb256c3c7a6d70725ecdfcdc89d77329506c0dc9c9da6175c790f2e327ed9"
+hash = "0c6d9e2cefcea55d6f39f21a1d5dceb4c149400fca6ab59e9ccab19054780fcf"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/red_painted_large_ornament.json"
@@ -16286,7 +16730,7 @@ hash = "26738d37fac4c7aa8c05db445275f392afb295a3195969e466c4b31a66f3b8e1"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/red_painted_ornament_wall.json"
-hash = "1ce56151176ac796b725701786551fd3ea32e92a651995fed410d5a75e124ac7"
+hash = "43a7709ecb7b1bcfcd086716a432d17aec77c86bc4126cb79c2fd17374597f99"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/red_plaid_wrapping_paper.json"
@@ -16322,7 +16766,7 @@ hash = "56154f37d420265f01816bc9f01c52dee548e439022083314753def252122e7e"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/red_ribbed_ornament_wall.json"
-hash = "90e767c4aa1cea25eac982c60a3f5fd38541cf19cbe210f9681000bdeb0c707a"
+hash = "aa142345dd59f5a4b8ac373be66aa6f1c6a0d0ab9732ba49f0658362b4c4637e"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/red_ribbon_block.json"
@@ -16346,7 +16790,7 @@ hash = "3ac04f515ffa27e4839e44cc16bb04756ff95697f42f48764d49010d6af44be9"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/red_snowflake_ornament_wall.json"
-hash = "4ddeed420a67996657feb07928cf591ad5fe3e478adb6840a60a952f7d72ff71"
+hash = "8f1cc00a9c984470d76c29b68500c8d6de83be2faa0148f884b9b91889e15b9c"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/red_snowflake_sweater_wool.json"
@@ -16402,7 +16846,7 @@ hash = "a32bc292f7047a9448035ac0cd28d8ee897d90002fe06a35e8a6d2897060038b"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/red_striped_ornament_wall.json"
-hash = "096f2da5fcaaf640a86c5a5ec24c8e4d5a1c3c8382924f64fd0cdc3bcfc56b09"
+hash = "4df427b937f59b4845fcf01d403c8f1d37bc1d3aef9a254becf11b707203f8f3"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/red_stripes_wrapping_paper.json"
@@ -16454,7 +16898,7 @@ hash = "5943bc1da8203bd13e5a1c5ab14837171b7ff236372b5ae2cbedad691e7d4de0"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/ribbed_ornament_wall.json"
-hash = "62dcd3c066b510c9730aa0c1d672f3c377115def5246468cd9b33b7df2630185"
+hash = "51de3728e7314f8db48257ada66889cda91a29a05e7548b53ba4a6b228123c76"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/snowflake_large_ornament.json"
@@ -16474,7 +16918,7 @@ hash = "2f262b5d6c9aff29c58d8b8d0880a385529d7c4defd05251d08d62d2a0273863"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/snowflake_ornament_wall.json"
-hash = "b5a16ac45eacb4f04471e1341848089053100cb61fc55b8743023fdbdbefa1fc"
+hash = "f40757283b45cc8ba028a2e50789a5a30e150838c7e3be3525811dee6b0b44fb"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/snowflake_window.json"
@@ -16662,7 +17106,7 @@ hash = "f2294d526b2eff02e4389fd73f9f11e70993323dd7047ea5483b8f63af9e7881"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/striped_ornament_wall.json"
-hash = "0eebad1304bde222c008500840ad9ecaddfe23e343a1391ec661ec7185a020b2"
+hash = "ae56093b0ed9d286530af9c8b1191879913952aa6208bad8d4b06b1da1eef70e"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/tree_window.json"
@@ -16802,7 +17246,7 @@ hash = "0acdddba6fe908699ff5e158d98dc4d1d810714ac474672d45605ae27889145a"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/white_faceted_ornament_wall.json"
-hash = "048735d0dc7c758fd287299bbf425236a2466a20986f8336431647bbcbd76606"
+hash = "3cf04758f4f03fad25ffbb34bd7533d3baf1b513e30728714d0ca7f12a684236"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/white_gift_bow.json"
@@ -16822,7 +17266,7 @@ hash = "c6d4233a81983f0038a2fdcfcd6885bd0f2a53041d04ea9e53ff3325b7358f62"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/white_glitter_ornament_wall.json"
-hash = "497403127bd7789dda96961178da9aa830347ef470ab1c56abcdaf8303097ef8"
+hash = "671a9ce2cbc1a32e74dc366af0521eedffdee9268b39da5f5ff05cb5b6b528f9"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/white_heart_sweater_wool.json"
@@ -16874,7 +17318,7 @@ hash = "e8d5ea11d0dc40095c72c54eadf49eb1fb63f1598b576708fc3d443d79029673"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/white_jeweled_ornament_wall.json"
-hash = "3e076a1066ee6ecb9181ab4c582fecb3d0d26188273e2eeca7c962aa363cfdbb"
+hash = "78a6efbb84eaf3f6fba54b040f640d924553dd8ea6a265fd09786335009f729b"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/white_large_ornament.json"
@@ -16898,7 +17342,7 @@ hash = "b9fb46d4676c60015ef5cdd564215bfa09f868885e23c979db1fda37b294e185"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/white_mercury_ornament_wall.json"
-hash = "fb6a3456f6084aaaa36251e59b728fe195702698956cc1ea95cb0ffa67fac48c"
+hash = "8d747b0b71af096c9dd3ac9bdefa9d411f50dd55317af24ca96d36eaa426a6c2"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/white_ornament.json"
@@ -16910,7 +17354,7 @@ hash = "318d1086a4a1910ab38bcba8980d346447b0197afd59768c7bd36aa1aab71124"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/white_ornament_wall.json"
-hash = "6ac5fed9e707b7f27172ddc973a4c386244f05a2504017c0276101fbd4bad06c"
+hash = "23e5538d5d042a0fb4e9dab31812f75c95607972e3388afea427bfa285f602f3"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/white_painted_large_ornament.json"
@@ -16926,7 +17370,7 @@ hash = "a5c2e3828681e39c31112a9090c433100d50f8524fb38cec177385c4f57b0a9d"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/white_painted_ornament_wall.json"
-hash = "1e5a9cc8a7e6f746ead0d9e3037957868af01b7d8e3f9d90d46dc9d3237aba96"
+hash = "3cbf35d4e5fbb6683f2ddd4033837f246f32ea1a0d82d62cad47507d1a785373"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/white_plaid_wrapping_paper.json"
@@ -16962,7 +17406,7 @@ hash = "232880275ab1dfac0a678c5031550a2b5962af3d2e75272475b9e261eabce189"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/white_ribbed_ornament_wall.json"
-hash = "d3c111a48e85c54a35b13467c1307e41aa0a0085858bc499a690cfed5f6a5b65"
+hash = "606469abfa9e3294774cf8b54f1b237c915e60faae5c5ee5b3337673f5e07f62"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/white_ribbon_block.json"
@@ -16986,7 +17430,7 @@ hash = "b3b7bc13bd53e45f596d5cdc9713490e23d27bd74e1004eb97cc2383d07f1acb"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/white_snowflake_ornament_wall.json"
-hash = "07ac64b00469d4d54d6f8ed2738025ae3192d96b9f4626b732d89d4dde90f4f0"
+hash = "32849f9bb04fbac7d15d5a83ac9d8d08197016bf72621bb66cabf7246d843b8c"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/white_snowflake_sweater_wool.json"
@@ -17042,7 +17486,7 @@ hash = "22a3121a474382e89d9c11bb6f4bbe74b231329d6c0fadc3edc663dadf76491a"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/white_striped_ornament_wall.json"
-hash = "7768e7be31b7be72021de5a56eab560e2272439213abef30698fd0b1530464d2"
+hash = "cec146350b7b0b6c6b9b9535aa7fd1001d410a49b64cb70001f5f6fa3c492dd5"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/white_stripes_wrapping_paper.json"
@@ -17126,7 +17570,7 @@ hash = "661b263297eda1b70ba9f627e250e7a0bff78ce1e8bd371076634338a9a969f9"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/yellow_faceted_ornament_wall.json"
-hash = "babc4e8ff6758106c6dba6a3d85427f9f0dd51c38474fe75ba30e75ee4136e14"
+hash = "d8c2b6e21c0ef2d35e36a6d55987ed079342d50193ed3c4e535f02f269f1d803"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/yellow_gift_bow.json"
@@ -17146,7 +17590,7 @@ hash = "fe239cad5331b082de2d2c7af21b6a5ee61f457a245685376ea0b1679629909d"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/yellow_glitter_ornament_wall.json"
-hash = "c8d03d92d2c11b8990df97a2acded35acf01c5e49c07ef94fe16501ebd0e1bb4"
+hash = "518d0a953d70f10918fe4e915e35ca68d1b3131c18f9dd5828f3239c73f6fe9f"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/yellow_heart_sweater_wool.json"
@@ -17198,7 +17642,7 @@ hash = "4dbb1142cb86961c72c3887f76db5c8131eaf92a660356ff5e75d6cacc5240da"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/yellow_jeweled_ornament_wall.json"
-hash = "ef2a900760a2f8ce9d4507938424ba9d1e77239c87af6200c010549b63569dc9"
+hash = "7f647205ccdc0d3bec8f8b80a8dfbca8a4c72c3ec7f21e38382a48e8e9602642"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/yellow_large_ornament.json"
@@ -17222,7 +17666,7 @@ hash = "9f2ba14fe58afea7638f14c2918ae7eb26bb3aad310ce7304a0a173645a5e075"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/yellow_mercury_ornament_wall.json"
-hash = "6fed1fb97cfcceeb3c446e0a195cc233f8238e445ffce346594207073596a102"
+hash = "5323fe6e43116d64114cdfa356c569444600f5cf731378abf3997b090d7c7801"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/yellow_ornament.json"
@@ -17234,7 +17678,7 @@ hash = "fa51e4eb25af6f7c50963b24110912322d47ebdfa304564cef0b01b4f5aefca9"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/yellow_ornament_wall.json"
-hash = "a03de0247239b0e30cb701c446fd60d1e7258ebbcf3e329bed49956fa8e0a6c5"
+hash = "1edc15fe989f6cdffac24037b1ef6ce9f101da7207a628ce5d050be77f788e72"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/yellow_painted_large_ornament.json"
@@ -17250,7 +17694,7 @@ hash = "84e097849a74a143bca52753a7aac0a3be20bd9aa9bd1f851b520719700df9bf"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/yellow_painted_ornament_wall.json"
-hash = "19fad8b3567b3af5de5a9de5304d931247f1d226e869c34c44660e1d965d4deb"
+hash = "7d184826e07aa039a75c49381bc8333d6fe69217071256ec9d5cd8f0471b50c5"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/yellow_plaid_wrapping_paper.json"
@@ -17286,7 +17730,7 @@ hash = "da309c5cb3e2efdecc9f52c68e05d49ef0b40fc57879f0832d628d0f56e35fad"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/yellow_ribbed_ornament_wall.json"
-hash = "3343b240f36e88d9caccb91b709fd6d7b8839d1b4d59557d7d04588c6d6959c8"
+hash = "c40580eb83e20fdd0ee9c2284fc4315a6a44a8250a17e78bc966880954c76de5"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/yellow_ribbon_block.json"
@@ -17310,7 +17754,7 @@ hash = "0da950cf48b55aad145537658cf01e4e0bd790de0a6d95d0d3247fedd1bc6abc"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/yellow_snowflake_ornament_wall.json"
-hash = "b8d3ad39c20664d4bc46336c468d7fb5ca01425801777302c6a7a5c1cf02fe34"
+hash = "b58aad5eda8e28c0dc6fb413f36e405f11ca23b6eb84c8bd3659246d36ee0db2"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/yellow_snowflake_sweater_wool.json"
@@ -17366,7 +17810,7 @@ hash = "54613f882a77704931806be627ae04073c7554b25e774ed7ed66888bae131be7"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/yellow_striped_ornament_wall.json"
-hash = "a94a23a0da8ecdb4db4e73d09111c3e936236cece673276976aeebc4d481a29d"
+hash = "6b880018b4d0f46869b80f10f2c0da5ed6af0ed5bc1209c737ecccdfb5d42916"
 
 [[files]]
 file = "kubejs/assets/chop/models/block/yellow_stripes_wrapping_paper.json"
@@ -42517,6 +42961,10 @@ file = "kubejs/assets/chopxmas/guides/chopxmas/handbook/start/festivity.md"
 hash = "e7baea8df46f80152593ce62065047247175b1614c8d3b52033dca05aa5f5d17"
 
 [[files]]
+file = "kubejs/assets/chopxmas/guides/chopxmas/handbook/start/flying.md"
+hash = "d3bf52397719e4a126ca8b67c2d4d5559b2b339f553f693b28c6730da363d6ca"
+
+[[files]]
 file = "kubejs/assets/chopxmas/guides/chopxmas/handbook/start/giving.md"
 hash = "d2d54c7e62ec79e3cea86f2a1e030efd1cc2b3f9d00a4eb2cd56956ff08e138a"
 
@@ -44801,10 +45249,6 @@ file = "kubejs/data/merrymaking/recipe/weathered_pine_mantel.json"
 hash = "f66817eed566b1c3a71a06f52846894f1cccbf9dae1ceb4ea36c0559417db1ea"
 
 [[files]]
-file = "kubejs/README.txt"
-hash = "989f3737ae4621b8ff6730bce4cbeeee756921e7e510e0c281c8a350501d98af"
-
-[[files]]
 file = "kubejs/data/moblassos/tags/entity_type/forbidden_in_aqua_lasso.json"
 hash = "3bfabd1e600e6a05a424b97c9e04d6b5f6a2c583e14dfdc256ff882bfef5ab8d"
 
@@ -44974,7 +45418,7 @@ hash = "6f1fb5fc8952ecd7b3d24794af44c9d8ca7af632c902fef5a1a2fc8ca38e38b3"
 
 [[files]]
 file = "kubejs/server_scripts/festivity/festivity_pets.js"
-hash = "84edab40cb6cf9b3b6289a4b67f3a2d33461d8d29972e845e12efc14c30d5227"
+hash = "b5fc882be9d58fc6d93a74ede19fe59b77413f1e20a8d598f7b1746aa1744d4f"
 
 [[files]]
 file = "kubejs/server_scripts/festivity/festivity_phase2.js"
@@ -44990,7 +45434,7 @@ hash = "ca0cc74ec3768397a7ce12b3269cd1b3445a5f96b68d85cc326d9b184386525d"
 
 [[files]]
 file = "kubejs/server_scripts/festivity/festivity_phase5.js"
-hash = "9882b92abc8047a22fedc955168894a90ff9b029e6989cbfe4eef1c0cbb432fd"
+hash = "cf0ac3f27c0b9513d765e5582cbe423bfbcc8c8b1551675db6cfffe5b72b5123"
 
 [[files]]
 file = "kubejs/server_scripts/festivity/festivity_quests.js"
@@ -45119,13 +45563,13 @@ hash = "ad775806176bcf110b286b6a272699fa22fbabf9958c0da4a9053178fb177d7d"
 metafile = true
 
 [[files]]
-file = "mods/badoptimizations.pw.toml"
-hash = "c0f260a74d74c03e485584cac4a1319ba42f206087109fbe34ee79100f63ded6"
+file = "mods/bad-wither-no-cookie.pw.toml"
+hash = "6da11bc2c80ce894f716fffbf31d9035cdba7047cbb6f4424b45b92c638b971b"
 metafile = true
 
 [[files]]
-file = "mods/bad-wither-no-cookie.pw.toml"
-hash = "6da11bc2c80ce894f716fffbf31d9035cdba7047cbb6f4424b45b92c638b971b"
+file = "mods/badoptimizations.pw.toml"
+hash = "c0f260a74d74c03e485584cac4a1319ba42f206087109fbe34ee79100f63ded6"
 metafile = true
 
 [[files]]
@@ -45159,16 +45603,6 @@ hash = "5a69e0376c07e73c588cbc28616638cee1aa5b72b9adecbaf2f3392337a9f336"
 metafile = true
 
 [[files]]
-file = "mods/betterdays.pw.toml"
-hash = "193b4bf0ca8820adbb723075afcab49be04c38d1c608740ddc2c6c3e3d2e3848"
-metafile = true
-
-[[files]]
-file = "mods/betterf3.pw.toml"
-hash = "e0589676a75c51516cc0a4430f022bb18693f86eecad762b920c837c52492bda"
-metafile = true
-
-[[files]]
 file = "mods/better-ping-display.pw.toml"
 hash = "f82d3ab6bd2ce397d4dad5209e3e4d6c03fc6759a00956faee2f458c51e50e3b"
 metafile = true
@@ -45181,6 +45615,16 @@ metafile = true
 [[files]]
 file = "mods/better-trees.pw.toml"
 hash = "f75e1edbf3a7c71b87b0c9809a8d161a2eda848597edc0087dc3122bcdf5b972"
+metafile = true
+
+[[files]]
+file = "mods/betterdays.pw.toml"
+hash = "193b4bf0ca8820adbb723075afcab49be04c38d1c608740ddc2c6c3e3d2e3848"
+metafile = true
+
+[[files]]
+file = "mods/betterf3.pw.toml"
+hash = "e0589676a75c51516cc0a4430f022bb18693f86eecad762b920c837c52492bda"
 metafile = true
 
 [[files]]
@@ -45334,6 +45778,11 @@ hash = "22974a8bb1cab4b4c2125d9f95da979543a28126e9a9d6c5f32b361a6f1b7b87"
 metafile = true
 
 [[files]]
+file = "mods/climbing-claws.pw.toml"
+hash = "5fe7879da1ea4a6e9c134bd1b6ea4977207b304cc094c8b5fbfb93c08ae2814d"
+metafile = true
+
+[[files]]
 file = "mods/cloth-config.pw.toml"
 hash = "716d41d10c495247cbacb3526d3ec4bb241b05e43022848781ad138c7a485a12"
 metafile = true
@@ -45444,6 +45893,11 @@ hash = "04b07ed6f35ae628423d13b4c68e5ebeead36a119a001fa85b53899ab71cd0eb"
 metafile = true
 
 [[files]]
+file = "mods/custom-MCA-Colony-Integration-0.1.2-chop.pw.toml"
+hash = "832d9618d08a29831988c90e0cf9b7d24508e4ac6a126cc5ae07cd138a16f5c6"
+metafile = true
+
+[[files]]
 file = "mods/custom-chop-autopilot-1.3.4-chop.79-tm4.pw.toml"
 hash = "d8be004144c096531646cfab8eb73d0632e1c702c56fdceeb01570b8f3f83a1d"
 metafile = true
@@ -45484,11 +45938,6 @@ hash = "ff1945f984ddee81b44c08cf09053cb3a9a71fba204e81f169f47acd0da14eda"
 metafile = true
 
 [[files]]
-file = "mods/custom-MCA-Colony-Integration-0.1.2-chop.pw.toml"
-hash = "832d9618d08a29831988c90e0cf9b7d24508e4ac6a126cc5ae07cd138a16f5c6"
-metafile = true
-
-[[files]]
 file = "mods/custom-hearthkin-1.0.0.pw.toml"
 hash = "123045b6b389fd53e1bb56047d9e475e6c76c1abb7c85bbf2ce752c828297bdc"
 metafile = true
@@ -45496,6 +45945,7 @@ metafile = true
 [[files]]
 file = "mods/custom-shopfront-0.5.2.pw.toml"
 hash = "1160cc770b96f0142ab1fb31356591d7c52f6c2bb257a24076fa77619add2fe7"
+metafile = true
 
 [[files]]
 file = "mods/custom-skyreins-1.2.3.pw.toml"
@@ -45623,13 +46073,13 @@ hash = "3c316518d5d19977e2d613d37a53a1cb729942e52c8c4d7167c770b5a6696236"
 metafile = true
 
 [[files]]
-file = "mods/entityculling.pw.toml"
-hash = "969a2e76af9ac6bf86f6f7a53298f98b481c46718f208dc605f4e2d8fb475691"
+file = "mods/entity-model-features.pw.toml"
+hash = "7f8746efc6869dbd403f4a206453a33285b50841e2d181b98ce012c562915d1c"
 metafile = true
 
 [[files]]
-file = "mods/entity-model-features.pw.toml"
-hash = "7f8746efc6869dbd403f4a206453a33285b50841e2d181b98ce012c562915d1c"
+file = "mods/entityculling.pw.toml"
+hash = "969a2e76af9ac6bf86f6f7a53298f98b481c46718f208dc605f4e2d8fb475691"
 metafile = true
 
 [[files]]
@@ -45668,11 +46118,6 @@ hash = "8ee30df0e790e1f50d478e1549628662e2064a6861665e85815e07985ebbc06e"
 metafile = true
 
 [[files]]
-file = "mods/fastfurnace.pw.toml"
-hash = "a98ea93d17d45a290d9a8557a68bca8977b1b70bd774877df87247145aaf09e0"
-metafile = true
-
-[[files]]
 file = "mods/fast-ip-ping.pw.toml"
 hash = "f6194483ce98b8ab5a114f92d34056c5377c4e48158b0c43af00e086a54f7de9"
 metafile = true
@@ -45685,6 +46130,11 @@ metafile = true
 [[files]]
 file = "mods/fast-paintings.pw.toml"
 hash = "d42db37b2abe1048cf217a23a188e2eb1fa2478b1486e0b53f16d8d74fecd66d"
+metafile = true
+
+[[files]]
+file = "mods/fastfurnace.pw.toml"
+hash = "a98ea93d17d45a290d9a8557a68bca8977b1b70bd774877df87247145aaf09e0"
 metafile = true
 
 [[files]]
@@ -45878,13 +46328,13 @@ hash = "92e6a390770f872df902f7e80961a6e00d6b0bcdeb5aef3cf79650d0b9141499"
 metafile = true
 
 [[files]]
-file = "mods/jade.pw.toml"
-hash = "210ec0dd020bb804539735eeda335ade4f4b3af17373ac5942eb772a7b4cbe5c"
+file = "mods/jade-addons-forge.pw.toml"
+hash = "f3e1336d3deffcabeb27058f4546d2b06708a909464b4d06f95917269ff46cc1"
 metafile = true
 
 [[files]]
-file = "mods/jade-addons-forge.pw.toml"
-hash = "f3e1336d3deffcabeb27058f4546d2b06708a909464b4d06f95917269ff46cc1"
+file = "mods/jade.pw.toml"
+hash = "210ec0dd020bb804539735eeda335ade4f4b3af17373ac5942eb772a7b4cbe5c"
 metafile = true
 
 [[files]]
@@ -45998,13 +46448,13 @@ hash = "5b2f7c2cc1486ae75c04fdf49ed07cb8b770a3307e7559de4b162b1861189cb5"
 metafile = true
 
 [[files]]
-file = "mods/lets-do-furniture.pw.toml"
-hash = "d59e92a3c0ffd24f5f9fcc6a7e3ebae18f7f9565173e56a27ed9ecd836206969"
+file = "mods/lets-do-foundation.pw.toml"
+hash = "55224eadd29f0274d54dfce3b338c2cfb3b0c607b4c281126f4317d7fb3ef05a"
 metafile = true
 
 [[files]]
-file = "mods/lets-do-foundation.pw.toml"
-hash = "55224eadd29f0274d54dfce3b338c2cfb3b0c607b4c281126f4317d7fb3ef05a"
+file = "mods/lets-do-furniture.pw.toml"
+hash = "d59e92a3c0ffd24f5f9fcc6a7e3ebae18f7f9565173e56a27ed9ecd836206969"
 metafile = true
 
 [[files]]
@@ -46133,11 +46583,6 @@ hash = "aa2271c94563e5e6db21535bf5ca5eba994ca77b9f1c352f7b0f51b7aa4bd71d"
 metafile = true
 
 [[files]]
-file = "mods/minecolonies.pw.toml"
-hash = "9ee751bbe69054fb8850497146494fe17c2f486567e53a10eed171cfd6031158"
-metafile = true
-
-[[files]]
 file = "mods/minecolonies-compatibility.pw.toml"
 hash = "b6a5b788f79ce54eabc128aea312d88f458c146ce57d4f4c07dc8f6f234c4ee7"
 metafile = true
@@ -46145,6 +46590,11 @@ metafile = true
 [[files]]
 file = "mods/minecolonies-tweaks.pw.toml"
 hash = "4b2076e05cb2e39f967b5f0bc9ed370512dbdef193a42de8f41163c696c3db79"
+metafile = true
+
+[[files]]
+file = "mods/minecolonies.pw.toml"
+hash = "9ee751bbe69054fb8850497146494fe17c2f486567e53a10eed171cfd6031158"
 metafile = true
 
 [[files]]
@@ -46218,23 +46668,23 @@ hash = "a358951199ac2e9ae7d8f80cd6eee2e57ac8e4ab11195e3689345211d40651a3"
 metafile = true
 
 [[files]]
-file = "mods/noisiumforked.pw.toml"
-hash = "7e6622f7085fef4669c3eb7eb0599857efee9057373948d22dad718d4027cb46"
-metafile = true
-
-[[files]]
 file = "mods/no-telemetry.pw.toml"
 hash = "6f40727fe203270a295a23c41e0c6bf6d4a601b68f3f59def9e70d17e9de2b71"
 metafile = true
 
 [[files]]
-file = "mods/not-enough-animations.pw.toml"
-hash = "ebfec49d218b6260a65829bb98487bdf6ec6611eb8e6c80690573a903b30aabc"
+file = "mods/noisiumforked.pw.toml"
+hash = "7e6622f7085fef4669c3eb7eb0599857efee9057373948d22dad718d4027cb46"
 metafile = true
 
 [[files]]
 file = "mods/not-enough-animations-emf-compat.pw.toml"
 hash = "34567c159646231d4f93871b6a52e253daeb839cf3276c9080f0c1ba4f89bdac"
+metafile = true
+
+[[files]]
+file = "mods/not-enough-animations.pw.toml"
+hash = "ebfec49d218b6260a65829bb98487bdf6ec6611eb8e6c80690573a903b30aabc"
 metafile = true
 
 [[files]]
@@ -46353,13 +46803,13 @@ hash = "24b4553fa1339c791ca3a12665529ecef5f3e07bb507dc8ad1fe659cdbca0920"
 metafile = true
 
 [[files]]
-file = "mods/probejs.pw.toml"
-hash = "bc7d847fe8564a42834966981810af6ef392500a2d4b76df60070a04ae10cc46"
+file = "mods/pro-placer.pw.toml"
+hash = "afff220dbddaeaffed09e1c6551402e1b7f3052b41d929f334175cf958950911"
 metafile = true
 
 [[files]]
-file = "mods/pro-placer.pw.toml"
-hash = "afff220dbddaeaffed09e1c6551402e1b7f3052b41d929f334175cf958950911"
+file = "mods/probejs.pw.toml"
+hash = "bc7d847fe8564a42834966981810af6ef392500a2d4b76df60070a04ae10cc46"
 metafile = true
 
 [[files]]
@@ -46528,13 +46978,13 @@ hash = "c23ab6341f921fe39c412bce0891300a698ba6fa46138e488f219ce5fbf3238d"
 metafile = true
 
 [[files]]
-file = "mods/sodium.pw.toml"
-hash = "e80fcf4029f9dd60e92cdd56b9bbcf493adfab5b5cb70ed55fe6a4082e5f7e3f"
+file = "mods/sodium-extra.pw.toml"
+hash = "a4cc8ddef691c5bc4baea0b577cc11aa4ad90afd89838e4679be59ab35a185fd"
 metafile = true
 
 [[files]]
-file = "mods/sodium-extra.pw.toml"
-hash = "a4cc8ddef691c5bc4baea0b577cc11aa4ad90afd89838e4679be59ab35a185fd"
+file = "mods/sodium.pw.toml"
+hash = "e80fcf4029f9dd60e92cdd56b9bbcf493adfab5b5cb70ed55fe6a4082e5f7e3f"
 metafile = true
 
 [[files]]
@@ -46720,469 +47170,3 @@ preserve = true
 [[files]]
 file = "shaderpacks/ComplementaryReimagined_r5.9.3.zip"
 hash = "fed6c879e732cf7fc7bc6570ebb1def43235aa7e96f62859fbdbdbfa0b484b38"
-
-[[files]]
-file = "config/openloader/packs/37_Chops_Creature_Rumours_v1.zip"
-hash = "926fdd998c999b6f041c0de3c934b36d51d1a7f89ebd46608ebc66e46dd70e3f"
-
-[[files]]
-file = "config/openloader/packs/38_Chops_Hearthkin_Quests_v1.zip"
-hash = "fcf8a341a1a61978c6e2e018f4070b86a65d8ff36ecf1e781af6a1e121ac059a"
-
-[[files]]
-file = "kubejs/assets/chopxmas/guides/chopxmas/handbook/start/flying.md"
-hash = "d3bf52397719e4a126ca8b67c2d4d5559b2b339f553f693b28c6730da363d6ca"
-
-[[files]]
-file = "mods/climbing-claws.pw.toml"
-hash = "5fe7879da1ea4a6e9c134bd1b6ea4977207b304cc094c8b5fbfb93c08ae2814d"
-metafile = true
-
-[[files]]
-file = "config/chopblueprints/schematics/schoolhouse.litematic"
-hash = "d3ef221d41f6386351833a26c4af71991e68ee96bd3685023653d87edacb3962"
-
-[[files]]
-file = "config/chopblueprints/previews/schoolhouse.png"
-hash = "6eb28141139e5ff68292f25e96462b8e6a72cbbf9545b11922d369979869f58d"
-
-[[files]]
-file = "config/chopblueprints/schematics/angel_statue.litematic"
-hash = "e2feb19f291022d50e479cd6fc0659168f98740cca1036d1882e504955e2d98c"
-
-[[files]]
-file = "config/chopblueprints/schematics/animal_rehab.litematic"
-hash = "eadeb22e67869f9f6c40ace1f7ab444ff23a1f3c15dea82a1a677117528970a4"
-
-[[files]]
-file = "config/chopblueprints/schematics/apothecary.litematic"
-hash = "c06fef57f185eb28f55aa24f8fdcc16807080823f4526b4d8d752cdfa84a64ff"
-
-[[files]]
-file = "config/chopblueprints/schematics/clock_tower.litematic"
-hash = "1d596e2771e605fe94a37bafb99386648259221c8a977c19209976b055baed7a"
-
-[[files]]
-file = "config/chopblueprints/schematics/country_schoolhouse.litematic"
-hash = "d29d7fcb9e90909e8862f4c50774ae6ad4a3d1bd8577085f3b9227e028556389"
-
-[[files]]
-file = "config/chopblueprints/schematics/enchanter_library.litematic"
-hash = "6b24a171db8826e87ef7020c1e75d3a4ccdc490e1716d0ed6b0d55ad9eaf5d51"
-
-[[files]]
-file = "config/chopblueprints/schematics/fa_barn.litematic"
-hash = "16389cdbb1bb1de5b6fe434f0826d1ef1808e5f7ca8e1fe849a24e9b576c494c"
-
-[[files]]
-file = "config/chopblueprints/schematics/fa_barn2.litematic"
-hash = "360c9fb31b52c9fb3411c83e7f8a611d627a4263004b5362137902a71f0bc2df"
-
-[[files]]
-file = "config/chopblueprints/schematics/fa_coop.litematic"
-hash = "6f5c5528c2b6eb3e14f8601e28037586db56801a991f0a7880c2a9bb06e2a0be"
-
-[[files]]
-file = "config/chopblueprints/schematics/fa_coop2.litematic"
-hash = "6708b473ff26f16b5280a27f2346043ec98e2fe43c27c94f0e8ea3e2fab4f0e7"
-
-[[files]]
-file = "config/chopblueprints/schematics/fa_farmhouse.litematic"
-hash = "d8671dc0da60aeb319214b48abe2e197b715bce2345297fadc0b577af08df1e5"
-
-[[files]]
-file = "config/chopblueprints/schematics/fa_farmhouse2.litematic"
-hash = "0107dddd6e45bbe09efc8ff1f2521c626ce55711e0ad64fe6e8030b6749da0ce"
-
-[[files]]
-file = "config/chopblueprints/schematics/fa_stable_pen.litematic"
-hash = "311c6a539ee7ce9e4ca499e082c3449b5189bc9b586e0d9241ec4c825e454b1f"
-
-[[files]]
-file = "config/chopblueprints/schematics/fa_stable_pen2.litematic"
-hash = "cf158cfd49da6e5b2941afa681a7bcaf435d5a0eddab4ecba835e872304ea997"
-
-[[files]]
-file = "config/chopblueprints/schematics/family_home.litematic"
-hash = "78d7b29e4f7d6ae4371c2530cf705da405f9b611ad44fff9f8bbabf54b0e098b"
-
-[[files]]
-file = "config/chopblueprints/schematics/fb_crop_field.litematic"
-hash = "f01ef402666fb71f1c0f1d5e061f2e558a9bfb219d3828d8dce821d3e6f94cdd"
-
-[[files]]
-file = "config/chopblueprints/schematics/fb_crop_field2.litematic"
-hash = "a7f4a7a09a3b33d6ce63bcda305d2a354e9e8a9e0ac6c1d66c864e90345c86ea"
-
-[[files]]
-file = "config/chopblueprints/schematics/fb_greenhouse.litematic"
-hash = "fc04cf73d1d1fe600274ab8b527fc49acc562c5d94cc5ac2ae3b06420eb438e1"
-
-[[files]]
-file = "config/chopblueprints/schematics/fb_greenhouse2.litematic"
-hash = "e411619d05d8de422d06767967376301c5f290dc1626a0e6586e3c3a40f0a854"
-
-[[files]]
-file = "config/chopblueprints/schematics/fb_kitchen_garden.litematic"
-hash = "dc2f145e750365ad857e6ede41adbbf3d4360cdb1a7866185bfa52859b349101"
-
-[[files]]
-file = "config/chopblueprints/schematics/fb_kitchen_garden2.litematic"
-hash = "7dff44c62ae2231102f4e52d29f1e58650b080bacc33c75cf52139d46b634e3d"
-
-[[files]]
-file = "config/chopblueprints/schematics/fb_orchard.litematic"
-hash = "1bb0713f3b5ebdfa4f99e8f711a7eb53d18fa733e1b91afc4ab1a8fdbbcda3f0"
-
-[[files]]
-file = "config/chopblueprints/schematics/fb_orchard2.litematic"
-hash = "9afae0c35158964a14925820b2227fa5366006f919d994d3d71f0b39bddead1f"
-
-[[files]]
-file = "config/chopblueprints/schematics/fc_beehive_yard.litematic"
-hash = "07119c1010bce41ca5bec0b66503c556d05e816d806d2a7a43a4a0f7341045fd"
-
-[[files]]
-file = "config/chopblueprints/schematics/fc_beehive_yard2.litematic"
-hash = "e1fb9066872f48096e5d8820fb5b7ec87f4d3a5af4cdae1daf80f982eba6a972"
-
-[[files]]
-file = "config/chopblueprints/schematics/fc_mushroom_cellar.litematic"
-hash = "bfb22cc9b8c444306f8f0a7a9d16a93969fa6e04564011d4ece98c9e192de8ac"
-
-[[files]]
-file = "config/chopblueprints/schematics/fc_mushroom_cellar2.litematic"
-hash = "3dc9a15d2e4655b8b680e8f1ffd690ce5973b9d83ecbfe81786ce232479e355e"
-
-[[files]]
-file = "config/chopblueprints/schematics/fc_root_cellar.litematic"
-hash = "a7b54635145e174082107ab8efeae9cd2341c95125a0ffccbb7bf95f2e1c0f0f"
-
-[[files]]
-file = "config/chopblueprints/schematics/fc_root_cellar2.litematic"
-hash = "5bfb7c23474dc4dd1b566e592a85fcdeea95f512033352a5bdd87864073b7e07"
-
-[[files]]
-file = "config/chopblueprints/schematics/fc_silo_granary.litematic"
-hash = "b70ac6eb6c7c8b54ba930c2a633345e65038f4d092a5911667f2e8062f24f9ee"
-
-[[files]]
-file = "config/chopblueprints/schematics/fc_silo_granary2.litematic"
-hash = "4669a8918c37889143ba6f2d5843bc409f2b34f3ad7cf74f1af84c3e60b08cf3"
-
-[[files]]
-file = "config/chopblueprints/schematics/flyers_roost.litematic"
-hash = "6c37f9202cea12f08449995c92b90d998d1172a85879079850adacbf59db5ab4"
-
-[[files]]
-file = "config/chopblueprints/schematics/garden_arbour.litematic"
-hash = "5aec727b5d0bca226cc2e3760bd8afd112af045a55f96f89d261706b4b21823f"
-
-[[files]]
-file = "config/chopblueprints/schematics/hillside_burrow.litematic"
-hash = "de77b5e7d53aad5aa446b80ec7c43eebfa94f0f8308a736055377c67e7d10a55"
-
-[[files]]
-file = "config/chopblueprints/schematics/knight_statue.litematic"
-hash = "bb7ea536c08de8ea969a7b5dcfdc7197504d130a256d7dcf7d3a83f3d21ac23a"
-
-[[files]]
-file = "config/chopblueprints/schematics/lamp_sign_set.litematic"
-hash = "41fc3601b6debc99cbbfabd0892a6cecc11bc6fe229f676b341fefc3a6ef6819"
-
-[[files]]
-file = "config/chopblueprints/schematics/lighthouse.litematic"
-hash = "57ebdbb9a5bb7f89a82043e31cc24b1ff07d56f7f678c82072ce5f3b74ddf0ad"
-
-[[files]]
-file = "config/chopblueprints/schematics/mage_spire.litematic"
-hash = "0020964664903e04fc9048131b099768ab77f21ae82dddae31f20941738cfa1e"
-
-[[files]]
-file = "config/chopblueprints/schematics/market_stalls.litematic"
-hash = "a4dd6fe08383d946438ba0ddb1ee14a9defac1c5e9d6ecc15f75984d703010aa"
-
-[[files]]
-file = "config/chopblueprints/schematics/medium_house.litematic"
-hash = "efa886a909563dc0811c764d2f784947e14ed18e37519c1c05fa1c05e2195408"
-
-[[files]]
-file = "config/chopblueprints/schematics/mushroom_cottage.litematic"
-hash = "f37897e92e543e3b8adbe702d2516a868901307625157d384cd856eaadd63e3c"
-
-[[files]]
-file = "config/chopblueprints/schematics/sb_supply1.litematic"
-hash = "cc87f41c4ea24a1cc69eb34a4a870b5b029546d97bf3d91898f111ee98193924"
-
-[[files]]
-file = "config/chopblueprints/schematics/sb_supply2.litematic"
-hash = "a041c0e6a2ec83b9a6b18b10af01dc67d9c8ebf2dee5615c757d947877c133ca"
-
-[[files]]
-file = "config/chopblueprints/schematics/sb_supply3.litematic"
-hash = "78e7b528420b454a06aedc1694867a37dfb29f93a9b9722a7243e8d0e3f9698d"
-
-[[files]]
-file = "config/chopblueprints/schematics/schoolhouse_v3.litematic"
-hash = "73734a6b4997c82fb8de05e9890605b572a25fd1272a45693b2e8a1c38ad7f28"
-
-[[files]]
-file = "config/chopblueprints/schematics/sg_store1.litematic"
-hash = "eabf9b22d9d781d065cb5b1f0b8a173e0e339cafccdc20c91247a5d2be9853df"
-
-[[files]]
-file = "config/chopblueprints/schematics/sg_store2.litematic"
-hash = "1d15f10e98f6451bba2d67b3e34cd9f24e5adc8d77d01c798430cf22cfef5b80"
-
-[[files]]
-file = "config/chopblueprints/schematics/sg_store3.litematic"
-hash = "c100f1db4fd3876f902b12138b503e0853acd2298d8ecfb50ae59b3b9ed1d825"
-
-[[files]]
-file = "config/chopblueprints/schematics/small_cottage.litematic"
-hash = "397835643e88f65cb5e9bcea2194170c2fb5459298b0a03e543303177d4ed2a3"
-
-[[files]]
-file = "config/chopblueprints/schematics/sr_restaurant1.litematic"
-hash = "840fdf7b07b133dda59ecab88c92e81bc1c2f24f9350353078316673b24c8364"
-
-[[files]]
-file = "config/chopblueprints/schematics/sr_restaurant2.litematic"
-hash = "bea52bb0b3a43a1e501a52b51ed49bd0adc1d883bce2ab6007a71f0d54b45814"
-
-[[files]]
-file = "config/chopblueprints/schematics/sr_restaurant3.litematic"
-hash = "4fc2edf335ac9257536bc4e74a447dd6318308b86884206d94f6bc385324e84f"
-
-[[files]]
-file = "config/chopblueprints/schematics/starter_hut.litematic"
-hash = "efb635143bf40fec1b7ca9ff50c17773d3df98f21d04a182634acb1fbfe71a92"
-
-[[files]]
-file = "config/chopblueprints/schematics/stone_watchtower.litematic"
-hash = "1bfbed1db5a4583dd636926ecf0ef25a1a9288421fa0d1700f75838243fbc5b8"
-
-[[files]]
-file = "config/chopblueprints/schematics/tiered_fountain.litematic"
-hash = "a3ea0b7c6c484dddea7f486aff2bf4f8c82cedf905352aa15c128c208c89ef8f"
-
-[[files]]
-file = "config/chopblueprints/schematics/townhouse.litematic"
-hash = "a938d4c9180afbb3ab07cd25aefabe18a456e38adeacb9a44ecf610592e79eb2"
-
-[[files]]
-file = "config/chopblueprints/schematics/toy_workshop.litematic"
-hash = "1f46877da50d11fdb9ae971bd2bd507d81143c9fe45a58b5117a1fc39bc3e3e4"
-
-[[files]]
-file = "config/chopblueprints/schematics/treehouse.litematic"
-hash = "54d10110b2202c49116922e88ea529bf93db502e26300549a1da8ccff65dd723"
-
-[[files]]
-file = "config/chopblueprints/schematics/village_stone_school.litematic"
-hash = "8af8e6e0cb3991500ee26bf54547303c4ea6cdbd715aefa70cc890bb5e4d2140"
-
-[[files]]
-file = "config/chopblueprints/schematics/villager_armorer.litematic"
-hash = "8769d6d43b2df4f2bfc025697ab1f9c526c93cd7bdf4e9e909ddde4500668192"
-
-[[files]]
-file = "config/chopblueprints/schematics/villager_butcher.litematic"
-hash = "e5d2c9b3a6cab54aa25c5e717e4067bb83e4263cb30d22e7cd0c8064b69610f4"
-
-[[files]]
-file = "config/chopblueprints/schematics/villager_cartographer.litematic"
-hash = "8f1407f18a1174691b1997ae0770bbc4bffc35e08477d465ea03214a356781fc"
-
-[[files]]
-file = "config/chopblueprints/schematics/villager_cleric.litematic"
-hash = "4bbe2c75afda210aa75ad28805484322587a1f0aacf3c38983e00d178861b9c8"
-
-[[files]]
-file = "config/chopblueprints/schematics/villager_farmer.litematic"
-hash = "59bf94ce75ea81cc1660cbe5fc3c1edf3b4d334f945d9adccc1743166c77edf8"
-
-[[files]]
-file = "config/chopblueprints/schematics/villager_fisherman.litematic"
-hash = "b26c4afb59f53f884b9ef52a099a4757e93b4bb7e746c83d92992d510d96449e"
-
-[[files]]
-file = "config/chopblueprints/schematics/villager_fletcher.litematic"
-hash = "60f4a1d16d902ecca920b98f58dee7e0e040b64012e1f737a28186791f807abd"
-
-[[files]]
-file = "config/chopblueprints/schematics/villager_leatherworker.litematic"
-hash = "98cbff4a2eceb1796ad76395a00d354a6be13792616a630b7ae3c37ec3d16179"
-
-[[files]]
-file = "config/chopblueprints/schematics/villager_librarian.litematic"
-hash = "b3d9d87cb0363662f14f5da30cd13950740c3562edf035d748e2f6eea25fbda8"
-
-[[files]]
-file = "config/chopblueprints/schematics/villager_mason.litematic"
-hash = "6ba66ad2115feb25e4b7b0ca479d5b10dfe6645cf1f19ccf208c85ef4befa07a"
-
-[[files]]
-file = "config/chopblueprints/schematics/villager_nitwit_a.litematic"
-hash = "27915f633f300f7374fde3c3093f042d4e77d68bb31d76b56f46f31143ffcd3d"
-
-[[files]]
-file = "config/chopblueprints/schematics/villager_nitwit_b.litematic"
-hash = "bc9d386bdd0b31f9b4fd031c23b2efcadf9ecf8eb1b6c0c80426a3a3864eb9c9"
-
-[[files]]
-file = "config/chopblueprints/schematics/villager_nitwit_c.litematic"
-hash = "6f892a5b3e529f784f9dd91b1f0b991ce960e2b52da7d42b576b81f46aeeca4b"
-
-[[files]]
-file = "config/chopblueprints/schematics/villager_shepherd.litematic"
-hash = "0a0a9bf5a44a68a4510e13fad298d92018f431391c0d6226e9d5f96b5910d08a"
-
-[[files]]
-file = "config/chopblueprints/schematics/villager_toolsmith.litematic"
-hash = "b8ab2fdd1463908ca4e79358f4806e71e53b5bbf4c5d5eb6b47d17b188d375b8"
-
-[[files]]
-file = "config/chopblueprints/schematics/villager_weaponsmith.litematic"
-hash = "322480c2acf9957c4155d8e4b5845cbeb372f6556c1ee02c1828ff2d1a73967c"
-
-[[files]]
-file = "config/chopblueprints/schematics/windmill.litematic"
-hash = "ae7d5beefda9e483d078881fb0b2cd35ad13148d4bdf415c0b304fd7a57ad76f"
-
-[[files]]
-file = "config/chopblueprints/schematics/wishing_well.litematic"
-hash = "aab8b1b93e5a5b4d2d51865340626c427bf0591fa03929bf2d1c34bfd686123d"
-
-[[files]]
-file = "config/chopblueprints/schematics/wizard_tower.litematic"
-hash = "5ac2f5681d503b63d753e59cbca0435b12e53c79b648dbac5a259864ccc0d484"
-
-[[files]]
-file = "config/fancymenu/customization/chop_starlight_title.txt"
-hash = "7bc929fe0d12374e8649ff527fdc376e479578834f942d4dea037f3ffa99b944"
-
-[[files]]
-file = "config/fancymenu/assets/chop/starlight/aurora.apng"
-hash = "4cfd3e0f9a88a24ff7d673dd09840aaf11df70292c70f0ed12eb79356bedabf9"
-
-[[files]]
-file = "config/fancymenu/assets/chop/starlight/btn_a.png"
-hash = "00a12bfdcf1eacf7742f5ccce3d0e93f944453bb37833d4b7ba0a3f7740ac7ed"
-
-[[files]]
-file = "config/fancymenu/assets/chop/starlight/btn_a_hover.png"
-hash = "c7db2df9ba0dc5d6f7e2f6344566159c788e7bb799a01411af326c8fbd980c67"
-
-[[files]]
-file = "config/fancymenu/assets/chop/starlight/btn_b.png"
-hash = "f22851c73a9ee86bd39967dafca70f0e9db134aa1ef54efaa56f3f6330857ca0"
-
-[[files]]
-file = "config/fancymenu/assets/chop/starlight/btn_b_hover.png"
-hash = "9eb3857e99cb46114570db686c050d61539bd63c35ec5d4082d9b6610e307b53"
-
-[[files]]
-file = "config/fancymenu/assets/chop/starlight/btn_c.png"
-hash = "325f7f1f6e55fddd40a6a7890225c4c0f82565d3a2ca02980f5418d5b08690cd"
-
-[[files]]
-file = "config/fancymenu/assets/chop/starlight/btn_c_hover.png"
-hash = "1710d99d6a17a9dca7124f22a2e21eb73793d4502375c9cec8ac281dce749068"
-
-[[files]]
-file = "config/fancymenu/assets/chop/starlight/btn_d.png"
-hash = "17864c7682f3a1d4e92e154b3b45efc1cb3fd51ab0328be9ce1e56e023202cf2"
-
-[[files]]
-file = "config/fancymenu/assets/chop/starlight/btn_d_hover.png"
-hash = "767a0f12829ff80568408eed7e00d923f04ee8795ed32cd9d6e8ec1b73fc6635"
-
-[[files]]
-file = "config/fancymenu/assets/chop/starlight/btn_e.png"
-hash = "dc9bdb83dc7dfcd1413e89f32ed7f5ea07bb278602a8addab1c9c7271289cf70"
-
-[[files]]
-file = "config/fancymenu/assets/chop/starlight/btn_e_hover.png"
-hash = "a4eefc3f12cffb3aae4c8f6e19bf2a6667de24e2fb979c023478e9ea24f64681"
-
-[[files]]
-file = "config/fancymenu/assets/chop/starlight/btn_half_a.png"
-hash = "5bb1ac661ed7800ac6760e699d3396c666afddce285e68fa60e90219f508bb5f"
-
-[[files]]
-file = "config/fancymenu/assets/chop/starlight/btn_half_a_hover.png"
-hash = "2d3c7fc158c04a569f54ad573beae92e334dd49b20d0746be5f3cf707ade547b"
-
-[[files]]
-file = "config/fancymenu/assets/chop/starlight/btn_half_b.png"
-hash = "c24e0b1522ca622e8e2e19ef70a39705bb4667cc9f3039d53bbcbd62c7a9b2bc"
-
-[[files]]
-file = "config/fancymenu/assets/chop/starlight/btn_half_b_hover.png"
-hash = "8553d3879a7e3f0ada723b46cb41634afaa924ec08ac7a45ec9e896db388f99c"
-
-[[files]]
-file = "config/fancymenu/assets/chop/starlight/btn_square.png"
-hash = "966b00b3f9215561b7a1d818d5a49b1841f96e1b6b655244cfc20d3ba9832835"
-
-[[files]]
-file = "config/fancymenu/assets/chop/starlight/btn_square_hover.png"
-hash = "df0af45cefa070d3b25249ea4e53956e363462edbf9a5493efd2744118821c2d"
-
-[[files]]
-file = "config/fancymenu/assets/chop/starlight/footer_shade_l.png"
-hash = "f62321083e5515076c4839420a8ffe8eede7eebbe5faf8d95815963aa17674c4"
-
-[[files]]
-file = "config/fancymenu/assets/chop/starlight/footer_shade_r.png"
-hash = "0b30fc188ff9438cf5f812c4e0a6c3f5aae34726855dbdfbeb733c88c6e5bd03"
-
-[[files]]
-file = "config/fancymenu/assets/chop/starlight/foreground.png"
-hash = "f6023ff378dedf3af0c6d427f1676a0eee7eaba717049ff71e6025c8c6b0b374"
-
-[[files]]
-file = "config/fancymenu/assets/chop/starlight/intro_star.apng"
-hash = "9cbbd44de549dab68844551e125c2398a0cb06245dc55b9e17af80ca1d970af0"
-
-[[files]]
-file = "config/fancymenu/assets/chop/starlight/lake.png"
-hash = "2ad59aada7c803ea49bfd789ae4ba12ee71bd1dc1f2048e7d7fc82d76c02fb30"
-
-[[files]]
-file = "config/fancymenu/assets/chop/starlight/lake_glow.apng"
-hash = "4e343f991fe6c2ac5731bedceaf0b6e780753321538cc463f5de4459a6edd9be"
-
-[[files]]
-file = "config/fancymenu/assets/chop/starlight/logo.apng"
-hash = "c4c0143d451a69436a13924b9328d9233aa92b6f2884701b3421bc77d9d909ba"
-
-[[files]]
-file = "config/fancymenu/assets/chop/starlight/logo.png"
-hash = "6f09aed583bf231ba6ebd3a20502cbcb9b4c95aec1ba29dd0c807c91d3b8e346"
-
-[[files]]
-file = "config/fancymenu/assets/chop/starlight/menu_shade.png"
-hash = "b2454ad9c4d777d653579b0b396d0b801167fb84ac976f55d3fc668f52e86169"
-
-[[files]]
-file = "config/fancymenu/assets/chop/starlight/mountains.png"
-hash = "abb2acfab14fb8e01bbb90ae5becd0446d75470bc37b560cb67e778a3d50097f"
-
-[[files]]
-file = "config/fancymenu/assets/chop/starlight/shore.png"
-hash = "91ffb924a77ae2488dfe64b69b84d40940518b980ec9a308bd17e249fa7abc23"
-
-[[files]]
-file = "config/fancymenu/assets/chop/starlight/shore_lights.apng"
-hash = "553616abd771ff6a2bc19303e715b0deb2fbdf6c61aa75e3009d9559bc785ac7"
-
-[[files]]
-file = "config/fancymenu/assets/chop/starlight/sky.png"
-hash = "e81c5951d269d2223e4d0cc542c98d6f060b35e0bdb2cdaf7af503ee1e3120e6"
-
-[[files]]
-file = "config/fancymenu/assets/chop/starlight/sleigh.apng"
-hash = "8df32af6e9fd20b3f25c22193c85c95b18942ee79af7e5c939708f1380ea75e4"
-
