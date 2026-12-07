@@ -1,0 +1,235 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "chopq_market_days"
+	group: "34057A5E60000002"
+	icon: {
+		id: "festivity:market_banner"
+	}
+	id: "34057A5E61000000"
+	images: [ ]
+	order_index: 33
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "festivity:market_banner"
+			}
+			id: "34057A5E61000001"
+			rewards: [{
+				id: "34057A5E61000201"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				consume_items: false
+				id: "34057A5E61000101"
+				item: { count: 1, id: "festivity:market_banner" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["34057A5E61000001"]
+			icon: {
+				id: "festivity:call_horn"
+			}
+			id: "34057A5E61000002"
+			rewards: [{
+				id: "34057A5E61000202"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				consume_items: false
+				id: "34057A5E61000102"
+				item: { count: 1, id: "festivity:call_horn" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["34057A5E61000002"]
+			icon: {
+				id: "minecraft:cake"
+			}
+			id: "34057A5E61000003"
+			rewards: [{
+				id: "34057A5E61000203"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "34057A5E61000103"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "chopblueprints:shop_deed"
+			}
+			id: "34057A5E61000004"
+			rewards: [{
+				id: "34057A5E61000204"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				consume_items: false
+				id: "34057A5E61000104"
+				item: { count: 1, id: "chopblueprints:shop_deed" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["34057A5E61000004"]
+			icon: {
+				id: "shopfront:supply_crate"
+			}
+			id: "34057A5E61000005"
+			rewards: [{
+				id: "34057A5E61000205"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				consume_items: false
+				id: "34057A5E61000105"
+				item: { count: 1, id: "shopfront:supply_crate" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			icon: {
+				id: "chopblueprints:builder_cannon"
+			}
+			id: "34057A5E61000006"
+			rewards: [{
+				id: "34057A5E61000206"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				consume_items: false
+				id: "34057A5E61000106"
+				item: { count: 1, id: "chopblueprints:builder_cannon" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["34057A5E61000006"]
+			icon: {
+				id: "chopblueprints:builder_elf"
+			}
+			id: "34057A5E61000007"
+			rewards: [{
+				id: "34057A5E61000207"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				consume_items: false
+				id: "34057A5E61000107"
+				item: { count: 1, id: "chopblueprints:builder_elf" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 4.0d
+		}
+		{
+			icon: {
+				id: "hearthkin:pet_compass"
+			}
+			id: "34057A5E61000008"
+			rewards: [{
+				id: "34057A5E61000208"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				consume_items: false
+				id: "34057A5E61000108"
+				item: { count: 1, id: "hearthkin:pet_compass" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["34057A5E61000008"]
+			icon: {
+				id: "hearthkin:feeder_bowl"
+			}
+			id: "34057A5E61000009"
+			rewards: [{
+				id: "34057A5E61000209"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				consume_items: false
+				id: "34057A5E61000109"
+				item: { count: 1, id: "hearthkin:feeder_bowl" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 6.0d
+		}
+		{
+			icon: {
+				id: "minecraft:snowball"
+			}
+			id: "34057A5E6100000A"
+			rewards: [{
+				id: "34057A5E6100020A"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "34057A5E6100010A"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 8.0d
+		}
+		{
+			icon: {
+				id: "mca:bouquet"
+			}
+			id: "34057A5E6100000B"
+			rewards: [{
+				id: "34057A5E6100020B"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "34057A5E6100010B"
+				type: "checkmark"
+			}]
+			x: 2.0d
+			y: 8.0d
+		}
+	]
+}
