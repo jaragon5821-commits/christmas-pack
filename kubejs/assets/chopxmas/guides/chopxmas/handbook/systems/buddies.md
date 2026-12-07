@@ -25,6 +25,6 @@ Little gingerbread people. Wild ones wander around and run from Sour Elves and S
 
 ## Other pets
 
-* **Coal Gnome:** right-click a Clinker Gnome with a **Blaze Heart** to wake it as your pet.
+* **Coal Gnome:** right-click a Clinker Gnome with a **Festive Heart** to wake it as your pet.
 * **Frost Hound:** tamed through its own chain of friendly steps. Give a wild one a pat to begin, then follow your thoughts' clues. See the **Hearthkin Guide**.
 * **Reindeer:** tamed through its own chain of friendly steps, like the Frost Hound. Once it's yours, put a **Bell Necklace** on it to ride it (a plain saddle won't do). A **Flying Saddle** lets it fly: see **Flying**.

@@ -16,7 +16,7 @@ Give the animal a pat (hold Left Alt and right-click it), or do what your though
 
 Most animals go like this: a pat to let it get to know you, then food it likes (or a toy it likes) 2 times, a few seconds apart (3 times for small prey animals like rabbits and chickens), then one more pat to bring it home. Some kinds differ: birds want you to hold their food out and stand still, big hunters want you to stand your ground, and skittish ones want you to crouch and keep still beside them. Rarer creatures have their own chains, and their clues tell you what they need.
 
-A few of the pack's own creatures have their own way instead: a Gingerbread Buddy is tamed with a cookie, and a Coal Gnome is woken with a Blaze Heart. The Handbook's **Buddies & Pets** page has those.
+A few of the pack's own creatures have their own way instead: a Gingerbread Buddy is tamed with a cookie, and a Coal Gnome is woken with a Festive Heart. The Handbook's **Buddies & Pets** page has those.
 
 ## Shy and grumpy animals
 

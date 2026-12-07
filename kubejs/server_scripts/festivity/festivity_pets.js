@@ -2,7 +2,7 @@
 // FESTIVITY PETS (DRAFT v10, 2026-11-08: BUDDY SUMMON - ptSummonBuddy(): the Gingerbread Friend is the jar 0.8.0 entity festivity:gingerbread_buddy
 // with NBT fest_owner:"<player uuid>"; summon result 0 (older jar, no such entity) -> caller falls back to gingerbread_part Variant 4;
 // v9 LANTERN GNOME - lantern on a tamed gnome -> Variant 3 (jar 0.6.0: light 11, scares elves), sneak + empty hand undoes it;
-// v8: Blaze Heart revive finished in script - Variant/Pose/tags/AI/owner set by the script whether or not
+// v8: Festive Heart revive finished in script - Variant/Pose/tags/AI/owner set by the script whether or not
 // Redomesticate's taming handler matched; clinker summons carry Variant 2 + Pose; chip drop coords fixed; LOG off. v5 2026-11-07) - pet Coal Gnome (Josh 17:00 UTC 11-06, card "Build it as proposed" 17:11 UTC).
 // Needs festivity.js 0.2.10+, festivity_phase2.js (summon, surfaceY, dropItem, findByTag), Redomesticate (TEST) and the taming JSON
 // kubejs/data/chop/redomesticate/taming/clinker_gnome.json + startup item chop:festive_heart.
@@ -16,7 +16,7 @@
 // 5) v3: Redomesticate did not tame in round 1 (heart kept, RedomesticateTamed:0b). Now: if the mod has not tamed it 2 ticks later, the script
 //    tames it itself through the mod's own API (ITameableEntity redomesticate$setTame/OwnerUUID + UniversalAIManager.applyPetAI),
 //    consumes the heart in survival, then relights. /festivity pet tamedefs lists what the redomesticate:taming registry loaded.
-//    Blaze Heart (Josh 20:05): same item id chop:festive_heart, recipe magma cream corners, blaze powder top/bottom, candy sides.
+//    Festive Heart (Josh 20:05): same item id chop:festive_heart, recipe magma cream corners, blaze powder top/bottom, candy sides.
 // 6) v4 (Josh notes 11-06): pet Coal Gnomes spit coal chips at hostile mobs near their owner; Clinkers also turn up in the NETHER
 //    (ground-checked spot 30-60 blocks from a player there), preferring chunks that hold a structure; no pet cap.
 // Villager safety: endermites only; no villagers, colonists or MCA data touched. Pets are never fest_minion (no sweeps, no scoring).
@@ -34,7 +34,7 @@ function ptrnd(a, b) { return a + Math.random() * (b - a); }
 function ptfirst(ids) { for (let id of ids) { try { if (Item.exists(id)) return id; } catch (e) {} } return ids[ids.length - 1]; }
 function ptplayers(server) { let out = []; for (let p of PT.online(server)) { try { if (String(p.level.dimension) == 'minecraft:overworld') out.push(p); } catch (e) { out.push(p); } } return out; }
 
-// ---------- recipe: Blaze Heart = 4 magma cream corners, 2 blaze powder, 2 candy canes around a Ribbon Token (Nether gate) ----------
+// ---------- recipe: Festive Heart = 4 magma cream corners, 2 blaze powder, 2 candy canes around a Ribbon Token (Nether gate) ----------
 ServerEvents.recipes(event => {
   let candy = ptfirst(PET.CANDY);
   event.shaped('chop:festive_heart', ['MBM', 'SRS', 'MBM'], { M: 'minecraft:magma_cream', B: 'minecraft:blaze_powder', S: candy, R: 'chop:ribbon_token' }).id('chop:festive_heart');
@@ -133,7 +133,7 @@ function ptForceTame(server, e, p) {
   ptlog('force-tamed clinker via API, ok=' + ok);
   return ok;
 }
-// v8 flow: right-click a Clinker with the Blaze Heart -> Redomesticate's data-driven handler gets first go (if its JSON loaded). Two ticks
+// v8 flow: right-click a Clinker with the Festive Heart -> Redomesticate's data-driven handler gets first go (if its JSON loaded). Two ticks
 // later the script checks: not tamed by the mod -> tame through the mod API (guarded; the pet still gets relit if even that fails),
 // heart not consumed by the mod -> shrink it in survival, then relight (Variant 1, Pose 0, tags, AI, HP, owner). Never depends on the mod.
 ItemEvents.entityInteracted(event => {
@@ -301,4 +301,4 @@ ServerEvents.commandRegistry(event => {
   event.register(Commands.literal('festivity').then(root));
 });
 
-console.log('[Festivity] Pets draft v10 loaded (buddy summon, lantern gnome Variant 3, script-finished Blaze Heart revive, Variant 2 clinkers, log ' + PET.LOG + '): clinker chance ' + PET.CLINKER_CHANCE + ', poses ' + PET.POSES + ', coal chip ' + PET.CHIP_CHANCE + '/s at ' + PET.CHIP_MIN + '-' + PET.CHIP_MAX + ', drops ' + PET.DROP_MIN + '-' + PET.DROP_MAX + ' chips');
+console.log('[Festivity] Pets draft v10 loaded (buddy summon, lantern gnome Variant 3, script-finished Festive Heart revive, Variant 2 clinkers, log ' + PET.LOG + '): clinker chance ' + PET.CLINKER_CHANCE + ', poses ' + PET.POSES + ', coal chip ' + PET.CHIP_CHANCE + '/s at ' + PET.CHIP_MIN + '-' + PET.CHIP_MAX + ', drops ' + PET.DROP_MIN + '-' + PET.DROP_MAX + ' chips');

@@ -25,7 +25,7 @@
     // Chop KubeJS blocks
     'chop:donation_kettle': ['Place it inside a colony. Right-click with emeralds to donate 1', '(sneak: 5) straight to the Town Hall.', 'First donation each day gives you a small 10-minute buff.'],
     'chop:coal_token': ['Counts toward the Naughty List quests.'],
-    'chop:ribbon_token': ['Counts toward the Nice List quests. Crafts a Blaze Heart.'],
+    'chop:ribbon_token': ['Counts toward the Nice List quests. Crafts a Festive Heart.'],
     // Festivity blocks
     'festivity:candle_of_vigil': ['Right-click with a Coal Heart Shard to light it (holds up to 4).', 'Burns one shard every dawn, then goes out.', 'While lit, Santy Claws can\'t break into homes within 32 blocks.'],
     'festivity:toy_soldier_banner': ['When placed, Nutcrackers within 20 blocks stop fighting', 'and march to it for 1 minute.'],
