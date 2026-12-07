@@ -3,5 +3,6 @@
   "layout": "top",
   "corner": "top_right",
   "offset_x": 140,
-  "offset_y": 12
+  "offset_y": 12,
+  "kubejs_highlight_skip": true
 }

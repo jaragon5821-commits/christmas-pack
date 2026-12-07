@@ -2,7 +2,7 @@
   "_documentation": "https://github.com/Luke100000/ImmersiveOptimization/wiki",
   "enableEntities": true,
   "enableBlockEntities": false,
-  "optimizeForceLoadedChunks": false,
+  "optimizeForceLoadedChunks": true,
   "enableDistanceCulling": true,
   "enableTrackingCulling": true,
   "enableViewportCulling": true,

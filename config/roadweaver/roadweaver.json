@@ -75,7 +75,7 @@
   },
   "performance": {
     "sharedWorkerThreads": 4,
-    "initialGenerationThreads": 24,
+    "initialGenerationThreads": 8,
     "maxConcurrentGenerations": 2,
     "threadDutyCycle": 50,
     "idleGenerationEnabled": false,

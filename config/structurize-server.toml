@@ -7,7 +7,7 @@
 	#Max world operations per tick (max blocks to place, remove, or replace). [Default: 1000, min: 0, max: 100000]
 	# Default: 1000
 	# Range: 0 ~ 100000
-	maxOperationsPerTick = 1000
+	maxOperationsPerTick = 500
 	#Max amount of undos saved. A higher number requires more memory. [Default: 50, min: 0, max: 250]
 	# Default: 50
 	# Range: 0 ~ 250

@@ -168,7 +168,7 @@
 	#How often every colony is re-checked for its next upgrade, in game-time seconds (scales with /tick rate).
 	# Default: 30
 	# Range: 5 ~ 3600
-	checkIntervalSeconds = 30
+	checkIntervalSeconds = 60
 	#Watchdog, in game-minutes (1,200 ticks each, so 20 is one Minecraft day; scales with /tick rate).
 	#A claimed construction order that places no block for this long while its builder stands still and no
 	#materials arrive, for 3x this while he walks about, or for 6x this whatever else moves, first has its
@@ -217,7 +217,7 @@
 	#How far from the town hall the site search may roam.
 	# Default: 80
 	# Range: 16 ~ 200
-	searchRadiusBlocks = 80
+	searchRadiusBlocks = 64
 	#Empty blocks kept between building footprints.
 	# Default: 3
 	# Range: 0 ~ 8
@@ -831,7 +831,7 @@
 	disableVanillaPatrols = false
 	#Keep every colony's built-up area chunk-loaded and ticking, so the village keeps living,
 	#building and growing while the player is away exploring.
-	keepVillageLoaded = true
+	keepVillageLoaded = false
 	#Once the town hall is built, keep TWO iron golems patrolling it (one per side) — plus one
 	#around every built blacksmith (each blacksmith is a guard post). Civilians flee by design; the
 	#golems fight for them. A golem that falls is reforged one game-day after its fall (a post's first
