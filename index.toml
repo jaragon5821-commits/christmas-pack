@@ -4313,7 +4313,7 @@ hash = "56b092af0f0936019d62d47d5a16161b006c6acbfc1edc644ce83c9b8b9ae440"
 
 [[files]]
 file = "config/festivity-music.json"
-hash = "625c6e839befb6acad8b551c717a215a012f0c64052b5024791edf976f911a77"
+hash = "cfc8e3821da0484c7eb27f29aeceff59bc5d6bde6d90caa8a602dedc536f6549"
 
 [[files]]
 file = "config/flywheel-client.toml"
@@ -4409,7 +4409,7 @@ hash = "7387482098e7f98e11389f6e185ec89ddd47829d7714d0e8df33118d10958b62"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chopq_start_here.snbt"
-hash = "421c7fc8c42de4af8c843427f4f1e611aa9932fee565b47e68b2e38ea1773e3e"
+hash = "68c9ee26623068f90da3d82887f6af7d6e8150a6c072132f2a9c875c01427b0c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chopq_storage.snbt"
@@ -4477,7 +4477,7 @@ hash = "29d47ae6d733546ee2443b53597cb260bc70327d34cc7ef8491e66d3cb5500e0"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "80bc420448ed156acfd36eeed6d8ba4e5d77c2c3b6ead671844be03a6031af37"
+hash = "b908fba7b7a7d5aaa5e92532c7fd7fb470f2e45bff8378849044e0c6383c34d4"
 
 [[files]]
 file = "config/ftbquests-client.snbt"
@@ -4847,7 +4847,7 @@ hash = "f12cd5c2b873496424fe1e7d66a25b00d5e19635d1c88f4a99289d6ede2116ac"
 
 [[files]]
 file = "config/memorysettings.json"
-hash = "bed40235211f0c80fe910e77a4e39e36181ebb5db054d30960fd72fc1f4f0824"
+hash = "b02baaeac83cb64951a395466338b749c9ca60af1c0918a1afa39999ab1ab854"
 
 [[files]]
 file = "config/merrymaking-common.toml"
@@ -42478,7 +42478,7 @@ hash = "e951e02ad8ce1639e685949ecbc8b76d7bc373b2a1cf38ef1d2842816c8d2e6e"
 
 [[files]]
 file = "kubejs/assets/chopxmas/guides/chopxmas/handbook/keys/map.md"
-hash = "9e60302c9279f511b7100b0ef6dadb064493eebbf9c900ec9d9848267bbd1784"
+hash = "d7c122c684b5cb1fa29ab9fa1fd3b45e4de415c5ea97b9c365e7d246dfa1ed02"
 
 [[files]]
 file = "kubejs/assets/chopxmas/guides/chopxmas/handbook/keys/mining.md"
@@ -42538,11 +42538,11 @@ hash = "92f017f8c3c7512e53c5e7405331a0bc9417cb29d6516637858d5485efe14450"
 
 [[files]]
 file = "kubejs/assets/chopxmas/guides/chopxmas/handbook/start/pack.md"
-hash = "0e02892b0b819f61eb95d8e19244a65656bc175d1714ee295923cf7a921e1d95"
+hash = "10a33d325609e57cc3ba3cf891e88c0ce0dd34dd232afd12373dd649d3b6ca8b"
 
 [[files]]
 file = "kubejs/assets/chopxmas/guides/chopxmas/handbook/start/travel.md"
-hash = "1d98d787cabd0450964d55467013757fbdb282545686975e96fc2c0cda5f6e8c"
+hash = "7dbe87927154e5f8f15d6dc6cc23c20eaae375f980cc155f28ee82fb64c20634"
 
 [[files]]
 file = "kubejs/assets/chopxmas/guides/chopxmas/handbook/systems/buddies.md"
@@ -42586,7 +42586,7 @@ hash = "b295acc0370a8a42b26e985e342a5477e789dff3558e1bdac09e606b60c3d25b"
 
 [[files]]
 file = "kubejs/assets/chopxmas/guides/chopxmas/handbook/systems/star_silver.md"
-hash = "443fb09f36ff26648259e0a025476a774a7aac78a8bc01fe9cc1e67c79c3b598"
+hash = "884f70ff9e28e98498c0228bad5fe9c1dd1befe4f58ebfab79c94305f1b43abc"
 
 [[files]]
 file = "kubejs/assets/chopxmas/guides/chopxmas/handbook/systems/too_jolly.md"
@@ -42602,7 +42602,7 @@ hash = "df8110dee26588b92bfdd5f2bcda40f144841d6660e5763109c9e239975708da"
 
 [[files]]
 file = "kubejs/assets/chopxmas/guides/chopxmas/hearthkin/compass_feeder.md"
-hash = "c251678290b0485c6f78b51dc00e844b5e176478324b8b4857d5eaab82b4bd37"
+hash = "b55164f885de7f853010996cc22b86cbf2f9683ad09f097bd61c59aec875488a"
 
 [[files]]
 file = "kubejs/assets/chopxmas/guides/chopxmas/hearthkin/field_guide.md"
@@ -42814,7 +42814,7 @@ hash = "46db9c45ea37f0715e1d72dd9ba132a47ca888a463de19f2d2bfd9b1b6305c0e"
 
 [[files]]
 file = "kubejs/assets/chopxmas/tips/tip_31.json"
-hash = "db77dd3d9d4141b99f1c0e5c852aa9ab39227f8ae7030e06eccefc7d1701098c"
+hash = "f20a585d43ff82db0c2a4ad1c96e81d0387870a38198a1340b6c5ae0dc410d2c"
 
 [[files]]
 file = "kubejs/assets/chopxmas/tips/tip_32.json"
@@ -43102,7 +43102,7 @@ hash = "3899b748610b76af6e89b3beb186cb73c56e45aca389f8ef9d5e8e37769ea37d"
 
 [[files]]
 file = "kubejs/client_scripts/chop_jei_info.js"
-hash = "75af2be6557167b14bc0f145cec5793d6bff5d82b33d9d7b2f7c7e2e7938b2c5"
+hash = "78366fe123f946cb5454dc1e96d551bb5a8e7cc32f0c49d290ba5e6040e6650d"
 
 [[files]]
 file = "kubejs/client_scripts/chop_keys_atlas.js"
@@ -44902,11 +44902,11 @@ hash = "8a93bea05f33f7358eb13ef60a50456dbab4dc0e9330eb279f53cb8216b38e0c"
 
 [[files]]
 file = "kubejs/server_scripts/chop_requests_board.js"
-hash = "7b05e3729a9e0da9b7906ea7ae51a3685b9512c0a4c31d93cd95163e31822a8c"
+hash = "4b30acbb7702f642fc9f66e053c1a51d09466546029375c221d16fd429e54338"
 
 [[files]]
 file = "kubejs/server_scripts/chop_restart_countdown.js"
-hash = "098f04e7a429a50caf1a760d58be3cd2b21f8b08347c78dfd0ae6fcee33df317"
+hash = "e3ebd41174049557b7e3cb051fc9426c11ca2863736a766b7ea7351fdfd3b747"
 
 [[files]]
 file = "kubejs/server_scripts/chop_snuffles_fix.js"
