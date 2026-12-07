@@ -2,7 +2,7 @@
   "minimumClient": {
     // Set the clients minimum memory warning threshold in MB. Choose the lowest value possible which keeps the pack playable.
     // Default:2500, min 2500, max 25000
-    "minimumClient": 6144
+    "minimumClient": 5120
   },
 
   "maximumClient": {
@@ -52,7 +52,7 @@
       "3000:2000",
       "4000:3000",
       "6000:3700",
-      "8000:6144",
+      "8000:5120",
       "10000:6144",
       "12000:7168",
       "16000:8192",
