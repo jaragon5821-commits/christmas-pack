@@ -263,7 +263,7 @@ function f5promoteElves(server) {
         if (!f5isElf(e)) continue;
         let id = String(e.uuid); if (f5_seen[id]) continue; f5_seen[id] = 1;
         f5cmd(server, 'data merge entity ' + e.uuid + ' {ArmorItems:[{},{},{},{}]}');   // Looks v3: no helmet items on elves
-        if (f5has(e, 'fest_heist')) { f5scale(server, e, P5.THIEF_SCALE); e.addTag('fest_thief'); continue; }   // Phase 3 thief: shorter
+        if (f5has(e, 'fest_heist')) { f5scale(server, e, P5.THIEF_SCALE); e.addTag('fest_thief'); f5_thiefSkip = 0; continue; }   // Phase 3 thief: shorter
         if (f5has(e, 'fest_captain') || f5has(e, 'fest_bomber') || f5has(e, 'fest_snowballer') || f5has(e, 'fest_hunt')) continue;
         let r = Math.random();
         if (r < P5.CAPTAIN_CHANCE) {
@@ -335,8 +335,10 @@ function f5bomberTick(server) {
   f5_bombs = keep;
 }
 // Thief: shorter (above), leaves a snow trail, opens doors in its way
+var f5_thiefSkip = 0;   // perf (P-01): after an empty scan, only rescan every 10th call; tagging a thief resets it
 function f5thiefTick(server) {
-  let thieves = findByTag(server, 'fest_thief', null); if (!thieves.length) return;
+  if (f5_thiefSkip > 0) { f5_thiefSkip--; return; }
+  let thieves = findByTag(server, 'fest_thief', null); if (!thieves.length) { f5_thiefSkip = 9; return; }
   for (let e of thieves) {
     try {
       let lvl = e.level, x = Math.floor(e.x), y = Math.floor(e.y), z = Math.floor(e.z);
@@ -517,7 +519,7 @@ ItemEvents.entityInteracted(event => {
     try { e.tame(p); tamed = true; } catch (q) { try { e.setTame(true, true); e.setOwnerUUID(p.uuid); tamed = true; } catch (r) { f5log('hound tame api: ' + r); } }
     if (!tamed) { try { tamed = ptForceTame(server, e, p); } catch (q) {} }
     f5cmd(server, 'data merge entity ' + e.uuid + ' {AngerTime:0,AngryAt:[I;0,0,0,0]}');
-    try { e.removeTag('fest_minion'); e.removeTag('fest_hound'); e.removeTag('fest_t3'); e.addTag('fest_pet'); e.addTag('fest_pethound'); } catch (q) {}
+    try { e.removeTag('fest_minion'); e.removeTag('fest_hound'); e.removeTag('fest_t3'); e.addTag('fest_pet'); e.addTag('fest_pethound'); try { ptWakePets(); } catch (w) {} } catch (q) {}
     try { e.setTarget(null); } catch (q) {}
     f5cmd(server, 'particle minecraft:heart ' + f5pos(e) + ' 0.5 0.5 0.5 0 8');
     f5cmd(server, 'playsound minecraft:entity.wolf.whine master ' + p.username + ' ~ ~ ~ 1 1');
@@ -640,7 +642,13 @@ ServerEvents.tick(event => {
       boxTick(server);
     }
   } catch (e) { f5log('claws daytime tick: ' + e); }
-  if (server.tickCount % 40 == 0) { try { f5stripNames(server); } catch (e) {} try { f5syncVariants(server); } catch (e) {} try { f5promoteElves(server); } catch (e) {} try { f5thiefTick(server); } catch (e) {} try { f5drummerTick(server); } catch (e) {} }
+  // perf (P-01/P-02): the five scans are spread over different ticks; the cosmetic ones (names, variant bytes, drummer) run every 4 s instead of 2 s
+  { let tc = server.tickCount;
+    if (tc % 80 == 0) { try { f5stripNames(server); } catch (e) {} }
+    if (tc % 80 == 40) { try { f5syncVariants(server); } catch (e) {} }
+    if (tc % 40 == 20) { try { f5promoteElves(server); } catch (e) {} }
+    if (tc % 40 == 10) { try { f5thiefTick(server); } catch (e) {} }
+    if (tc % 80 == 60) { try { f5drummerTick(server); } catch (e) {} } }
   if (server.tickCount % 100 == 0) {
     let t = F5.dayTime(server) % 24000, day = F5.dayCount(server);
     if (t >= P5.SANTA_TIME && t < P5.SANTA_TIME + 600 && day != f5_lastSantaNight && day % P5.SANTA_EVERY_NIGHTS == 0 && !F5.inGrace(server)) { f5_lastSantaNight = day; santaFlyby(server, false); }

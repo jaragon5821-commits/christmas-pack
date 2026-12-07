@@ -101,7 +101,7 @@ function relight(server, e, owner, ownerUuid) {
   try {
     let tags = []; try { for (let t of e.tags) tags.push(String(t)); } catch (x) {}
     for (let t of tags) if (t == 'fest_clinker' || t.indexOf('fest_pose') == 0) e.removeTag(t);
-    e.addTag('fest_pet');
+    e.addTag('fest_pet'); pt_petSkip = 0;
     try { e.setNoAi(false); } catch (x) {}
     try { e.setInvulnerable(false); } catch (x) {}
     // one merge sets everything the skin and the AI key on: Variant 1 = tamed Coal Gnome, Pose 0 = standing, AI on, mortal, audible
@@ -173,7 +173,7 @@ function ptSummonBuddy(server, p, x, y, z, tags) {
     let uuid = String(p.uuid), list = (tags || ['fest_pet', 'fest_gbfriend']).map(t => '"' + t + '"').join(',');
     r = server.runCommandSilent('summon festivity:gingerbread_buddy ' + x + ' ' + y + ' ' + z + ' {PersistenceRequired:1b,fest_owner:"' + uuid + '",Tags:[' + list + ']}');
   } catch (e) { ptlog('buddy summon threw: ' + e); r = 0; }
-  r = Number(r) || 0;
+  r = Number(r) || 0; pt_petSkip = 0;
   ptlog('buddy summon result ' + r + (r > 0 ? '' : ' -> gingerbread_part fallback'));
   return r > 0;
 }
@@ -254,8 +254,13 @@ EntityEvents.death(event => {
 });
 
 // ---------- pet Coal Gnomes guard their owner: spit coal chips at hostile mobs ----------
+var pt_petSkip = 0;   // perf (P-01): after an empty scan, only rescan every 10th call (10 s); a new pet resets it
+function ptWakePets() { pt_petSkip = 0; }
 function petChipTick(server) {
-  for (let g of findByTag(server, 'fest_pet', null)) {
+  if (pt_petSkip > 0) { pt_petSkip--; return; }
+  let pets = findByTag(server, 'fest_pet', null);
+  if (!pets.length) { pt_petSkip = 9; return; }
+  for (let g of pets) {
     try {
       if (!f5isType(g, 'minecraft:endermite') || Math.random() > PET.PET_CHIP_CHANCE) continue;
       let r = PET.PET_CHIP_RANGE, list = g.level.getEntitiesWithin(AABB.of(g.x - r, g.y - 3, g.z - r, g.x + r, g.y + 3, g.z + r)), best = null, bd = 1e9;
