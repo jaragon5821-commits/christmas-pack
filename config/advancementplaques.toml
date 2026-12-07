@@ -3,7 +3,7 @@
 
 	[client.visual_options]
 		# If plaques should show on the top of the screen.
-		on_top = true
+		on_top = false
 		# The distance from the top or bottom of the screen, in pixels.
 		# Default: 16
 		# Range: 8 ~ 256
@@ -13,7 +13,7 @@
 		# Range: -256 ~ 256
 		horizontal_offset = 0
 		# Hide waila/hwyla/jade popups while plaques are showing.
-		hide_waila = false
+		hide_waila = true
 		# If plaques should show for task advancements (normal advancements).
 		tasks = true
 		# If plaques should show for goal advancements (medium-difficulty advancements).
