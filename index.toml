@@ -45898,8 +45898,8 @@ hash = "832d9618d08a29831988c90e0cf9b7d24508e4ac6a126cc5ae07cd138a16f5c6"
 metafile = true
 
 [[files]]
-file = "mods/custom-chop-autopilot-1.3.4-chop.79-tm4.pw.toml"
-hash = "d8be004144c096531646cfab8eb73d0632e1c702c56fdceeb01570b8f3f83a1d"
+file = "mods/custom-chop-autopilot-1.3.4-chop.79-tm5.pw.toml"
+hash = "fe2fc678beb7ef4d8d2037306bd33ab40b6c1511f17614684401199bc64fece2"
 metafile = true
 
 [[files]]
