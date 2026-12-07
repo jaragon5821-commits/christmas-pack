@@ -2,7 +2,7 @@
 // Edit WN_VERSION and WN_LINES at each release (and add the CHANGELOG.md entry). A player who has seen this version is not shown it again.
 // Chat only (no screen, no client mod), so it works the same on LAN, e4mc and the server.
 // WN_VERSION must match pack.toml's version. If the integrator bumps the pack version for the next release, bump this too.
-const WN_VERSION = '2026.12.07-01'
+const WN_VERSION = '2026.12.07-02'
 // Lines are the 12-03 "Market Days" update (never shown in game before) plus the Handbook pages added since.
 const WN_LINES = [
   'New title screen: northern lights and a falling star',

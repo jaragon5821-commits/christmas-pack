@@ -3358,7 +3358,7 @@ hash = "a33bbf2ac7e8ad71c4b377e114c2560be24493b019f5e4aa7cebce5ebcea38b2"
 
 [[files]]
 file = "config/bcc-common.toml"
-hash = "f326c4ca9eddb3a343bb6c4e4107a42dde8ac6847da3c59c60c8738f49e58f3d"
+hash = "414a4f6b8a6db9ada4344dc38196c04220ed87f4fdbcb142ee3e7d41dc1e74b9"
 
 [[files]]
 file = "config/better-advanced-tooltips-client.toml"
@@ -45386,7 +45386,7 @@ hash = "212e6041b8b34ab1f94b9b657eb9897d97d752c9e0d0b3f7aa78e85969199af1"
 
 [[files]]
 file = "kubejs/server_scripts/chop_whats_new.js"
-hash = "54eb177a1660fbb8a5ee336baac0a21cff3907a888a8176e14af2215451ad46e"
+hash = "af287f560500baeb64bf316bdbeb9c7870468f50a94b08b7e39c1b7c8048781b"
 
 [[files]]
 file = "kubejs/server_scripts/chop_winter_cycle.js"
@@ -45934,7 +45934,7 @@ metafile = true
 
 [[files]]
 file = "mods/custom-festivity-0.10.10.pw.toml"
-hash = "ff1945f984ddee81b44c08cf09053cb3a9a71fba204e81f169f47acd0da14eda"
+hash = "38aabc226fbe2fa60236609bf9af6dafa472426978cd4749388a37f79b63e5ef"
 metafile = true
 
 [[files]]
