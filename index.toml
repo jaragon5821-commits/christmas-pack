@@ -45939,12 +45939,12 @@ metafile = true
 
 [[files]]
 file = "mods/custom-hearthkin-1.0.0.pw.toml"
-hash = "123045b6b389fd53e1bb56047d9e475e6c76c1abb7c85bbf2ce752c828297bdc"
+hash = "cdae5259c8946f0bd9bf9f3e85b258234424e1d7de46bae2ce8213d2e514acf4"
 metafile = true
 
 [[files]]
 file = "mods/custom-shopfront-0.5.2.pw.toml"
-hash = "1160cc770b96f0142ab1fb31356591d7c52f6c2bb257a24076fa77619add2fe7"
+hash = "158d214ec38649be05f5d7365ccd188980aca905b9496c566fd03d6a2c94d3f8"
 metafile = true
 
 [[files]]
