@@ -163,9 +163,11 @@
     let dim = String(level.dimension), k = keyOf(dim, block.x, block.y, block.z), list = boards(server);
     let have = list.filter(o => keyOf(o.dim, o.x, o.y, o.z) == k)[0];
     if (have) {
+      // R2-04: the board's own colony id first, the block position as a fallback. No colony found at all: the board is dead, anyone may switch it off.
       let c0 = null;
-      try { c0 = ColonyManager.getInstance().getColonyByPosFromWorld(level, block.pos); } catch (e) {}
-      if (!mayManage(p, c0)) { p.tell(Text.of('Only the colony owner or officers can turn this off.').yellow()); return true; }
+      try { c0 = ColonyManager.getInstance().getColonyByWorld(have.colony, level); } catch (e) {}
+      if (!c0) { try { c0 = ColonyManager.getInstance().getColonyByPosFromWorld(level, block.pos); } catch (e) {} }
+      if (c0 && !mayManage(p, c0)) { p.tell(Text.of('Only the colony owner or officers can turn this off.').yellow()); return true; }
       removeBoard(server, have);
       saveBoards(server, list.filter(o => keyOf(o.dim, o.x, o.y, o.z) != k));
       p.tell(Text.of('Requests Board turned off. This is a plain block again.').yellow());
