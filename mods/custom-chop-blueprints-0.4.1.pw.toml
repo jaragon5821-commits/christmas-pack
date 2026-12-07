@@ -5,4 +5,4 @@ side = "both"
 [download]
 url = "https://raw.githubusercontent.com/jaragon5821-commits/christmas-pack/test/patched-jars/chop-blueprints-0.4.1.jar"
 hash-format = "sha512"
-hash = "95a58fe9236a72f1ea86f35aa98ea9567dbff7915721454b186a8988f3f327117eb75989366ff7c8364ab56be91b1176839ab6d32fc5a4ce7652561c9f0df150"
+hash = "2761e9b50952f04e54c236267dca25196beed360c058527509b32ad45218ed089e6df7e1817f001b745886879fc15db7fde3d12c6a3d6be558f39ead738f99fb"
