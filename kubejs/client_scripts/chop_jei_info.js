@@ -7,7 +7,7 @@
   const INFO = [
     ['chop:ribbon_token', ['Where from: rescuing someone from Santy Claws, driving him off, or breaking a Cursed Star.', 'What for: buys rewards at the Nice List, and goes into the Blaze Heart recipe.']],
     ['chop:coal_token', ['Where from: dropped by Santy Claws\' minions while the Festivity bar is low (49 or less).', 'What for: buys rewards at the Naughty List.']],
-    ['chop:claws_horn', ['Where from: a trophy for driving Santy Claws off.', 'What for: a keepsake. He will be back.']],
+    ['chop:claws_horn', ['Where from: bought on the Naughty List for 16 Coal Tokens (the quest Santy\'s Horn).', 'What for: blow it at night to call a Sour Elf pack to you.']],
     ['chop:festive_heart', ['Where from: crafted from magma cream, blaze powder, candy and a Ribbon Token.', 'What for: right-click a Clinker Gnome to wake it as your own pet Coal Gnome.']],
     ['chop:coal_chip', ['Where from: dropped by wild Coal Gnomes.', 'What for: nine chips craft one coal.']],
     ['festivity:gift_crate', ['Where from: found in chests and as loot.', 'What for: right-click to open. Holds one to three festive things.']],
