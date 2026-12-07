@@ -4379,7 +4379,7 @@ hash = "1a3bee95a96f082b8e97cccbce30c1efe1352b616c78e06d5884fd4475668add"
 
 [[files]]
 file = "config/customwindowtitle-client.toml"
-hash = "e47f7829f82e946b709bad79161ec682f0b03b4b4f00df795c5184179833d85c"
+hash = "adbeed7f316aa46ba6be948c3ebeb112f08247b4e279f5451c287af210aae4af"
 
 [[files]]
 file = "config/cutthrough-client.toml"
@@ -5475,7 +5475,7 @@ hash = "026e73d58ab17b362317b5c5e9585700517cf0bceb21f076c3b5b91b5b146166"
 
 [[files]]
 file = "config/openloader/packs/21_Chops_Christmas_Music_RP.zip"
-hash = "bc95a98b8e7c0a96e21dd116018a1e5989b9c7303310c6a55a8d4735df6f4b4c"
+hash = "66df753d18848e596f1c60975f7f0dedf0c24a2c9662577769171c045b72b94f"
 
 [[files]]
 file = "config/openloader/packs/21b_Chops_Christmas_Music_Ambient_RP.zip"
@@ -42862,7 +42862,7 @@ hash = "5a16ba1cf4835eb3708698f1567251e77a21a881bde6f075577601892cde3636"
 
 [[files]]
 file = "kubejs/assets/chopxmas/guides/chopxmas/handbook/creatures/dangers.md"
-hash = "afd022004c7a99e57844e2c20fde40775ec6fedbf19559898f6813872aff22f4"
+hash = "02c3bc51076a717387ded50b982305066f4e9c9b1d37631c11bbfcc88a7660c2"
 
 [[files]]
 file = "kubejs/assets/chopxmas/guides/chopxmas/handbook/creatures/index.md"
@@ -42870,11 +42870,11 @@ hash = "adc6cecdb6d987da5263e3e36fd1f17880caf602599c20f6652c324e7fd93026"
 
 [[files]]
 file = "kubejs/assets/chopxmas/guides/chopxmas/handbook/creatures/ruins.md"
-hash = "4aea3e1b066453df398ca4b1e79d32ab33cab8bf96463a579330cf0ecdc20c2e"
+hash = "b9c101ceb29c858a221bac406af91802eac4e6fac9eb25f860f732533d5008c7"
 
 [[files]]
 file = "kubejs/assets/chopxmas/guides/chopxmas/handbook/creatures/wildlife.md"
-hash = "98679a22f1443832b44b027b8b7fa46737c6f915b7b229e42a6d8e1da97d6475"
+hash = "969e6f9a8ce04f7ba261e763667a37fec3590ce61eae0321018418abae42239b"
 
 [[files]]
 file = "kubejs/assets/chopxmas/guides/chopxmas/handbook/index.md"
@@ -42946,7 +42946,7 @@ hash = "e495b6f8e9fd9a3bd085a4817cc6a349056035b2d32c41a6b060f737586d4fcb"
 
 [[files]]
 file = "kubejs/assets/chopxmas/guides/chopxmas/handbook/start/animals.md"
-hash = "22dd1e04694bb07274fee5cdaea240eb4965310d49f884ffe911e8e1185fcc5c"
+hash = "0b3a609aa1d746a42c1ed14d41cd87b2f13d3e580bf4578819e6dda05043c060"
 
 [[files]]
 file = "kubejs/assets/chopxmas/guides/chopxmas/handbook/start/colony.md"
@@ -42954,7 +42954,7 @@ hash = "e35750541251d26721aef1752f0a9406ca52d70fcdf4b400617db5e048a61e6e"
 
 [[files]]
 file = "kubejs/assets/chopxmas/guides/chopxmas/handbook/start/decorating.md"
-hash = "ba20212f8ed52137c61eb4b67bedcd90ff6abe8d805e6a4c40e8e93855d90661"
+hash = "1337002fb815a156eb629ea6aa388bab2c4fdfc7bf7093ed833d4937c4de5a36"
 
 [[files]]
 file = "kubejs/assets/chopxmas/guides/chopxmas/handbook/start/festivity.md"
@@ -42966,7 +42966,7 @@ hash = "d3bf52397719e4a126ca8b67c2d4d5559b2b339f553f693b28c6730da363d6ca"
 
 [[files]]
 file = "kubejs/assets/chopxmas/guides/chopxmas/handbook/start/giving.md"
-hash = "d2d54c7e62ec79e3cea86f2a1e030efd1cc2b3f9d00a4eb2cd56956ff08e138a"
+hash = "32785e25e3aafeacc70be7f9a7baf158cba9a946aefbaf708fb280fd24fff7ff"
 
 [[files]]
 file = "kubejs/assets/chopxmas/guides/chopxmas/handbook/start/handy.md"
@@ -42994,7 +42994,7 @@ hash = "7dbe87927154e5f8f15d6dc6cc23c20eaae375f980cc155f28ee82fb64c20634"
 
 [[files]]
 file = "kubejs/assets/chopxmas/guides/chopxmas/handbook/systems/buddies.md"
-hash = "9b038624cab0f930ad5df36753cdbc1468c4d9dd9cfcfa5d1b6e22a46449e9c8"
+hash = "5989c30bfa9c2d0776d3a5db404621b9ca962b384f538b8dc63c5fc61c0b21fd"
 
 [[files]]
 file = "kubejs/assets/chopxmas/guides/chopxmas/handbook/systems/builder_cannon.md"
@@ -43046,7 +43046,7 @@ hash = "721ea5d158a7288b3d7f3655cc10cf34891dd925f60e4361bb3c2effb5c5fbda"
 
 [[files]]
 file = "kubejs/assets/chopxmas/guides/chopxmas/hearthkin/bond.md"
-hash = "df8110dee26588b92bfdd5f2bcda40f144841d6660e5763109c9e239975708da"
+hash = "4f8c3e75f59ffaed1ce331594206ec6d1586e017980b9e41720aee9594888296"
 
 [[files]]
 file = "kubejs/assets/chopxmas/guides/chopxmas/hearthkin/compass_feeder.md"
@@ -43054,7 +43054,7 @@ hash = "b55164f885de7f853010996cc22b86cbf2f9683ad09f097bd61c59aec875488a"
 
 [[files]]
 file = "kubejs/assets/chopxmas/guides/chopxmas/hearthkin/field_guide.md"
-hash = "258afdb8ccb2f272cf6c919ef45ab1e0c7c5b4148e9748525b2f6ba429025500"
+hash = "a563577043498a4707bd3a3541d2df7c81ade6ca59aefeee4d5fc71ab9646529"
 
 [[files]]
 file = "kubejs/assets/chopxmas/guides/chopxmas/hearthkin/index.md"
@@ -43062,19 +43062,19 @@ hash = "7415509c8ec656993d3a5c1dc71d522181cb1b4d5445ea4cc572a76085f5ffd6"
 
 [[files]]
 file = "kubejs/assets/chopxmas/guides/chopxmas/hearthkin/kindness.md"
-hash = "5dc57e63cb394e50c38537a5c54ef8d5ce8d07148e26e592a1e49d947a0bbcf0"
+hash = "5c4842ca40fdc15b464a0c0c4cc7a04de297d1a4f302a2a240c4daa5fdee8bbd"
 
 [[files]]
 file = "kubejs/assets/chopxmas/guides/chopxmas/hearthkin/reading.md"
-hash = "be75e1917ae97b870f051072cbe253da0bee08717fca2e06fba9f91851b11465"
+hash = "3464762442ee23db662b38c4c123fd7bb1c7b4d404ce638e45ef58fdd60d7d1f"
 
 [[files]]
 file = "kubejs/assets/chopxmas/guides/chopxmas/hearthkin/taming.md"
-hash = "bc755f1ad2d44c7bd146d1161720dcde367ab04adef0bbbfff9bef32423a67af"
+hash = "fdd44e5af6d669278f7981561fe9949e74ba82a1b40b205588adc7b214adfe96"
 
 [[files]]
 file = "kubejs/assets/chopxmas/guides/chopxmas/hearthkin/toys.md"
-hash = "ba8029b236202ff6914a78b5359a522fa578d86f5f6c7507004be5f0a88f5bd9"
+hash = "69bc7488c67a01d51ce0a0b56254914db56826769340cadaa07cbb07a5ce9eb5"
 
 [[files]]
 file = "kubejs/assets/chopxmas/guides/chopxmas/hearthkin/wants.md"
@@ -43546,11 +43546,11 @@ hash = "d8d5e360b7664ba24730e873fbd20928e7c91aaac65e82a598617a30cbf5a536"
 
 [[files]]
 file = "kubejs/client_scripts/chop_item_tooltips.js"
-hash = "3899b748610b76af6e89b3beb186cb73c56e45aca389f8ef9d5e8e37769ea37d"
+hash = "ae3e1b5830feda06f6339be10edd1582999fed07fe16c88eacfd290fa2eccf61"
 
 [[files]]
 file = "kubejs/client_scripts/chop_jei_info.js"
-hash = "78366fe123f946cb5454dc1e96d551bb5a8e7cc32f0c49d290ba5e6040e6650d"
+hash = "6f3a2c66c0a0da1d46e153872b66eca119d3a15fe2d384cee507c691977d22ca"
 
 [[files]]
 file = "kubejs/client_scripts/chop_keys_atlas.js"
@@ -45418,7 +45418,7 @@ hash = "6f1fb5fc8952ecd7b3d24794af44c9d8ca7af632c902fef5a1a2fc8ca38e38b3"
 
 [[files]]
 file = "kubejs/server_scripts/festivity/festivity_pets.js"
-hash = "b5fc882be9d58fc6d93a74ede19fe59b77413f1e20a8d598f7b1746aa1744d4f"
+hash = "d1609fc8a898ecca18748e1a139c75eb6d78d6fd4df5b766dca5ae32ac6d0f72"
 
 [[files]]
 file = "kubejs/server_scripts/festivity/festivity_phase2.js"
@@ -45466,7 +45466,7 @@ hash = "3299a6b21039796a0eec75fd297e774a7cdd13f3433b6c443ddaed662b595375"
 
 [[files]]
 file = "kubejs/startup_scripts/festivity_items_pets.js"
-hash = "2ddf98b62a83597f2d474aabbc4cca16691443f83462a1e4cca6c401289e05b1"
+hash = "52f21a197e0035f2b6cbbfd8014028af83750275efd160cdefbec47f4e5d62db"
 
 [[files]]
 file = "kubejs/startup_scripts/festivity_items_phase5.js"
@@ -45934,17 +45934,17 @@ metafile = true
 
 [[files]]
 file = "mods/custom-festivity-0.10.10.pw.toml"
-hash = "f43afd87495dd61d19176c441c6918b4cfcf68e2e7518b15ae221ed41976158e"
+hash = "01c2d7b3188012be97ecf7c3762fe217d9b9d438bda32a50b5d4d7e31603313b"
 metafile = true
 
 [[files]]
 file = "mods/custom-hearthkin-1.0.0.pw.toml"
-hash = "cdae5259c8946f0bd9bf9f3e85b258234424e1d7de46bae2ce8213d2e514acf4"
+hash = "47fdf43e1e10b17afc03703f48bf2b2afb8eff0476f6c15fc3e61193b566b7b2"
 metafile = true
 
 [[files]]
 file = "mods/custom-shopfront-0.5.2.pw.toml"
-hash = "158d214ec38649be05f5d7365ccd188980aca905b9496c566fd03d6a2c94d3f8"
+hash = "f2cb4c2fc3cc4a4c9ba22c7afbcec2ed7bb99bfecb35e6f7ca16c4e4c27e59a3"
 metafile = true
 
 [[files]]

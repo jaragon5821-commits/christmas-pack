@@ -5,4 +5,4 @@ side = "both"
 [download]
 url = "https://raw.githubusercontent.com/jaragon5821-commits/christmas-pack/test/patched-jars/shopfront-0.5.2.jar"
 hash-format = "sha512"
-hash = "4d1d52aaeb2ae42e39bd772a9bb5beb4605c85abf1308718ac75f3858c9bf487633b6efd2276f53616415479c156a132d1b1835c8348f949a0c92bd02af2864c"
+hash = "17d513b5928715e617ef048b8c1a67a71781ec467aba30113564b737210194c89089b16ac392876ec2bb328bb5211e837360d9260a1c9d66600350e81800efa7"
