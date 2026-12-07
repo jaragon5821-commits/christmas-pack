@@ -4379,7 +4379,7 @@ hash = "1a3bee95a96f082b8e97cccbce30c1efe1352b616c78e06d5884fd4475668add"
 
 [[files]]
 file = "config/customwindowtitle-client.toml"
-hash = "adbeed7f316aa46ba6be948c3ebeb112f08247b4e279f5451c287af210aae4af"
+hash = "b27dea8f9c8739ad14da5efabc1f999a34c4636dab20e0a7ecacd60d1ee77e88"
 
 [[files]]
 file = "config/cutthrough-client.toml"
