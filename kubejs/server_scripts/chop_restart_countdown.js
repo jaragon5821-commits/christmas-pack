@@ -11,7 +11,7 @@
 
   function say(server, secs, final) {
     let text;
-    if (final) text = 'World saved. The server will restart in a moment.';
+    if (final) text = 'World saved. It is safe to log off now.';
     else if (secs >= 55) text = 'Server restart in ' + Math.round(secs / 60) + (secs >= 90 ? ' minutes.' : ' minute.') + ' Finish what you are doing.';
     else text = 'Server restart in ' + secs + ' seconds.';
     server.runCommandSilent('tellraw @a {"text":"[Server] ' + text + '","color":"gold"}');
