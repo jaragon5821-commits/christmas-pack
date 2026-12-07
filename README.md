@@ -12,7 +12,7 @@ This branch (test) is the live feed that players update from. main is for the fi
 3. Launch. The pack downloads and updates itself every time you start the game, so a first start takes a few minutes.
 
 ### Memory and performance
-- Give the game 6 to 8 GB of RAM: Prism, Settings, Java, Memory, set both Minimum and Maximum. More is not better; on a 16 GB PC do not go above 8 GB.
+- Give the game 6 to 8 GB of RAM: Prism, Settings, Java, Memory, set both Minimum and Maximum. More is not better; on a 16 GB PC do not go above 8 GB. The game only warns you if you give it less than 6 GB.
 - Shaders are on by default. If the game is slow, turn them off: Options, Video Settings, Shader Packs (Iris), then pick Off.
 - Graphics settings are yours: after the first start the pack leaves your video and key settings alone when it updates.
 
