@@ -1,4 +1,6 @@
-// chop_jei_info.js v0.1.0 (wreath fix batch B, row Q-22, 2026-12-07) - client script.
+// chop_jei_info.js v0.2.0 (wreath row Q-22, 2026-12-07) - client script.
+// Verified against KubeJS 2101.7.2 build 381: RecipeViewerEvents.addInformation is a common event with a required target ('item' or 'fluid');
+// the event has add(Context, Object ingredientFilter, List<Component> lines) (AddInformationKubeEvent / JEIAddInformationKubeEvent), so event.add(id, [Text...]) is right.
 // JEI/REI "information" pages for event-only items: one line on where it comes from, one on what it is for.
 // Items from a mod that is not loaded (or an id that does not exist yet) are skipped, so a missing item never breaks the rest.
 // Plain, spoiler-light text. Edit the INFO table to add more.
@@ -10,6 +12,12 @@
     ['chop:claws_horn', ['Where from: bought on the Naughty List for 16 Coal Tokens (the quest Santy\'s Horn).', 'What for: blow it at night to call a Sour Elf pack to you.']],
     ['chop:festive_heart', ['Where from: crafted from magma cream, blaze powder, candy and a Ribbon Token.', 'What for: right-click a Clinker Gnome to wake it as your own pet Coal Gnome.']],
     ['chop:coal_chip', ['Where from: dropped by wild Coal Gnomes.', 'What for: nine chips craft one coal.']],
+    ['chop:sour_candy', ['Where from: dropped by Sour Elves now and then, found in gingerbread house loot, and shaken out of a Captain\'s Present Sack.', 'What for: two Sour Candy craft sugar.']],
+    ['chop:present_sack', ['Where from: dropped by the Sour Elf Captain.', 'What for: right-click to shake it out. You get sour candy, a Gift Crate or, rarely, a Ribbon Token. Sometimes the sack survives for another shake.']],
+    ['chop:gingerbread_chunk', ['Where from: dropped by gingerbread men and their loose limbs, and found in gingerbread house loot.', 'What for: nine chunks in a 3x3 craft a Gingerbread Friend.']],
+    ['chop:gingerbread_friend', ['Where from: craft it from nine Gingerbread Chunks (also a rare find in gingerbread house loot).', 'What for: use it on a block to call a Gingerbread Buddy that is your pet.']],
+    ['chop:frozen_treat', ['Where from: craft it (a snowball and cooked beef, mutton or porkchop).', 'What for: use it on a Frost Hound to try to tame it. It does not always work.']],
+    ['chop:bell_necklace', ['Where from: craft it (leather and a bell).', 'What for: use it on your own tamed reindeer so it can be ridden. Make friends with it first.']],
     ['festivity:gift_crate', ['Where from: Frozen Lure catches, sky presents and some advent doors.', 'What for: right-click to open. Holds one to three festive things.']],
     ['festivity:call_horn', ['Where from: sold by a traveling merchant.', 'What for: blow it to call a rare creature of the world you are in. One call every 3 days.']],
     ['festivity:market_banner', ['Where from: sold by a traveling merchant.', 'What for: use it on the ground to mark a spot where merchants may set up. One per player.']],
