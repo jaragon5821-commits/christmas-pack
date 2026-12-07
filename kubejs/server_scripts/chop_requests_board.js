@@ -144,6 +144,16 @@
     if (keep.length != list.length) saveBoards(server, keep);
   }
 
+  // RP-13: only ops or players who may manage the colony's huts (owner and officers by default) can switch a board.
+  // Fails closed: if the MineColonies permission call is unavailable, only ops pass. [Unverified in game: needs a TEST check]
+  function mayManage(p, colony) {
+    try { if (p.hasPermissions(2)) return true; } catch (e) {}
+    try {
+      let Action = Java.loadClass('com.minecolonies.api.colony.permissions.Action');
+      return !!colony.getPermissions().hasPermission(p, Action.MANAGE_HUTS);
+    } catch (e) { return false; }
+  }
+
   // ---- toggle / break / click ----
   // M-02: nothing is registered on place. Sneak + empty main hand on a lectern inside a colony toggles it into a board and back.
   function toggleBoard(event) {   // returns true when it handled the click
@@ -153,6 +163,9 @@
     let dim = String(level.dimension), k = keyOf(dim, block.x, block.y, block.z), list = boards(server);
     let have = list.filter(o => keyOf(o.dim, o.x, o.y, o.z) == k)[0];
     if (have) {
+      let c0 = null;
+      try { c0 = ColonyManager.getInstance().getColonyByPosFromWorld(level, block.pos); } catch (e) {}
+      if (!mayManage(p, c0)) { p.tell(Text.of('Only the colony owner or officers can turn this off.').yellow()); return true; }
       removeBoard(server, have);
       saveBoards(server, list.filter(o => keyOf(o.dim, o.x, o.y, o.z) != k));
       p.tell(Text.of('Requests Board turned off. This is a plain block again.').yellow());
@@ -161,6 +174,7 @@
     let colony = null;
     try { colony = ColonyManager.getInstance().getColonyByPosFromWorld(level, block.pos); } catch (e) {}
     if (!colony) return false;                                  // outside a colony: just a block, normal click goes through
+    if (!mayManage(p, colony)) { p.tell(Text.of('Only the colony owner or officers can turn this lectern into a Requests Board.').yellow()); return true; }
     let b = { dim: dim, x: block.x, y: block.y, z: block.z, colony: colony.getID() };
     list.push(b); saveBoards(server, list);
     updateBoard(server, b, colony, colonyNeeds(server, colony));
