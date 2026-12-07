@@ -45534,7 +45534,7 @@ metafile = true
 
 [[files]]
 file = "mods/asyncparticles.pw.toml"
-hash = "28097604f7e57c342e34f0d6e33001e61cf1a4b2092211fd82e05a6b937c007f"
+hash = "1980ee63d25d76ddf724ec54724a53c974cc42324a3c58412b4f9f508e547a38"
 metafile = true
 
 [[files]]
@@ -46679,12 +46679,12 @@ metafile = true
 
 [[files]]
 file = "mods/not-enough-animations-emf-compat.pw.toml"
-hash = "34567c159646231d4f93871b6a52e253daeb839cf3276c9080f0c1ba4f89bdac"
+hash = "386740688a79a466442461b1f03d907db8a8d12878d826adb4600c47cd249387"
 metafile = true
 
 [[files]]
 file = "mods/not-enough-animations.pw.toml"
-hash = "ebfec49d218b6260a65829bb98487bdf6ec6611eb8e6c80690573a903b30aabc"
+hash = "4c4d034f2d23960292e51d0b9f888ff0ab97ac35e4b766d16b9ce4c15dc14f2a"
 metafile = true
 
 [[files]]
