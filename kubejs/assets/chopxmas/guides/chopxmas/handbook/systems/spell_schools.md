@@ -27,3 +27,20 @@ The pack adds **5 Christmas schools of magic** to Iron's Spells: **Yuletide, Nau
 * **Mage armor:** Magic Cloth and a rune.
 
 The **Spellcraft** quest chapter walks you through it.
+
+## Christmas spells in Ice and Holy
+
+Seven more Christmas spells join Iron's own **Ice** and **Holy** schools. They turn up as Ice and Holy scrolls, so you may meet them as a lucky find.
+
+**Ice**
+
+* **Jack Frost's Breath:** hold the cast to blow a cone of frost. Foes freeze, and still water turns to ice you can walk on for a while.
+* **Snowman Sentry:** builds a snowman turret that pelts enemies with chilling snowballs for two minutes.
+* **Snow Day:** a sudden blizzard around you throws enemies back and slows them.
+* **Sled Path:** run faster and lay packed ice over water and gaps as you go. It melts after a minute.
+
+**Holy**
+
+* **Christmas Star:** a slow, glowing star heals allies it passes and hurts what it hits. Undead take double.
+* **Angel Topper:** the angel from the top of the tree follows you for two minutes and heals your party.
+* **Silent Night:** blesses the land around you, and for several minutes no hostile mobs spawn there.

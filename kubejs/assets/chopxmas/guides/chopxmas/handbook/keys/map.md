@@ -36,6 +36,14 @@ Your minimap, world map and waypoints.
 
 </OptionalSection>
 
+## Share a waypoint with your team
+
+Your team can share waypoints through chat. These are commands, not keys.
+
+* Save a spot for your team: `/teamwp add <name>`
+* Send it to your team: `/teamwp share <name>`. It shows in chat with an **[Add]** link that puts it on your map.
+* <CommandLink command="/teamwp list" close={true} title="Lists your team's shared waypoints">List your team's waypoints</CommandLink>
+
 ## Set your own keys
 
 <CommandLink command="/chopkeys diorama,roadweaver" close={true} title="Opens Keybind Atlas showing only these keys">Show these keys in Keybind Atlas</CommandLink>
