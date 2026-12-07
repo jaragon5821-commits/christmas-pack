@@ -3266,7 +3266,7 @@ hash = "80d01eb6bbb96822c63e37525af4b0b6f2b86d3188c2cfdba4823829d3441249"
 
 [[files]]
 file = "config/advancementplaques.toml"
-hash = "fccc5bab6156c4c38bcdebf4b21c22488536da5631ba8d8d94e41fd5baaa7cad"
+hash = "d50c826440bb55c2070fc1da386dcadfb88fa5d6af47920d3a5c3c19b101979a"
 
 [[files]]
 file = "config/alltheleaks.json"
@@ -3843,6 +3843,7 @@ hash = "2047055a89800c927311036582a7ccad96f8ab9501640f0ca27ff9e45db1f3ea"
 [[files]]
 file = "config/colonyautopilot-client.toml"
 hash = "16eb40b4e22c50d5e23a4d6d9689a6f1a31e94672a9ca2029d4d6833be7dd23d"
+preserve = true
 
 [[files]]
 file = "config/colonyautopilot-growthplan.json"
@@ -4091,6 +4092,7 @@ hash = "7d38121136311ab3482d5696267255194c30d1afdae991c872e81aefaf1e41a1"
 [[files]]
 file = "config/dynamic_fps.json"
 hash = "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+preserve = true
 
 [[files]]
 file = "config/e4mc/e4mc.toml"
@@ -4221,30 +4223,6 @@ file = "config/fancymenu/assets/chop/icon_64.png"
 hash = "d69cc1a6165fe27bd8b5bef37b7fd6797bce67060b02441ab6eb3628b16535a7"
 
 [[files]]
-file = "config/fancymenu/assets/chop/title_background_1920x1080.png"
-hash = "6888646c1ce6aadc2295e155b3b4f51d7b411edccf44de2513fab0a4f30f0779"
-
-[[files]]
-file = "config/fancymenu/assets/chop/xmas_title_bg.png"
-hash = "aa3bb4a4ebc35b949b8adb593a7058bcba95978dd6e94a5e93b073b07d8e56fa"
-
-[[files]]
-file = "config/fancymenu/assets/chop/xmas_title_bg_v2.png"
-hash = "e6328c3e4faee7fae44870da641b9c31f186bed035f8ca99544851a5d2080cad"
-
-[[files]]
-file = "config/fancymenu/assets/chop/xmas_title_garland_v3.apng"
-hash = "7fbdababae70174e148028f481efdc94adc00a06895bf2e079faba2878b5e60e"
-
-[[files]]
-file = "config/fancymenu/assets/chop/xmas_title_logo.png"
-hash = "ba7fd234d8d3eba9d840acb9012604d9c3b62f742476c9dc2ffff894ba8d19ed"
-
-[[files]]
-file = "config/fancymenu/assets/chop/xmas_title_logo_v4.apng"
-hash = "ac80376770275bf8b55decada4efbe8f6c1fcd9923bec3c40553db3d609bcc98"
-
-[[files]]
 file = "config/fancymenu/custom_gui_screens.txt"
 hash = "ff492043eaf454c46e949d5eef32ece90cc5a19feb50a161dd29a43b5732c880"
 
@@ -4253,16 +4231,12 @@ file = "config/fancymenu/customizablemenus.txt"
 hash = "9f0ada5a7f0193d2d717d1c1736f545f5235c2597213731493b97488617ebbf2"
 
 [[files]]
-file = "config/fancymenu/customization/chop_xmas_title.txt"
-hash = "186fffbfc2c9f523d66cfd220a97f516bc7e765662bce13c15ce585e901806b0"
-
-[[files]]
 file = "config/fancymenu/legacy_checklist.txt"
 hash = "9a25d3dc708e43eabafce5479a13c02dae15bc7f673afb2745b8b2ba48a97dc0"
 
 [[files]]
 file = "config/fancymenu/options.txt"
-hash = "f06da067201567351fa4c5c326d5e7afcb689f3b018dfe44f7539dc0d19e28b1"
+hash = "8af50d5488b9aee32852f6e6e962ae5ff9bce43d3a6ad55e451ef7fb528362f0"
 
 [[files]]
 file = "config/fancymenu/ui_themes/cherry_blossom.json"
@@ -4331,10 +4305,11 @@ hash = "d1403e0740a32154a671d919d03674b27168b3d37353a5c1e365c7069808f920"
 [[files]]
 file = "config/festivity-client.json"
 hash = "f0c8757ec9ea7047e0f84a7b17fb77dc5e84e0efa15c3864fbbd57e741965f2b"
+preserve = true
 
 [[files]]
 file = "config/festivity-common.toml"
-hash = "88e1d1193166609856a00d7df0d2e04b7b4ebbd8dba27ef0682c2cd85b9a218f"
+hash = "56b092af0f0936019d62d47d5a16161b006c6acbfc1edc644ce83c9b8b9ae440"
 
 [[files]]
 file = "config/festivity-music.json"
@@ -4756,6 +4731,7 @@ hash = "99cb20d7cd33b3b8cbf747fb026a02f11cec5d14463bd0e6cfa68f37526430f5"
 [[files]]
 file = "config/keybindatlas-client.toml"
 hash = "e58a2317b8a912f4b793c3d4a5e64e6c9a1cca97f0aa86940158d93a4b7033a7"
+preserve = true
 
 [[files]]
 file = "config/kiwi-client.yaml"
@@ -4867,7 +4843,7 @@ hash = "f12cd5c2b873496424fe1e7d66a25b00d5e19635d1c88f4a99289d6ede2116ac"
 
 [[files]]
 file = "config/memorysettings.json"
-hash = "b6f40bf87d765c2718f31ff663d3923ebc1781153cfec70473581724e28f02bb"
+hash = "bed40235211f0c80fe910e77a4e39e36181ebb5db054d30960fd72fc1f4f0824"
 
 [[files]]
 file = "config/merrymaking-common.toml"
@@ -5175,7 +5151,7 @@ hash = "0d895c405d3a3dca6d5f9c97ebb438d84df6c9331e6e914de8ef15f940494364"
 
 [[files]]
 file = "config/openpartiesandclaims-server.toml"
-hash = "bf8a08f8780357a344b76ad780e231644341f5a2890becbae4edf8a52d804544"
+hash = "9875be92395045f9d6ace7872a0227cbd39d402097b1b44fa552e2c88cb7d78e"
 
 [[files]]
 file = "config/overflowingbars-client.toml"
@@ -5244,6 +5220,7 @@ hash = "aeaedba1a7b7732e561467f71b136e5cade50ae561ae217361271fe5efbf87b2"
 [[files]]
 file = "config/presencefootsteps/userconfig.json"
 hash = "9aa5d47ceea796b72c3ebcf1e89ce605fe02969b6b1f6b14daaee27c096f8bed"
+preserve = true
 
 [[files]]
 file = "config/proplacer-client.toml"
@@ -5660,6 +5637,7 @@ hash = "a2f1b47c1eaa119ab34727f1d43c2506cb3d7f17ba8fb4efb49e20c8e0b58e70"
 [[files]]
 file = "config/sodium-extra-options.json"
 hash = "51c21638ecf94651916ae52127579454dedd2ad553a69c13be757a8b5f0c0b1e"
+preserve = true
 
 [[files]]
 file = "config/sodium-fingerprint.json"
@@ -5671,7 +5649,8 @@ hash = "b627c4456e6fa0bc4b5f85e2f1cd949faedae3cb9afdaf2a5f52e6f3b6ae1f01"
 
 [[files]]
 file = "config/sodium-options.json"
-hash = "2f94e851963c73ff945c26d2e4072ab38c23d66ca68c06b09a761cad7323faf5"
+hash = "ef3242a314c4311b64b88ce016acea790d42a35f7c81f0a02934841e64efcda1"
+preserve = true
 
 [[files]]
 file = "config/softimprints/softimprints-client.toml"
@@ -5728,6 +5707,7 @@ hash = "bfe02207bb7aec1bac8a25755a97f3a74621f8f92cacde4125a8b459c7cc2aa7"
 [[files]]
 file = "config/sound_physics_remastered/soundphysics.properties"
 hash = "d29dede3f214ee4b1aa03314f92c3f973c21ee6e26d173eba3d01a2083237b6d"
+preserve = true
 
 [[files]]
 file = "config/stagecoach.json"
@@ -5944,10 +5924,12 @@ hash = "d01b6cff9caa7bc82d013e779cac8c58c37623d68c658f1e2c36e3c72fbc71a6"
 [[files]]
 file = "config/voicechat/category-volumes.properties"
 hash = "94c1c4f70e5b995fbd71e86d4fa646030437fecae0685875b560a55fbd0d0e56"
+preserve = true
 
 [[files]]
 file = "config/voicechat/player-volumes.properties"
 hash = "0332261861a5ace96f503e85b0d48a8df74ea6c2f3545cd229543a6afb55ad96"
+preserve = true
 
 [[files]]
 file = "config/voicechat/translations.properties"
@@ -5956,10 +5938,12 @@ hash = "693643b1d393cbb3ea7f062afc4474fcd66e4036c4f8d7c056434979cbf512d1"
 [[files]]
 file = "config/voicechat/username-cache.json"
 hash = "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+preserve = true
 
 [[files]]
 file = "config/voicechat/voicechat-client.properties"
-hash = "de4d9aea37029e68ce03354ac8de5f41116bd21061ac42cbdfcc91ca2fd897ee"
+hash = "896f2bf5445be66592d10ad3467fa5832841256f5107abee81185a8072780bb2"
+preserve = true
 
 [[files]]
 file = "config/voicechat/voicechat-server.properties"
@@ -6000,6 +5984,7 @@ hash = "e63fbc2d25ccd2d86eb887562d3f5f544dadcb75b0c68dd7cc152f7197a1e2d7"
 [[files]]
 file = "diorama/config.json"
 hash = "3c222390a1b9af080636868971d273f6675ab7602fcaccd2b15a82bd2f446767"
+preserve = true
 
 [[files]]
 file = "kubejs/assets/chop/blockstates/advent_calendar.json"
@@ -42854,12 +42839,56 @@ file = "kubejs/assets/chopxmas/tips/tip_42.json"
 hash = "ad87aa88991fc2db26844106c9ffa5bcb5e1299d975ca9885bde6aaf00a20022"
 
 [[files]]
-file = "kubejs/assets/kubejs/textures/block/example_block.png"
-hash = "783d78bd1ee61d3b32273670dff9d82c34cd74c5ae899a10f104f473828d5bbc"
+file = "kubejs/assets/colonyautopilot/guides/colonyautopilot/guide/autopilot-features.md"
+hash = "e3c13b4c6bb979591ba44620cd2ec6696674332135466f6a8f548e0e9fa9d3f0"
 
 [[files]]
-file = "kubejs/assets/kubejs/textures/item/example_item.png"
-hash = "45a5f56eba6066ad05c70988a32b72c50cfeb6e35857739bd582007011ea002b"
+file = "kubejs/assets/colonyautopilot/guides/colonyautopilot/guide/bestiary.md"
+hash = "e3c13b4c6bb979591ba44620cd2ec6696674332135466f6a8f548e0e9fa9d3f0"
+
+[[files]]
+file = "kubejs/assets/colonyautopilot/guides/colonyautopilot/guide/cleansing-nukes.md"
+hash = "e3c13b4c6bb979591ba44620cd2ec6696674332135466f6a8f548e0e9fa9d3f0"
+
+[[files]]
+file = "kubejs/assets/colonyautopilot/guides/colonyautopilot/guide/commands.md"
+hash = "e3c13b4c6bb979591ba44620cd2ec6696674332135466f6a8f548e0e9fa9d3f0"
+
+[[files]]
+file = "kubejs/assets/colonyautopilot/guides/colonyautopilot/guide/fighting-back.md"
+hash = "e3c13b4c6bb979591ba44620cd2ec6696674332135466f6a8f548e0e9fa9d3f0"
+
+[[files]]
+file = "kubejs/assets/colonyautopilot/guides/colonyautopilot/guide/getting-started.md"
+hash = "e3c13b4c6bb979591ba44620cd2ec6696674332135466f6a8f548e0e9fa9d3f0"
+
+[[files]]
+file = "kubejs/assets/colonyautopilot/guides/colonyautopilot/guide/index.md"
+hash = "6bbc10ee8fe6982ec529c965c2ac2b797776b5c8b1336649255ace4d8fd79871"
+
+[[files]]
+file = "kubejs/assets/colonyautopilot/guides/colonyautopilot/guide/mod-primer.md"
+hash = "e3c13b4c6bb979591ba44620cd2ec6696674332135466f6a8f548e0e9fa9d3f0"
+
+[[files]]
+file = "kubejs/assets/colonyautopilot/guides/colonyautopilot/guide/mutants.md"
+hash = "e3c13b4c6bb979591ba44620cd2ec6696674332135466f6a8f548e0e9fa9d3f0"
+
+[[files]]
+file = "kubejs/assets/colonyautopilot/guides/colonyautopilot/guide/offerings.md"
+hash = "e3c13b4c6bb979591ba44620cd2ec6696674332135466f6a8f548e0e9fa9d3f0"
+
+[[files]]
+file = "kubejs/assets/colonyautopilot/guides/colonyautopilot/guide/protected-zones.md"
+hash = "e3c13b4c6bb979591ba44620cd2ec6696674332135466f6a8f548e0e9fa9d3f0"
+
+[[files]]
+file = "kubejs/assets/colonyautopilot/guides/colonyautopilot/guide/survival-kit.md"
+hash = "e3c13b4c6bb979591ba44620cd2ec6696674332135466f6a8f548e0e9fa9d3f0"
+
+[[files]]
+file = "kubejs/assets/colonyautopilot/guides/colonyautopilot/guide/the-infection.md"
+hash = "e3c13b4c6bb979591ba44620cd2ec6696674332135466f6a8f548e0e9fa9d3f0"
 
 [[files]]
 file = "kubejs/assets/minecolonies/lang/en_us.json"
@@ -43010,426 +43039,6 @@ file = "kubejs/assets/minecraft/blockstates/yellow_stained_glass_pane.json"
 hash = "9a0b7f69982ec40fc191323af3798e1eab44811304cf8ed980b2cae5d29700a5"
 
 [[files]]
-file = "kubejs/assets/minecraft/optifine/cem/armor_stand.properties"
-hash = "6a2306b19c4a453d3dc5ed8e96708aeac1e8326358ac22802f3174a6d1eeb3e5"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/cem/armor_stand2.jem"
-hash = "521120a937c801e6609e1a3731c27d61359d6711f07cf311cbd069024fe218f6"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/cem/endermite.properties"
-hash = "5d116447d15fc28715899c5fbfee347f881a74cfcd1663ed3c0df9d54537a31e"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/cem/endermite2.jem"
-hash = "8d0c3aea695af2d4c505549f59d5bbce91befcdd7ab06e2fdfb95bd95eb79568"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/cem/endermite3.jem"
-hash = "0eca145801b4c9a37e5de3df91c72559e619a1f3eaa874119afdcf49b4f4a7c5"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/cem/endermite4.jem"
-hash = "a133bea6eaacb9bf3a745985e121cd3c7cc435a914638ed9a4d49953a4c59cdb"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/cem/endermite5.jem"
-hash = "b25a6005d6accf86b9e5f29008f4a3f16c20082ead1ef3c2fb85c14f12c01c97"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/cem/endermite6.jem"
-hash = "83705f00cb827570dc71b006b1aa543aa986a12b03ca1f2199917eccf9b3b15a"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/cem/horse.properties"
-hash = "455b19c7b636608d6d54989a5c2bfc69b3251bfed5b761cf94f8f4e668881e86"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/cem/horse2.jem"
-hash = "fa9cc7a99b8b3acb2426ec2f020050d2cfa21d8968c14ac2e3bd4a49b756ce8a"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/cem/polar_bear.properties"
-hash = "a0678fe13cf3459d45a138f032a881e646d25717180d00836b7fc313f9fd213b"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/cem/polar_bear_animations.jpm"
-hash = "405542217536297f5917ed77db2a3b2f3021ce1924a9e02dae4c9d33f8516b95"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/cem/polar_bear2.jem"
-hash = "44b3e1d0582e71446f4d413859b195bcfae52b68d4e4f10ac7aae5fbb8d58c70"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/cem/skeleton.properties"
-hash = "b3eb9e713ca17595dcad601cc0b24d6dfddaf0c64bec47d21d3c782ba79bd703"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/cem/skeleton_animations.jpm"
-hash = "47cd852b99b2d063adace631df5e0ad916ebb902f988daba3183815a9718d48c"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/cem/skeleton_quiver.jpm"
-hash = "3a2ea37d5b488cd503e71545cf1d709b490ceb94e5f9a83f14cb7fae52511b05"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/cem/skeleton2.jem"
-hash = "e038b92dbc0255608c0f04d5dc4e3e4a53d2206220e32953f88addadc6ba94c8"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/cem/slime.properties"
-hash = "7c8918a0e529fec1c1c3a64fc7cf8437e0474edcef0bbe5378ad961dd16898ef"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/cem/slime2.jem"
-hash = "7deba0c51217f7a415eb32f3460881d07f5a60e9e076c73bdeadf228d0d421f1"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/cem/slime3.jem"
-hash = "1eb6489c8b3a983480b225c7d8b76d7e897237afc2bc907092fc16744b4f0a71"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/cem/slime4.jem"
-hash = "3ad42b29bcff0ada059a3578c005d92454d6372ca340836abb943434501f28b6"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/cem/slime5.jem"
-hash = "2168af35f0a279ab19555cc29ca9f89fa8fca246c37d944f604428fb6516fad4"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/cem/slime6.jem"
-hash = "80cb06079555aa5972304e2d281c9cbfeb0ee12455cecb3c594be4fb9327d5c9"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/cem/stray.properties"
-hash = "a09f4ed88df2c53ee362fdb5b9f40c17a7ef0130871440af3a43522f7d38970c"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/cem/stray_quiver.jpm"
-hash = "01301502a16e922f3d139225f2c0c99108edd894b6ed99d654d8088bd55ecbe5"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/cem/stray2.jem"
-hash = "2f2613acb51ec570b66e2cdd5e8c88caf5da4b16b77dd69cc4c9d29733300778"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/cem/wither_skeleton.properties"
-hash = "932c80dbd11a4e7830cd0f076ba48e513a025ea7d215205bfccf10fbba739efb"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/cem/wither_skeleton_animations.jpm"
-hash = "096af7d16507f4286c827f2fb0d98c60e3f59294e3dde805291d086f6112fea3"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/cem/wither_skeleton2.jem"
-hash = "290d6978507d181a9b7847eb07a0e3c65304c2a5d0c7c3a97d4a500fef9a361a"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/cem/wither_skeleton3.jem"
-hash = "0436305ffb931989bf01fbad576af7c52f87a2bbb366bd79a3142ad9811eb515"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/cem/wolf.properties"
-hash = "12408d392f714b1f4346df40d3f9b2a4fa1f50cdd9bb5a22383ebcd1946fcb5f"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/cem/wolf_animations.jpm"
-hash = "6824b2202e75f532061778f009a9390d4aa845696ff406c5bf1b5901543357f5"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/cem/wolf2.jem"
-hash = "61f3a463418f7150b10b5bc149ad1c384b14bde75417e96ad0e6bd5fa08be3d4"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/emissive.properties"
-hash = "b446f7f0a335d4962a9ebc6baf964a29c4c4e285a7f0bddf33b0ef0238aaed71"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/random/entity/armorstand/wood.properties"
-hash = "dbe9bfdff11723f9be267b7422f61b34e402323b65b31a9ef172f24cfcb4d06d"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/random/entity/armorstand/wood2.png"
-hash = "a216e0f5d2f71279f0a403bf4c29b617e6b87e5e3e727a373c2574996a98f04c"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/random/entity/armorstand/wood2_e.png"
-hash = "caa9056478f55a925bb4e760c66f2244b8b454dc793794778f77f30e65a6bf08"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/random/entity/bear/polarbear.properties"
-hash = "d4ed71efe07e36e052344c7b9765fb056c6fa3bf63681004ac1761355619e588"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/random/entity/bear/polarbear2.png"
-hash = "b98dd43a325b8cebb38a56a438795c42f27ea999b2f9961b24ff2cf82ac3f75d"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/random/entity/bear/polarbear2_e.png"
-hash = "18ae33239902e86459cae8c0adb6d29eb9527412e4616519bbdd7f88f43e5e2f"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/random/entity/bear/polarbear3.png"
-hash = "c89700ce7300fabd4805034bdbc6928276abe6579d29d0a5902a4daa94f0e2b3"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/random/entity/bear/polarbear3_e.png"
-hash = "ab58a0e9530ad0a6dc00aa22a04f22ec473afaee698d4b300a34b4e66901f8a8"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/random/entity/endermite.properties"
-hash = "82e18bd248194983b2588c521c98034844a27f6b3fe438343ff2b3489f7b2f2f"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/random/entity/endermite2.png"
-hash = "9e0f8610c1011b55d3b8149c9725ec5c75d0186c10e7f3c1ae46044ce1b38eec"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/random/entity/endermite2_e.png"
-hash = "953ab8ecdcb76ab164e86f2c1d51ebee15d4c5ad0a85e68b521a85a23eb7e4ff"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/random/entity/endermite3.png"
-hash = "ef48e3712ce1031656ff6bb9ad4b892d73f6fc9280c9c1477207f6fbc76109c7"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/random/entity/endermite3_e.png"
-hash = "6bcb49f5d294db3b853d23dbbf97b844fbe3e505e968fcc581bb1befcc1b2a66"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/random/entity/endermite4.png"
-hash = "3d9ea71f5dedc3f6de7dbaee535c8131c2ca73c1fbf16a4490249b1e5d3d5940"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/random/entity/horse/horse_black.properties"
-hash = "ad15a99517de4d4e8ec4c34ab97836685e4602acd24d5c8311beaea42ddec92c"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/random/entity/horse/horse_black2.png"
-hash = "f84f605ec8a5a93c1298127a4a80bd3be45ebf902c64986fae035161657befe5"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/random/entity/horse/horse_brown.properties"
-hash = "ad15a99517de4d4e8ec4c34ab97836685e4602acd24d5c8311beaea42ddec92c"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/random/entity/horse/horse_brown2.png"
-hash = "817dbaa24dcf40575d192be30ccf361d90aad256e46d82c2ec09f9851651efc7"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/random/entity/horse/horse_chestnut.properties"
-hash = "ad15a99517de4d4e8ec4c34ab97836685e4602acd24d5c8311beaea42ddec92c"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/random/entity/horse/horse_chestnut2.png"
-hash = "a542d8834999617d53cd848cdd150472179942bdfe39551e3333aa6a707305d8"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/random/entity/horse/horse_creamy.properties"
-hash = "ad15a99517de4d4e8ec4c34ab97836685e4602acd24d5c8311beaea42ddec92c"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/random/entity/horse/horse_creamy2.png"
-hash = "09fd1882dfdc6d023c04138157fec44a83f986e47b670933d89bd63e3bdfb012"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/random/entity/horse/horse_darkbrown.properties"
-hash = "ad15a99517de4d4e8ec4c34ab97836685e4602acd24d5c8311beaea42ddec92c"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/random/entity/horse/horse_darkbrown2.png"
-hash = "5634e41c6650a163cde40903bf0a575183c72084c126795d35336fe6587c3ebb"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/random/entity/horse/horse_gray.properties"
-hash = "ad15a99517de4d4e8ec4c34ab97836685e4602acd24d5c8311beaea42ddec92c"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/random/entity/horse/horse_gray2.png"
-hash = "fc8e382d3eee666a56c2068f84b38959d93035b99f9cb16ea14756765673b14a"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/random/entity/horse/horse_white.properties"
-hash = "ad15a99517de4d4e8ec4c34ab97836685e4602acd24d5c8311beaea42ddec92c"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/random/entity/horse/horse_white2.png"
-hash = "ec3646fe8189619f3c9c6c7f8b5592c1d39e751837a22a354c0feb6cf43e03f4"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/random/entity/skeleton/skeleton.properties"
-hash = "f4b582ddb4d32f51822a1513daa9f72a1b9442fdee496572148c69d0c558f122"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/random/entity/skeleton/skeleton2.png"
-hash = "a4012f6b78f9316cf5a253bd55758c6a6616ee5b05bdd892bad814ab9bd4949d"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/random/entity/skeleton/skeleton2_e.png"
-hash = "efa6a7fdfefa88ce97dc40536c2b9d0df0387b33da706f6b02dee8f44dbe7af5"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/random/entity/skeleton/stray.properties"
-hash = "ed857e436cc102f976e4faba8f38cf53ca841ed5fbe68d1e127c6351018b95aa"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/random/entity/skeleton/stray_overlay.properties"
-hash = "ed857e436cc102f976e4faba8f38cf53ca841ed5fbe68d1e127c6351018b95aa"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/random/entity/skeleton/stray_overlay2.png"
-hash = "4ba31f563de9156f9bf883f4b7d2a26b93fd208aaea2c382f110a0f4496b8162"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/random/entity/skeleton/stray_overlay3.png"
-hash = "f9c190e37e00c45f0562ddf6cb4a018c739d1eb60409cc6ba3a4dae77d0e7fad"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/random/entity/skeleton/stray_overlay4.png"
-hash = "05b846dbe6c3c0e51f3e740fdec351daf34ad7fe5d272aed3674e2a94cedb9d4"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/random/entity/skeleton/stray_overlay5.png"
-hash = "727daad1088eaa79a52f0ce39fe816a21f53a9be614138b6dd07e28a20137146"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/random/entity/skeleton/stray_overlay6.png"
-hash = "b53cd96d602366e18d8865fc2f51bbeb5433eb40824221342517c522a325cbd1"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/random/entity/skeleton/stray_overlay7.png"
-hash = "100e9c87812bbf05fd9bdc2980cc75c109b787f11d617ff8c8361cbda69978d1"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/random/entity/skeleton/stray2.png"
-hash = "48afcc1aea861fcaa6e8e0a954f5e10e8ae015e19089eb990225eeba0751da6e"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/random/entity/skeleton/stray3.png"
-hash = "0e5fe13e92801bf128a1f821970832a8bb11d01e28e26c755978fd05a48e2bf4"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/random/entity/skeleton/stray4.png"
-hash = "3d504f0ecc38cfac877b97023b1e65372f7c52ba5c70e5d3eb36672e1c7d6eba"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/random/entity/skeleton/stray5.png"
-hash = "02001521daddae231b7be56f64f07f413b91a5b615b8b12e421dc6fe75010bda"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/random/entity/skeleton/stray6.png"
-hash = "53de20d32ccd3419ae7a2cd50ff8695b2f1557af66e041bb45f8e812d40bb77a"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/random/entity/skeleton/stray7.png"
-hash = "3476690d092765917aab5713296d32f08f3268d403dd8a877363a44c463d3199"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/random/entity/skeleton/wither_skeleton.properties"
-hash = "680989bdaef10a0c09fb0c86a8f425500461d80b94e0db3214b01b09917cbd98"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/random/entity/skeleton/wither_skeleton2.png"
-hash = "0eadb40c33cf3c447a85922788688fbea29877594b1a5f702f38de8830b663f1"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/random/entity/skeleton/wither_skeleton2_e.png"
-hash = "c27819da8df5bc65a88bae38de09b55a3b0a2ca1853aadf016c1be9f4c023d30"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/random/entity/skeleton/wither_skeleton3.png"
-hash = "771e58accc4e382eedef081a4c6644ff96fce212c326e05b4821c5f5e4649a78"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/random/entity/skeleton/wither_skeleton3_e.png"
-hash = "b2b51eb532bb3de48882d8fc6969237cbc20ca407184517a71ca1774a8230cb2"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/random/entity/slime/slime.properties"
-hash = "9a44f0acbbb21bba52c22a4c40da7f076441c621ce2b18504d00d6504fa7bffd"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/random/entity/slime/slime2.png"
-hash = "10ca3f760fb27e0346b3dc610071a56f28efd4c41ba519c0d9a84e2a3f64da17"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/random/entity/slime/slime2_e.png"
-hash = "80d6fe7c65723cf1381e18d1dc085ecfce080419e41f84befdb113000c493952"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/random/entity/slime/slime3.png"
-hash = "fc41a17e7b5f244470be69617fc18273fea3bf772d077af74b3466d176ae4a8b"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/random/entity/slime/slime4.png"
-hash = "1adc685662c5643656c6e4545a97dee2e92799f53fad3b85ed8bc5b1c653edbd"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/random/entity/slime/slime5.png"
-hash = "241372759190618364e0b256a3e7053de0db8fdf7f554edb9c21c1ee683d6d1f"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/random/entity/slime/slime6.png"
-hash = "b50eb3dd8760d25edef250a95d01dd7ef6ceaa8310a1f7a89e6dd7567843f12c"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/random/entity/wolf/wolf.properties"
-hash = "ba52bbcdcf436eacd06154cb1d897404a37fbb00963ca6e372b71384dde2bca5"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/random/entity/wolf/wolf_angry.properties"
-hash = "ba52bbcdcf436eacd06154cb1d897404a37fbb00963ca6e372b71384dde2bca5"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/random/entity/wolf/wolf_angry2.png"
-hash = "86b2f19ad935705d763a4a8b0aac40273691f788a01dcfd630cd1bd17f1be0dc"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/random/entity/wolf/wolf_angry2_e.png"
-hash = "196af26eca9766abb8cfda9963f02ef5fd14ec100ecbf4d474cc81ec62cd84b4"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/random/entity/wolf/wolf_angry3.png"
-hash = "e6089eb3edb854617beaa4e768bbef50c9b2d581c81dc06147c54f54fc38a691"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/random/entity/wolf/wolf_collar.properties"
-hash = "42b4cf0496083a0e7122c0ffadcde0bf9d6c4738862b79eaba599711d0f88a9e"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/random/entity/wolf/wolf_collar2.png"
-hash = "8419cf05bd499fdd85218539c61f8af06410f192077d53dc15191c0b26dba72f"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/random/entity/wolf/wolf_tame.properties"
-hash = "ba52bbcdcf436eacd06154cb1d897404a37fbb00963ca6e372b71384dde2bca5"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/random/entity/wolf/wolf_tame2.png"
-hash = "fdd5cc0c0d1068afba38ba22c1ad432a7bda51665f2838092597d3dc311d3793"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/random/entity/wolf/wolf_tame2_e.png"
-hash = "ce978ffc15c663a59ec3ad963160b2383ba0ed74bbe5581abb9099230b1e655f"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/random/entity/wolf/wolf_tame3.png"
-hash = "f6836cd13726ffcc9d0583213d5802619ce4b415c4fe7576a8fb0275a2332ee9"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/random/entity/wolf/wolf2.png"
-hash = "3f9b88207c0285c50fbbe34d834b1a421902ef0b17575131514b6df5198697e9"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/random/entity/wolf/wolf2_e.png"
-hash = "9b74b88ab15cfd8bf8d0021cc57054e64cf04e7fdb821336a0a960bfc3650fbf"
-
-[[files]]
-file = "kubejs/assets/minecraft/optifine/random/entity/wolf/wolf3.png"
-hash = "d94d9e72c880b447d34e3349d2d9f0a10dfed98d64714e4141d90672da17cc35"
-
-[[files]]
 file = "kubejs/assets/minecraft/textures/entity/llama/spit.png"
 hash = "b051aeae56e5cbe0d623321e8bdeeb59ffb3332b0f38353f792ca59695cd2164"
 
@@ -43439,7 +43048,7 @@ hash = "2ca8f1d9dee064cf95cd72c90b8fade726be60f1ffa5780d8262b7caed66b9c3"
 
 [[files]]
 file = "kubejs/client_scripts/chop_hide_items.js"
-hash = "85220f21bba905a5bd1bd7cd7ebbb53451b9b915dfa6d840e52e06c78b792cc2"
+hash = "d8d5e360b7664ba24730e873fbd20928e7c91aaac65e82a598617a30cbf5a536"
 
 [[files]]
 file = "kubejs/client_scripts/chop_item_tooltips.js"
@@ -43456,10 +43065,6 @@ hash = "39850b835b9bdd47bb7e48b5571d911a7498708fe844f3d40f580ce8c09b39f8"
 [[files]]
 file = "kubejs/client_scripts/chop_xmas_tooltips.js"
 hash = "5091ebffbdb82cc1147b815f7256756d7527bdbe177251410656b78147304ad3"
-
-[[files]]
-file = "kubejs/client_scripts/main.js"
-hash = "3df46f0add819bf2602642215b5c62f0581ffdaaf97e77c80a8c4d966e05adcf"
 
 [[files]]
 file = "kubejs/config/client.json"
@@ -45223,7 +44828,7 @@ hash = "ddfd704541292742c4f74c98854ca6fd1cc9ecf879454cace5589846c154cddf"
 
 [[files]]
 file = "kubejs/server_scripts/chop_loot_theme.js"
-hash = "1df6dd9f7087afdb1a7d622222a74420fbb629e465f6deddbb52ae9eaa94fef7"
+hash = "006a37dfd03f4d145b64380be49220bec2acd0daf20c829096b029408925318c"
 
 [[files]]
 file = "kubejs/server_scripts/chop_no_autopilot_guide.js"
@@ -45243,7 +44848,11 @@ hash = "8a93bea05f33f7358eb13ef60a50456dbab4dc0e9330eb279f53cb8216b38e0c"
 
 [[files]]
 file = "kubejs/server_scripts/chop_requests_board.js"
-hash = "bfc8b10da76561480bbc82fc82b2fddd809b12e82446a04cf96c7b75df5a8cce"
+hash = "7b05e3729a9e0da9b7906ea7ae51a3685b9512c0a4c31d93cd95163e31822a8c"
+
+[[files]]
+file = "kubejs/server_scripts/chop_restart_countdown.js"
+hash = "098f04e7a429a50caf1a760d58be3cd2b21f8b08347c78dfd0ae6fcee33df317"
 
 [[files]]
 file = "kubejs/server_scripts/chop_snuffles_fix.js"
@@ -45315,7 +44924,7 @@ hash = "84edab40cb6cf9b3b6289a4b67f3a2d33461d8d29972e845e12efc14c30d5227"
 
 [[files]]
 file = "kubejs/server_scripts/festivity/festivity_phase2.js"
-hash = "8f1f06c6c78661bf3f753322fe792f1c4530a2022a29d1e1950b6360220818da"
+hash = "cb514a0471f46f9b90ce933d8df69666ef70ac4c58c3fc92f6f701cebff349b3"
 
 [[files]]
 file = "kubejs/server_scripts/festivity/festivity_phase3.js"
@@ -45332,10 +44941,6 @@ hash = "d89cecd28aef6f13eb81eef055a56e3cf47806c9b9577ee0046eef0f36324127"
 [[files]]
 file = "kubejs/server_scripts/festivity/festivity_quests.js"
 hash = "5af4e7628f5ccbee93cede6fca8adc180acfec56e0fad538614ebd3e0bb11cce"
-
-[[files]]
-file = "kubejs/server_scripts/main.js"
-hash = "dae099ae3be7f033c0c190ee8c3b023b42f6b235d9d0591be5926e8435dbd67f"
 
 [[files]]
 file = "kubejs/startup_scripts/chop_donation_kettle.js"
@@ -45368,10 +44973,6 @@ hash = "2ddf98b62a83597f2d474aabbc4cca16691443f83462a1e4cca6c401289e05b1"
 [[files]]
 file = "kubejs/startup_scripts/festivity_items_phase5.js"
 hash = "31586f42651913802aed4fc818d3b445544e68725732c6a0120c670ff4fda955"
-
-[[files]]
-file = "kubejs/startup_scripts/main.js"
-hash = "5c4659e7bb368960801ccfce24ac3493fa14aae88a7e17b2a9cdfe1931985ffe"
 
 [[files]]
 file = "mods/advancement-plaques.pw.toml"
@@ -47059,30 +46660,6 @@ hash = "efac3921e521b6127afb58dcc8c7c68b7216bbf277d68f054f9ca42fb54b6f12"
 preserve = true
 
 [[files]]
-file = "resourcepacks/Chain-Garland_v2.0.zip"
-hash = "49911ce4ec6af9c98b24208e0cc1a1634d493d36b8ec9ed0ce1e005a2af5332d"
-
-[[files]]
-file = "resourcepacks/Christmas_Pack_-_V.1.1_-_jannik6879.zip"
-hash = "151f1619d9e3e6747136013b338261f3c00498af53567333b08132d2e724e1df"
-
-[[files]]
-file = "resourcepacks/ChristmasChestAllYear_1.21_(v34.1).zip"
-hash = "1a3b27a6cc6cb5cb066a0a7530fad92a45c8fda564735203e89f4acca7be8df1"
-
-[[files]]
-file = "resourcepacks/Festive_Mash-up.zip"
-hash = "cf1baaf2f3a4a8be053ae71cfbe3177da360e05fc95cefc30a132b054f083154"
-
-[[files]]
-file = "resourcepacks/Holiday_2017.zip"
-hash = "27a727129e28e745c476e42bfc0a2315e7c2074e18927cbcbe77b3a0a772cc91"
-
-[[files]]
-file = "resourcepacks/Winter_Pack_GUI_1.21.x_[All_Langs]_.zip"
-hash = "5540a69b8b97d774987db1637e324e1e2f3addbb191186ecb7e4200ff63e40c3"
-
-[[files]]
 file = "shaderpacks/ComplementaryReimagined_r5.9.3 + EuphoriaPatches_1.10.5.txt"
 hash = "8bdb06fc2444abdb0a7ac2f413875ff2dc342a2603241e7829e3ef6840f7974d"
 preserve = true
@@ -47126,7 +46703,7 @@ hash = "eadeb22e67869f9f6c40ace1f7ab444ff23a1f3c15dea82a1a677117528970a4"
 
 [[files]]
 file = "config/chopblueprints/schematics/apothecary.litematic"
-hash = "2901820c5c40125c2eb4c950d21b78b7b5df7bf7f9e5d4ed2a458f8dfb12fce7"
+hash = "c06fef57f185eb28f55aa24f8fdcc16807080823f4526b4d8d752cdfa84a64ff"
 
 [[files]]
 file = "config/chopblueprints/schematics/clock_tower.litematic"
@@ -47186,7 +46763,7 @@ hash = "a7f4a7a09a3b33d6ce63bcda305d2a354e9e8a9e0ac6c1d66c864e90345c86ea"
 
 [[files]]
 file = "config/chopblueprints/schematics/fb_greenhouse.litematic"
-hash = "a90a76241b75561b76ee9d1aedbe3d35c83dff97c32b474bb055a1f2d8a74a33"
+hash = "fc04cf73d1d1fe600274ab8b527fc49acc562c5d94cc5ac2ae3b06420eb438e1"
 
 [[files]]
 file = "config/chopblueprints/schematics/fb_greenhouse2.litematic"
@@ -47194,11 +46771,11 @@ hash = "e411619d05d8de422d06767967376301c5f290dc1626a0e6586e3c3a40f0a854"
 
 [[files]]
 file = "config/chopblueprints/schematics/fb_kitchen_garden.litematic"
-hash = "1524bcc974b524aba7ca5b1460769eeaf283a35f9fa68f33c38cb3ca41b1da80"
+hash = "dc2f145e750365ad857e6ede41adbbf3d4360cdb1a7866185bfa52859b349101"
 
 [[files]]
 file = "config/chopblueprints/schematics/fb_kitchen_garden2.litematic"
-hash = "d2d0e80286076eb2dfc04054baeed03bc50c8bfb90a048193baa6175d9a5fa97"
+hash = "7dff44c62ae2231102f4e52d29f1e58650b080bacc33c75cf52139d46b634e3d"
 
 [[files]]
 file = "config/chopblueprints/schematics/fb_orchard.litematic"
@@ -47226,7 +46803,7 @@ hash = "3dc9a15d2e4655b8b680e8f1ffd690ce5973b9d83ecbfe81786ce232479e355e"
 
 [[files]]
 file = "config/chopblueprints/schematics/fc_root_cellar.litematic"
-hash = "0952e395ad7bbb8137710202bed9cd33fbcde10fab1f05cf8c3ae2f14a415031"
+hash = "a7b54635145e174082107ab8efeae9cd2341c95125a0ffccbb7bf95f2e1c0f0f"
 
 [[files]]
 file = "config/chopblueprints/schematics/fc_root_cellar2.litematic"
@@ -47427,6 +47004,7 @@ hash = "aab8b1b93e5a5b4d2d51865340626c427bf0591fa03929bf2d1c34bfd686123d"
 [[files]]
 file = "config/chopblueprints/schematics/wizard_tower.litematic"
 hash = "5ac2f5681d503b63d753e59cbca0435b12e53c79b648dbac5a259864ccc0d484"
+
 [[files]]
 file = "config/fancymenu/customization/chop_starlight_title.txt"
 hash = "7bc929fe0d12374e8649ff527fdc376e479578834f942d4dea037f3ffa99b944"
