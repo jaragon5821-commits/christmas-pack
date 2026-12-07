@@ -45449,11 +45449,6 @@ hash = "d8be004144c096531646cfab8eb73d0632e1c702c56fdceeb01570b8f3f83a1d"
 metafile = true
 
 [[files]]
-file = "mods/custom-shopfront-0.5.1.pw.toml"
-hash = "a702ff39c737e31811a6921478d5a91b7f90424d394050266b4c7d60f0b7d0ef"
-metafile = true
-
-[[files]]
 file = "mods/custom-chop-blueprints-0.4.1.pw.toml"
 hash = "04b0afa923a74c97b70cd231674907e550272505e7e4bf1851a8fa3a64ecb1d1"
 metafile = true
@@ -45485,7 +45480,7 @@ metafile = true
 
 [[files]]
 file = "mods/custom-festivity-0.10.10.pw.toml"
-hash = "ff1945f984ddee81b44c08cf09053cb3a9a71fba204e81f169f47acd0da14eda"
+hash = "27b5a416ac4eba6b3f120201c7ea1b02fdfcaeffb4e47713b57924d96baa480e"
 metafile = true
 
 [[files]]
@@ -45495,8 +45490,12 @@ metafile = true
 
 [[files]]
 file = "mods/custom-hearthkin-1.0.0.pw.toml"
-hash = "b3ebfe5f49dc61d0f97b302199a0b1a22d40929e0b92ed0db3484ebad6ec50f1"
+hash = "123045b6b389fd53e1bb56047d9e475e6c76c1abb7c85bbf2ce752c828297bdc"
 metafile = true
+
+[[files]]
+file = "mods/custom-shopfront-0.5.2.pw.toml"
+hash = "1160cc770b96f0142ab1fb31356591d7c52f6c2bb257a24076fa77619add2fe7"
 
 [[files]]
 file = "mods/custom-skyreins-1.2.3.pw.toml"

@@ -5,4 +5,4 @@ side = "both"
 [download]
 url = "https://raw.githubusercontent.com/jaragon5821-commits/christmas-pack/test/patched-jars/hearthkin-1.0.0.jar"
 hash-format = "sha512"
-hash = "82e63b762a8b6224f679f62adbc4ccf5fecb1494b07691ad904d55caa4c110a10df12878338763fa60af711da58fedd0f5a0f1d283965fc85bc378f8a9296bb4"
+hash = "7c5926e502b478cec9ff3ff36bc8ba1c05c06d8a01355e7900ef414aa5fa18c5a0dfdbd196129a6cb9859a9d0e5b39a6ca05453ade275c5fcec7a9b147517899"
