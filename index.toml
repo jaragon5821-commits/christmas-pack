@@ -4313,7 +4313,7 @@ hash = "56b092af0f0936019d62d47d5a16161b006c6acbfc1edc644ce83c9b8b9ae440"
 
 [[files]]
 file = "config/festivity-music.json"
-hash = "cd34f7f0d06f8cd9e8ff5d78fd158705e054213c60b65408b16277e7db66961e"
+hash = "625c6e839befb6acad8b551c717a215a012f0c64052b5024791edf976f911a77"
 
 [[files]]
 file = "config/flywheel-client.toml"
@@ -4373,7 +4373,7 @@ hash = "6af30248fcbe2416612e07eb5a70099e33b659e9a8e47ca6996debb471e2b571"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chopq_friends_family.snbt"
-hash = "a246a99513bead2ba9ebcccac4085c7507c2df96f768f41ea153ad9f6962e702"
+hash = "e69536455d19d00fc2f065fd84e9caf07ad1d7a575182972f0988b05eec7e440"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chopq_giants.snbt"
@@ -4386,6 +4386,10 @@ hash = "5d154fd9dd529d1218cd4992ed7314290dc3a8a023a387c905172a55b5951dca"
 [[files]]
 file = "config/ftbquests/quests/chapters/chopq_lost_books.snbt"
 hash = "4853801ddcd4f03a437ad480c03d14c524b385835bfadc4b923683b3f07e9b2f"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/chopq_market_days.snbt"
+hash = "8a5c5e3d9c8a831dd5d4481028c988a2339801462df4239bd9c1e12f3ed24e3a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chopq_powah.snbt"
@@ -4405,7 +4409,7 @@ hash = "7387482098e7f98e11389f6e185ec89ddd47829d7714d0e8df33118d10958b62"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chopq_start_here.snbt"
-hash = "3750eecddf58f67612a4d628cc8ff71531f70189ee75fcf2d28a940922995614"
+hash = "421c7fc8c42de4af8c843427f4f1e611aa9932fee565b47e68b2e38ea1773e3e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chopq_storage.snbt"
@@ -4473,7 +4477,7 @@ hash = "29d47ae6d733546ee2443b53597cb260bc70327d34cc7ef8491e66d3cb5500e0"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "154d9dfee544a3dc636dcabb486d571379bf97dd4e52da4156972bea1a099c11"
+hash = "80bc420448ed156acfd36eeed6d8ba4e5d77c2c3b6ead671844be03a6031af37"
 
 [[files]]
 file = "config/ftbquests-client.snbt"
@@ -5035,7 +5039,7 @@ hash = "026e73d58ab17b362317b5c5e9585700517cf0bceb21f076c3b5b91b5b146166"
 
 [[files]]
 file = "config/openloader/packs/21_Chops_Christmas_Music_RP.zip"
-hash = "3dbd59bf55458228099f1cf1e1181619c114fa9f26cd2e95b195b05a81dd3fe6"
+hash = "bc95a98b8e7c0a96e21dd116018a1e5989b9c7303310c6a55a8d4735df6f4b4c"
 
 [[files]]
 file = "config/openloader/packs/21b_Chops_Christmas_Music_Ambient_RP.zip"
@@ -5985,6 +5989,10 @@ hash = "e63fbc2d25ccd2d86eb887562d3f5f544dadcb75b0c68dd7cc152f7197a1e2d7"
 file = "diorama/config.json"
 hash = "3c222390a1b9af080636868971d273f6675ab7602fcaccd2b15a82bd2f446767"
 preserve = true
+
+[[files]]
+file = "index.toml"
+hash = "1f937ea54966db743ff3f01938bd96041e652d3867eda8302b6e663f1f685d79"
 
 [[files]]
 file = "kubejs/assets/chop/blockstates/advent_calendar.json"
@@ -42455,6 +42463,10 @@ file = "kubejs/assets/chopxmas/guides/chopxmas/handbook/keys/graphics.md"
 hash = "b97eec8daceed65d25cf074d5190c70f54f49be9d2a0279de7767ab6fe8877a2"
 
 [[files]]
+file = "kubejs/assets/chopxmas/guides/chopxmas/handbook/keys/hearthkin.md"
+hash = "6b61c0635de386ee0772d172f2ee122fc88fcb796d2ce900e0c97abbeb9c73c3"
+
+[[files]]
 file = "kubejs/assets/chopxmas/guides/chopxmas/handbook/keys/index.md"
 hash = "f97fc5aa37c4150f3270a5c48f567bacfb4bc1ca59be050684361bff9a34cf17"
 
@@ -42472,7 +42484,7 @@ hash = "e951e02ad8ce1639e685949ecbc8b76d7bc373b2a1cf38ef1d2842816c8d2e6e"
 
 [[files]]
 file = "kubejs/assets/chopxmas/guides/chopxmas/handbook/keys/map.md"
-hash = "798a40f0b22e61110a2214f57a7811c0ef5babdc724c0d791a4aa9d6485901f2"
+hash = "9e60302c9279f511b7100b0ef6dadb064493eebbf9c900ec9d9848267bbd1784"
 
 [[files]]
 file = "kubejs/assets/chopxmas/guides/chopxmas/handbook/keys/mining.md"
@@ -42500,7 +42512,7 @@ hash = "22dd1e04694bb07274fee5cdaea240eb4965310d49f884ffe911e8e1185fcc5c"
 
 [[files]]
 file = "kubejs/assets/chopxmas/guides/chopxmas/handbook/start/colony.md"
-hash = "693133669855c64fe09468d5db100dd6c6083514723ad5a4fc43cf5a181d646a"
+hash = "e35750541251d26721aef1752f0a9406ca52d70fcdf4b400617db5e048a61e6e"
 
 [[files]]
 file = "kubejs/assets/chopxmas/guides/chopxmas/handbook/start/decorating.md"
@@ -42516,7 +42528,7 @@ hash = "d2d54c7e62ec79e3cea86f2a1e030efd1cc2b3f9d00a4eb2cd56956ff08e138a"
 
 [[files]]
 file = "kubejs/assets/chopxmas/guides/chopxmas/handbook/start/handy.md"
-hash = "8f5df588f3e6f1640a186ec304a0391b600b64ae0a4de267e037278d4d9a280f"
+hash = "33b3a6c019989aab9bbb77352ad7a0a42c8921b31b7f4d36a4a2e6c339f2087f"
 
 [[files]]
 file = "kubejs/assets/chopxmas/guides/chopxmas/handbook/start/index.md"
@@ -42536,15 +42548,19 @@ hash = "0e02892b0b819f61eb95d8e19244a65656bc175d1714ee295923cf7a921e1d95"
 
 [[files]]
 file = "kubejs/assets/chopxmas/guides/chopxmas/handbook/start/travel.md"
-hash = "0ae3812c6da969188ac3ae40e35bdf81690bab2cf20df7d316b40d344c8ef2f9"
+hash = "1d98d787cabd0450964d55467013757fbdb282545686975e96fc2c0cda5f6e8c"
 
 [[files]]
 file = "kubejs/assets/chopxmas/guides/chopxmas/handbook/systems/buddies.md"
 hash = "9b038624cab0f930ad5df36753cdbc1468c4d9dd9cfcfa5d1b6e22a46449e9c8"
 
 [[files]]
+file = "kubejs/assets/chopxmas/guides/chopxmas/handbook/systems/builder_cannon.md"
+hash = "eb5af42a7be2883661425c29a575282cca01ad75eada64ace977c2ce7275f928"
+
+[[files]]
 file = "kubejs/assets/chopxmas/guides/chopxmas/handbook/systems/candle_of_vigil.md"
-hash = "d1ecd95cb987b50e1342010773b8815d6fea49730e14432878e9fcd16770f021"
+hash = "da780c6b562d23acb4f57b6092bc6e3cd71df54a2b91dc23a4693bd44291f1bf"
 
 [[files]]
 file = "kubejs/assets/chopxmas/guides/chopxmas/handbook/systems/colonybucks.md"
@@ -42559,20 +42575,28 @@ file = "kubejs/assets/chopxmas/guides/chopxmas/handbook/systems/index.md"
 hash = "2fe3e328662eae0ee7d0fce695e7292a149078c7093f93e6da705e83a700dd70"
 
 [[files]]
+file = "kubejs/assets/chopxmas/guides/chopxmas/handbook/systems/merchants.md"
+hash = "74b0115eda734bf1d632cbb1a86052731bfc0300d7057978871eefb2a00f8835"
+
+[[files]]
 file = "kubejs/assets/chopxmas/guides/chopxmas/handbook/systems/santy_claws.md"
-hash = "6807a8be3b08207d31b74b7df8007953183d0931d7cb5a2234bf3d306b2e7191"
+hash = "d17418f01eb1313170c00c5646159663e87d734951eeb57548f01d7c28c90a86"
 
 [[files]]
 file = "kubejs/assets/chopxmas/guides/chopxmas/handbook/systems/shops.md"
-hash = "47797d8c8e70db354da81a9c83cae90586dea0b106f881124b53fe363b9b4ca5"
+hash = "aea94f666bc3be3cbdc357a1f8914ed642740b21e2f99991402a10105c6fc51a"
 
 [[files]]
 file = "kubejs/assets/chopxmas/guides/chopxmas/handbook/systems/spell_schools.md"
-hash = "3cd3d7013fecf7c9e4724241ead1448af562c576f86f3151533123dac8332054"
+hash = "b295acc0370a8a42b26e985e342a5477e789dff3558e1bdac09e606b60c3d25b"
 
 [[files]]
 file = "kubejs/assets/chopxmas/guides/chopxmas/handbook/systems/star_silver.md"
-hash = "32fb8af04707944247d08ae837018f5a66a4a7985b63e56af9362d436f041760"
+hash = "443fb09f36ff26648259e0a025476a774a7aac78a8bc01fe9cc1e67c79c3b598"
+
+[[files]]
+file = "kubejs/assets/chopxmas/guides/chopxmas/handbook/systems/too_jolly.md"
+hash = "bec6811119cc9bcb3fdb52a62e8ff48fe853e49913f8f06daf3ed4ef1b0d66f6"
 
 [[files]]
 file = "kubejs/assets/chopxmas/guides/chopxmas/handbook/systems/town_planner.md"
@@ -42583,12 +42607,16 @@ file = "kubejs/assets/chopxmas/guides/chopxmas/hearthkin/bond.md"
 hash = "df8110dee26588b92bfdd5f2bcda40f144841d6660e5763109c9e239975708da"
 
 [[files]]
+file = "kubejs/assets/chopxmas/guides/chopxmas/hearthkin/compass_feeder.md"
+hash = "c251678290b0485c6f78b51dc00e844b5e176478324b8b4857d5eaab82b4bd37"
+
+[[files]]
 file = "kubejs/assets/chopxmas/guides/chopxmas/hearthkin/field_guide.md"
 hash = "258afdb8ccb2f272cf6c919ef45ab1e0c7c5b4148e9748525b2f6ba429025500"
 
 [[files]]
 file = "kubejs/assets/chopxmas/guides/chopxmas/hearthkin/index.md"
-hash = "20c3dd0a9413aa9c8a256bab3b71ad4332aebf1de0ec8eacf7bb18e69b381f09"
+hash = "7415509c8ec656993d3a5c1dc71d522181cb1b4d5445ea4cc572a76085f5ffd6"
 
 [[files]]
 file = "kubejs/assets/chopxmas/guides/chopxmas/hearthkin/kindness.md"
@@ -42636,7 +42664,7 @@ hash = "e8c529615938124c577d965871ff4556b523b2947ede8783c67be097aab65a86"
 
 [[files]]
 file = "kubejs/assets/chopxmas/guides/chopxmas/townwright/stuck.md"
-hash = "86e6b765f5d0860d594d157c8fece294f30b6f5f5b5f9a2f8cd592ab7bcd8b88"
+hash = "fe559db33fb517de42111f7f5333842cd89a880cf5623276c80eddcc6221a9df"
 
 [[files]]
 file = "kubejs/assets/chopxmas/guides/chopxmas/townwright/styles.md"
@@ -42792,7 +42820,7 @@ hash = "46db9c45ea37f0715e1d72dd9ba132a47ca888a463de19f2d2bfd9b1b6305c0e"
 
 [[files]]
 file = "kubejs/assets/chopxmas/tips/tip_31.json"
-hash = "cfa10054700d2a2bfa128c8bde75fb7e062a44c8072c23585152c2e797c096d0"
+hash = "db77dd3d9d4141b99f1c0e5c852aa9ab39227f8ae7030e06eccefc7d1701098c"
 
 [[files]]
 file = "kubejs/assets/chopxmas/tips/tip_32.json"
@@ -42812,7 +42840,7 @@ hash = "f7aa6c4b6bb0006d16337a7aec70451bd714530aeb29ab4bc8082ccc1f2a8ed1"
 
 [[files]]
 file = "kubejs/assets/chopxmas/tips/tip_36.json"
-hash = "fc5bf379447929362494f6aa61d4dc0360a1b610ca45b29b6fdc1bada2afae30"
+hash = "96d01e2799434cbb484a9aef70078af07ff2fa99a3f3706ce300b9b5ead32e8c"
 
 [[files]]
 file = "kubejs/assets/chopxmas/tips/tip_37.json"
@@ -42837,6 +42865,30 @@ hash = "f0238dabc0a3ea51bbee7225ea16e6d92281c01ba53620691d794eca7ef3a06b"
 [[files]]
 file = "kubejs/assets/chopxmas/tips/tip_42.json"
 hash = "ad87aa88991fc2db26844106c9ffa5bcb5e1299d975ca9885bde6aaf00a20022"
+
+[[files]]
+file = "kubejs/assets/chopxmas/tips/tip_43.json"
+hash = "a64f7edd456f0111393d5fd1c7d7051fb5d9da886ce9926d678c159b961350a7"
+
+[[files]]
+file = "kubejs/assets/chopxmas/tips/tip_44.json"
+hash = "1b2a2139261a6ee69341be7d8f90519d3a05286e9de99c5a53b7ae7838b75ea1"
+
+[[files]]
+file = "kubejs/assets/chopxmas/tips/tip_45.json"
+hash = "163727fee3f94b2aa05a7ec47d7c4ca6c74b0cc2e8ce6c3e4fb08dba42eadb97"
+
+[[files]]
+file = "kubejs/assets/chopxmas/tips/tip_46.json"
+hash = "f0e4169483a70dbcf141b77d0be59b28a5315508a4a03005234891c00dfc6d23"
+
+[[files]]
+file = "kubejs/assets/chopxmas/tips/tip_47.json"
+hash = "5e8c9b504b615f23e798d24d92005dc3d99b399fa431006637c4bc8a6aff0dbe"
+
+[[files]]
+file = "kubejs/assets/chopxmas/tips/tip_48.json"
+hash = "64270f02bd56b2c22313d44b4246445370240f6d4f012035e5662f8828ad272f"
 
 [[files]]
 file = "kubejs/assets/colonyautopilot/guides/colonyautopilot/guide/autopilot-features.md"
@@ -43053,6 +43105,10 @@ hash = "d8d5e360b7664ba24730e873fbd20928e7c91aaac65e82a598617a30cbf5a536"
 [[files]]
 file = "kubejs/client_scripts/chop_item_tooltips.js"
 hash = "3899b748610b76af6e89b3beb186cb73c56e45aca389f8ef9d5e8e37769ea37d"
+
+[[files]]
+file = "kubejs/client_scripts/chop_jei_info.js"
+hash = "75af2be6557167b14bc0f145cec5793d6bff5d82b33d9d7b2f7c7e2e7938b2c5"
 
 [[files]]
 file = "kubejs/client_scripts/chop_keys_atlas.js"
@@ -44815,6 +44871,10 @@ file = "kubejs/server_scripts/chop_festivity_pets.js"
 hash = "a8667365b2de321f3ec98bf6c6fa1c4aac8f299d89c47f45cb32bed7e5c9263e"
 
 [[files]]
+file = "kubejs/server_scripts/chop_handbook_recipe.js"
+hash = "c0c5a2f9d8a4c3c6e96c76a2ec3c5132623244011dc847c31af7751d04f8dfa0"
+
+[[files]]
 file = "kubejs/server_scripts/chop_holemaker_guard.js"
 hash = "d43937904c50ed7c2b4c7fa08ea0b0bf18c151352cbe34634a607ad121d6c1b0"
 
@@ -44884,11 +44944,11 @@ hash = "b249e38c6bc0ef6bcd1d8eb63999e650993ca9c698f10587bc0b277987487456"
 
 [[files]]
 file = "kubejs/server_scripts/chop_via_romana_paths.js"
-hash = "7b56ab39cb7b35ae66ae9c1490bb0ad845549a8dfc6b83c411bb07c1bd87d423"
+hash = "212e6041b8b34ab1f94b9b657eb9897d97d752c9e0d0b3f7aa78e85969199af1"
 
 [[files]]
 file = "kubejs/server_scripts/chop_whats_new.js"
-hash = "843552267457a0bc8cff12941c61f71bdd6020860c493b012668cb9d2a2f7f84"
+hash = "54eb177a1660fbb8a5ee336baac0a21cff3907a888a8176e14af2215451ad46e"
 
 [[files]]
 file = "kubejs/server_scripts/chop_winter_cycle.js"
@@ -44924,7 +44984,7 @@ hash = "84edab40cb6cf9b3b6289a4b67f3a2d33461d8d29972e845e12efc14c30d5227"
 
 [[files]]
 file = "kubejs/server_scripts/festivity/festivity_phase2.js"
-hash = "cb514a0471f46f9b90ce933d8df69666ef70ac4c58c3fc92f6f701cebff349b3"
+hash = "0551905a9ae0c2f020d1d4ac902271cf176e30d679cdafdbc0885c19fab34148"
 
 [[files]]
 file = "kubejs/server_scripts/festivity/festivity_phase3.js"
@@ -44936,7 +44996,7 @@ hash = "f5bcf6ea6fbbb5da1f26144fd09b8551df9d9e6fa7717d404f1de83b8282f3e1"
 
 [[files]]
 file = "kubejs/server_scripts/festivity/festivity_phase5.js"
-hash = "d89cecd28aef6f13eb81eef055a56e3cf47806c9b9577ee0046eef0f36324127"
+hash = "b8455b19caa86aee8b195f3688de9f8df00dbd384c15c062788ca17504c5065f"
 
 [[files]]
 file = "kubejs/server_scripts/festivity/festivity_quests.js"
@@ -46660,6 +46720,10 @@ hash = "efac3921e521b6127afb58dcc8c7c68b7216bbf277d68f054f9ca42fb54b6f12"
 preserve = true
 
 [[files]]
+file = "pack.toml"
+hash = "02f3d0206dda4c387cf8481dd428c39a99f26d6749b47518305c6c1952595b54"
+
+[[files]]
 file = "shaderpacks/ComplementaryReimagined_r5.9.3 + EuphoriaPatches_1.10.5.txt"
 hash = "8bdb06fc2444abdb0a7ac2f413875ff2dc342a2603241e7829e3ef6840f7974d"
 preserve = true
@@ -46678,7 +46742,7 @@ hash = "fcf8a341a1a61978c6e2e018f4070b86a65d8ff36ecf1e781af6a1e121ac059a"
 
 [[files]]
 file = "kubejs/assets/chopxmas/guides/chopxmas/handbook/start/flying.md"
-hash = "c0f9f9ed806ebd208699abeb51cdb8902bb3e1f831edfb69f448d762a17291aa"
+hash = "d3bf52397719e4a126ca8b67c2d4d5559b2b339f553f693b28c6730da363d6ca"
 
 [[files]]
 file = "mods/climbing-claws.pw.toml"
