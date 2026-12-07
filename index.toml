@@ -3338,7 +3338,7 @@ hash = "a1bdbd84f5af95c2de06cb8e8d05a9b34595a2f8bffc8a34590e605ac66f3eb9"
 
 [[files]]
 file = "config/bcc-common.toml"
-hash = "8c36a35feb4d562392ccffeaab8b4579b7cede78d20816db30f55c344942f694"
+hash = "f326c4ca9eddb3a343bb6c4e4107a42dde8ac6847da3c59c60c8738f49e58f3d"
 
 [[files]]
 file = "config/better-advanced-tooltips-client.toml"
