@@ -121,7 +121,7 @@ ServerEvents.tick(event => {
   // dawn cleanup: our minions never outlive the night
   if (!night && d.getBoolean('p2_night')) {
     d.putBoolean('p2_night', false);
-    Q.cmd(server, 'kill @e[tag=fest_minion,tag=!fest_claws]');
+    Q.cmd(server, 'kill @e[tag=fest_minion,tag=!fest_claws,tag=!fest_friend,tag=!fest_pet]');   // X-04/X-06 12-07: player allies (fest_friend) and pets survive the dawn cleanup
     clawsLeave(server, 'dawn');
     d.putBoolean('p2_clawsTonight', false);
     // mod 0.7.0 command; harmless Unknown command on older jars (silent)
@@ -142,7 +142,7 @@ ServerEvents.tick(event => {
     let y = surfaceY(p.level, Math.floor(x), Math.floor(z));
     if (p2waveOverWater(p, x, y, z)) continue;   // 11-12: no wave or bell at sea / while boating (live test 2)
     for (let m of list) for (let i = 0; i < m.n; i++) summon(server, m.id, x + rnd(-2, 2), y, z + rnd(-2, 2), m.name, m.tags, m.nbt);
-    Q.cmd(server, 'playsound minecraft:block.bell.use master ' + p.username + ' ' + Math.floor(x) + ' ' + Math.floor(y) + ' ' + Math.floor(z) + ' 0.5 0.6');
+    // X-06 12-07: wave bell removed (boss rule: custom bells are silent)
   }
   // Santy Claws at midnight on Claws Night
   if (band.id == 'clawsnight' && !d.getBoolean('p2_clawsTonight') && evNight) {
