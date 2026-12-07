@@ -2323,6 +2323,12 @@
 	]
 	quest.34057A5E5F000006.quest_subtitle: "A full Northstar set"
 	quest.34057A5E5F000006.title: "Guiding Star"
+	quest.34057A5E5F3B4AE6.quest_desc: ["Tame or befriend your first animal pet. Get a &6Pet Treat&r into the right paws and be patient."]
+	quest.34057A5E5F3B4AE6.title: "First Friend"
+	quest.34057A5E5FEBC8D4.quest_desc: ["Some wild animals are rarer than they look. Win one over and make it yours."]
+	quest.34057A5E5FEBC8D4.title: "Something Rare"
+	quest.34057A5E5FEF99DA.quest_desc: ["Bonds grow with time and care. Keep looking after one pet until it counts you as kin."]
+	quest.34057A5E5FEF99DA.title: "Kin"
 	quest.341E64D86C318400.quest_desc: ["A seasonal classic."]
 	quest.341E64D86C318400.title: "Eggnog"
 	quest.350ED68F4D3729FA.quest_desc: ["The &62x2&r and &63x3&r picture windows show one big picture across the whole square. They line up to the world grid, so shuffle your square a block if the picture looks cut."]

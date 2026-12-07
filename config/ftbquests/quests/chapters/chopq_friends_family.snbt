@@ -929,5 +929,65 @@
 			x: 12.21d
 			y: 1.0d
 		}
+		{
+			dependencies: ["34057A5E5B3E0059"]
+			icon: {
+				id: "minecraft:lead"
+			}
+			id: "34057A5E5F3B4AE6"
+			rewards: [{
+				id: "34057A5E5FDD485F"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				advancement: "hearthkin:first_pet"
+				criterion: ""
+				id: "34057A5E5F365DCE"
+				type: "advancement"
+			}]
+			x: -3.63d
+			y: 15.9d
+		}
+		{
+			dependencies: ["34057A5E5F3B4AE6"]
+			icon: {
+				id: "minecraft:red_bed"
+			}
+			id: "34057A5E5FEF99DA"
+			rewards: [{
+				id: "34057A5E5F16D015"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				advancement: "hearthkin:kin"
+				criterion: ""
+				id: "34057A5E5FCA7921"
+				type: "advancement"
+			}]
+			x: -1.9d
+			y: 15.9d
+		}
+		{
+			dependencies: ["34057A5E5F3B4AE6"]
+			icon: {
+				id: "minecraft:golden_apple"
+			}
+			id: "34057A5E5FEBC8D4"
+			rewards: [{
+				id: "34057A5E5F22CF4D"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				advancement: "hearthkin:rare_tamed"
+				criterion: ""
+				id: "34057A5E5FC951B7"
+				type: "advancement"
+			}]
+			x: -0.17d
+			y: 15.9d
+		}
 	]
 }
