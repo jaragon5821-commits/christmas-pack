@@ -572,7 +572,6 @@
 		"Proximity voice chat is built in: people nearby hear you."
 		"[\"\",\"Pick your microphone in \",{\"keybind\":\"key.voice_chat_settings\",\"color\":\"gold\"},\". Mute with \",{\"keybind\":\"key.mute_microphone\",\"color\":\"gold\"},\".\"]"
 		"[\"\",\"Make a group call with \",{\"keybind\":\"key.voice_chat_group\",\"color\":\"gold\"},\".\"]"
-		"[\"\",{\"text\":\"(no key yet: set one)\",\"color\":\"gray\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/chopkeys voicechat\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"Opens Keybind Atlas\"}}]"
 	]
 	quest.34057A5E50F7ECF0.title: "Talk to Each Other"
 	quest.34057A5E50F9C41F.quest_desc: ["That's the basics. Head to &fThe Long Winter&r chapter for the main story, or &fChop's Christmas&r to start decorating."]
