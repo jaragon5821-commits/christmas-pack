@@ -5654,7 +5654,6 @@ hash = "b627c4456e6fa0bc4b5f85e2f1cd949faedae3cb9afdaf2a5f52e6f3b6ae1f01"
 [[files]]
 file = "config/sodium-options.json"
 hash = "ef3242a314c4311b64b88ce016acea790d42a35f7c81f0a02934841e64efcda1"
-preserve = true
 
 [[files]]
 file = "config/softimprints/softimprints-client.toml"
@@ -5947,7 +5946,6 @@ preserve = true
 [[files]]
 file = "config/voicechat/voicechat-client.properties"
 hash = "896f2bf5445be66592d10ad3467fa5832841256f5107abee81185a8072780bb2"
-preserve = true
 
 [[files]]
 file = "config/voicechat/voicechat-server.properties"
@@ -5989,10 +5987,6 @@ hash = "e63fbc2d25ccd2d86eb887562d3f5f544dadcb75b0c68dd7cc152f7197a1e2d7"
 file = "diorama/config.json"
 hash = "3c222390a1b9af080636868971d273f6675ab7602fcaccd2b15a82bd2f446767"
 preserve = true
-
-[[files]]
-file = "index.toml"
-hash = "1f937ea54966db743ff3f01938bd96041e652d3867eda8302b6e663f1f685d79"
 
 [[files]]
 file = "kubejs/assets/chop/blockstates/advent_calendar.json"
@@ -46718,10 +46712,6 @@ metafile = true
 file = "options.txt"
 hash = "efac3921e521b6127afb58dcc8c7c68b7216bbf277d68f054f9ca42fb54b6f12"
 preserve = true
-
-[[files]]
-file = "pack.toml"
-hash = "02f3d0206dda4c387cf8481dd428c39a99f26d6749b47518305c6c1952595b54"
 
 [[files]]
 file = "shaderpacks/ComplementaryReimagined_r5.9.3 + EuphoriaPatches_1.10.5.txt"
