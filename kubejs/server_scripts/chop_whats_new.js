@@ -1,21 +1,18 @@
-// chop_whats_new.js v0.1.2 (Sleigh, 2026-11-18) - "What's new" note, shown ONCE per pack update to each player on login.
-// Edit WN_VERSION and WN_LINES at each install. A player who has seen this version is not shown it again.
+// chop_whats_new.js v0.2.0 (wreath fix batch B, row Q-05, 2026-12-07) - "What's new" note, shown ONCE per pack update to each player on login.
+// Edit WN_VERSION and WN_LINES at each release (and add the CHANGELOG.md entry). A player who has seen this version is not shown it again.
 // Chat only (no screen, no client mod), so it works the same on LAN, e4mc and the server.
-const WN_VERSION = '2026.11.19-2'
-// Lines below are for Festivity 0.10.10 r3 (launch jar). If the install falls back to 0.10.7 r4, use the FALLBACK list instead.
+// WN_VERSION must match pack.toml's version. If the integrator bumps the pack version for the next release, bump this too.
+const WN_VERSION = '2026.12.07-01'
+// Lines are the 12-03 "Market Days" update (never shown in game before) plus the Handbook pages added since.
 const WN_LINES = [
-  'Festivity 0.10.10: animals with personalities; tame the Sea Otter, Hedgehog, Frostpuff and the field mouse',
-  'Advent doors, presents rework, frozen drinks and new food icons',
-  'Red Kitchen: red chile crop and feast pots (find its Lost Book)',
-  '21 new Immersive Melodies instruments, plus carol melodies',
-  'Zone music has its own volume slider; big events get intro screens',
-  'Santy Claws only arrives after the crash event',
-  'New quests: Winter Pantry, Claws\' Deal',
-  'Blueprint Board: craft the Builder Elf to build your blueprints for you',
-  'AutoTorch!: toggle it with its keybind (Controls menu)'
+  'New title screen: northern lights and a falling star',
+  'Traveling merchants visit towns with their own pop-up stalls (Call Horn, Market Banner)',
+  'Town Days: Snowball War, Ornament Hunt, Gingerbread Bake-off and the Starlit Market',
+  'Shops: buy a ready-made shop with a Shop Deed, run one with a co-owner, and stock the Builder\'s Supply',
+  'New Pet Compass to find your pets, and a Feeder Bowl for small ones',
+  'Something has been causing trouble around town',
+  'Handbook: new pages on merchants, shops, the Builder Cannon and more. Lost your Handbook? A book and a snowball craft a new one'
 ]
-// FALLBACK (0.10.7 r4): 'Festivity 0.10.7: Advent doors, presents rework, frozen drinks, new food icons', 'Santy Claws is locked until the crash event',
-//   'New quests: Winter Pantry, Claws\' Deal', 'AutoTorch!: toggle it with its keybind (Controls menu)'
 const WN_CHANGELOG = 'https://github.com/jaragon5821-commits/christmas-pack/blob/test/CHANGELOG.md'
 PlayerEvents.loggedIn(event => {
   let p = event.player
@@ -31,4 +28,4 @@ PlayerEvents.loggedIn(event => {
     })
   } catch (e) { console.warn('[chop whatsnew] ' + e) }
 })
-console.info('[chop whatsnew] v0.1.2 version ' + WN_VERSION + ', ' + WN_LINES.length + ' lines')
+console.info('[chop whatsnew] v0.2.0 version ' + WN_VERSION + ', ' + WN_LINES.length + ' lines')
