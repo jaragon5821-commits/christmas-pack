@@ -15,7 +15,7 @@
     "tickWeatherAsync": true,
     "deferredTextureTick": true,
     "failPerSecLimit": 5,
-    "failBehavior": "RAISE_CRASH",
+    "failBehavior": "MARK_AS_SYNC",
     "suppressCME": false,
     "syncAnimationClasses": [
       "net.pixelbank.burnt.block.BurntGrassBlock"
