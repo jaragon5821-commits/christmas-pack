@@ -40,4 +40,4 @@ Christmas ruins, giant statues, lost camps, wrecks and dungeons wait out in the 
 
 ## Playing together
 
-Voice chat works near other players. Teams, party claims and shared waypoints help groups play side by side.
+Voice chat works near other players. Teams, party claims and shared waypoints help groups play side by side. Claims now follow your FTB Team: if a friend's claim does not let you in, check that you are both on the same team.
