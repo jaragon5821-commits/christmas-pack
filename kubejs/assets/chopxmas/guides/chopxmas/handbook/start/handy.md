@@ -17,3 +17,5 @@ navigation:
 * **Backpacks:** Sophisticated Backpacks hold far more than your pockets, and can be upgraded.
 * **Iron Furnaces:** faster furnaces. Craft one, or upgrade a furnace you've already placed.
 * **Your own loot:** every player gets their own loot from each chest, so nobody empties a chest before you get there.
+* **Getting home:** `/sethome` and `/home`, `/back`, `/tpa <player>`, `/spawn`, `/rtp`. See **Getting Around**.
+* **Lost your Handbook?** Put a book and a snowball together in the crafting grid for a new one.

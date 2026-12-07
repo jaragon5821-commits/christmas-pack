@@ -43,3 +43,44 @@ Too busy to stand at the till? Hire help.
 * Only the shop's owner can hire.
 
 Wages stay in town: villagers spend them back in the shops. Spending emeralds in town also makes your shop better known.
+
+## Co-owners
+
+Run the shop with a friend. Stand inside the shop and type:
+
+* `/shopfront coowner add <player>`
+* `/shopfront coowner remove <name>`
+* `/shopfront coowner list`
+
+A shop can have up to 4 co-owners. They can do everything you can, except take the shop down or change the co-owners. Payments and reputation still go to you.
+
+## Why is nobody coming?
+
+Stand in your shop and type `/shopfront why`. It tells you what is missing or putting customers off.
+
+## Builder's Supply
+
+Switch the Ledger's shop type to **Builder's Supply** to sell building blocks. Customers pick from your shelves and check out at the till. As the shop grows it can stock rarer blocks, and your town's builders shop there too.
+
+<ItemImage id="shopfront:supply_crate" scale="2" />
+
+* Place a <ItemLink id="shopfront:supply_crate" /> inside, then right-click it to order materials. Orders can be made in house, and are ready to collect at a <ItemLink id="shopfront:pickup_crate" /> within about a day.
+* **Workshops make the goods:** the <ItemLink id="shopfront:kiln" />, <ItemLink id="shopfront:masons_bench" />, <ItemLink id="shopfront:parts_bench" /> and <ItemLink id="shopfront:joiners_workshop" /> (furniture). An order waits if its workshop is missing, and says so.
+* **Line Belts:** run <ItemLink id="shopfront:line_belt" /> from a Supply Crate to a workshop and that workshop works 25% faster. A belt line that is too long doesn't count.
+
+## Trinket Shop
+
+Show odd and rare things in a <ItemLink id="shopfront:curio_cabinet" />. A wide, changing mix sells best. Sometimes a collector asks about one kind of thing and pays double for it.
+
+## A ready-made shop: Shop Deeds
+
+<ItemImage id="chopblueprints:shop_deed" scale="2" />
+
+A **Shop Deed** is a shop that is already built and paid for. The **Shop Broker**, a rare merchant, sells them: a builder's supply, a general store, a restaurant or a trinket shop, each in two styles. He also sells a few helpers for shop owners. He only visits along with the other merchants (see **Merchants & Town Days**), and you can buy one deed per visit.
+
+1. Use the <ItemLink id="chopblueprints:shop_deed" /> on open ground. A see-through preview shows where it will stand.
+2. Move it with the arrow keys, raise or lower it with Page Up and Page Down, and turn it with **R**.
+3. Press **Enter** to place it, or **Backspace** to cancel.
+4. Place your own **Shop Ledger** inside. You are the owner, and the shop's floor is marked for you.
+
+Nothing is broken to make room. Whatever is in the way is skipped.

@@ -1,5 +1,60 @@
 # Changelog
 
+## 2026.12.07-01
+- Silent hotfix: the Emerald Lasso now works on villagers (sign a Contract first), plus the 12-04 fixes below
+
+## 2026.12.04-01
+- Silent hotfix: juniper berries much easier to find, Advent Calendar missed days can be opened, pet play-tap fix, restaurant order message and longer patience for big orders
+
+## 2026.12.03-01 (Market Days)
+- New title screen: northern lights and a falling star
+- Traveling merchants now visit towns with their own pop-up stalls; the Call Horn and Market Banner are sold by one of them
+- Town Days: Snowball War, Ornament Hunt, Gingerbread Bake-off and the Starlit Market can come to town
+- Shops: Shop Deeds (ready-made shops from the Shop Broker), shop co-owners, and new furniture and Line Belts at the Builder's Supply
+- New Pet Compass to find your pets
+- Something has been causing trouble around town
+- Smoother creature walking, freshly shaded item icons, and lots of fixes
+
+## 2026.12.01-01 (The Big One)
+- Shops: Builder's Supply (stock building blocks; colony builders shop there), Trinket Shop with the Curio Cabinet, a separate customer purse for each shop
+- You get a notice if one of your pets dies, even while you are offline
+- Towns: plaza and road layout tidy-up, snow toggle, supply camps
+- Builder Cannon: ghost preview before placing, and a printable materials sheet the shops can read
+- Longer days: 30 minutes of day and 30 of night
+- Botany Pots support and new builds for towns
+
+## 2026.11.28-01
+- Plaza towns reworked: towns grow around their plaza much more neatly
+- Smoother flying: let go mid-flight and your mount holds a steady glide, and some can fly you home by themselves
+- Some pets have learned new tricks for the friends they trust most
+- Lots of fixes for flying creatures
+
+## 2026.11.25-02
+- Better streets: levelled with ramps, walls and proper steps, and road crews shovel snow
+- Fire squad: towns with a Barracks send their road crew to put out fires
+- Owners can redraw their streets or start the town over from the Town Board (both ask twice first)
+- Climbing Claws: hold them in your off hand to climb walls
+- Lost letters from tired paper cranes, event music, and a "Today" page in the Festive Book
+
+## 2026.11.24-04
+- Emeralds replace ColonyBucks (old Bucks swap for 4 emeralds each at the Town Hall Exchange)
+- Town styles (Structure, Balanced or Nature), road crews shovel snow, burning buildings are no longer rebuilt mid-fire
+- Shop staff: hire a Clerk, Stocker or Cook and pay them in emeralds
+- 50+ new festive foods and new builds for the Blueprint Board
+- Pets have more personality: new idle moves, and they eat at the Pet Feeder
+- Star Silver gear has its own quest path; new players get a welcome letter and a compass that points to Kindlewick
+
+## 2026.11.24-03 (and 11-24-01, 11-24-02)
+- Towns: road workers build roads and bridges block by block, main streets cross water up to 12 blocks wide, Red Alert makes colonists run for cover, a "Call the crew back" button on the town board
+- Restaurants are open: Menu Boards, Ticket Rail, Ticket Spike, Specials Stand; customers queue behind the till; food cooked in the shop is Fresh for 5 minutes; "Ready to open" checklist on the Ledger
+- Animals have personality titles and first impressions, a Pet Feeder, a Field Guide makeover, redone animations, and some dance to a jukebox
+- Forgematica's keys moved off M to J
+
+## 2026.11.23 (11-23-1 to 11-23-10)
+- Hearthkin r29 to r30 (pet orders key, more animal behaviour), Festivity 0.10.17 to 0.10.22 (pet-bed respawn and fixes)
+- Townwright chop.63 and chop.64 (supply camp reclaim, town edge on the map)
+- New village houses, Weeping Witch v3, Carry On 0.2.0, RoadWeaver roadside cut, a fixed Christmas village style pack
+
 ## 2026.11.22-2
 - Festivity 0.10.15 (Train Y): the crash event now finds a landing spot on its own (looser limits, smarter search), boar bluff crash fixed, raider spells no longer hit colony folk
 - Hearthkin r23b, Townwright chop.61

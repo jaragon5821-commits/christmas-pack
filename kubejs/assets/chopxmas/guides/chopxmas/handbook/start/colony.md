@@ -14,3 +14,7 @@ Place a **Town Hall** and your town is born. Your citizens do the building, with
 * Your citizens have names, moods and families. Fill their requests and keep them fed and happy.
 
 The **Colony Life** and **Town Builder** quest chapters walk you through the first huts. The **Townwright Guide** in your Bookbag explains the Planning Board, roads, walls and plots.
+
+## Friends from the village
+
+**Sneak and right-click** a villager friend (an MCA villager) to invite them into your colony. A screen opens where you can hire them as a colonist. They keep their hearts and their family. Travelers at the tavern can be hired too.

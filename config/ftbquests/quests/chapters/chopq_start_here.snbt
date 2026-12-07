@@ -1,5 +1,5 @@
 {
-	default_hide_dependency_lines: true
+	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "chopq_start_here"
 	group: ""
@@ -75,7 +75,7 @@
 			y: 4.53d
 		}
 		{
-			dependencies: ["34057A5E50EA68C2"]
+			dependencies: ["34057A5E50C05383"]
 			icon: {
 				id: "minecraft:tripwire_hook"
 			}
@@ -423,7 +423,7 @@
 			y: -0.69d
 		}
 		{
-			dependencies: ["34057A5E50815B49"]
+			dependencies: ["34057A5E50C05383"]
 			icon: {
 				id: "minecraft:written_book"
 			}

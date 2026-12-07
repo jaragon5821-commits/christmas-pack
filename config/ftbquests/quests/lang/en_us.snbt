@@ -37,6 +37,8 @@
 	chapter.34057A5E5D000000.title: "Lost Books"
 	chapter.34057A5E5E000000.chapter_subtitle: ["New crops, bushes and fruit trees grow wild out there. Find them, plant them, cook with them."]
 	chapter.34057A5E5E000000.title: "Winter Pantry"
+	chapter.34057A5E61000000.chapter_subtitle: ["Merchants, ready-made shops, builders and pet helpers. Each quest points to a Handbook page."]
+	chapter.34057A5E61000000.title: "Market Days"
 	chapter.404E8D82CC44BFB6.title: "Kitchen \\& Farm"
 	chapter.4359586307706BDD.title: "The Naughty Citadel"
 	chapter.4C1A0F15AFE70001.title: "Fire Safety"
@@ -445,12 +447,18 @@
 	quest.34057A5E40000036.title: "Claws' Citadel"
 	quest.34057A5E40000037.quest_desc: ["You've seen the best of winter. Time for a mug of cocoa."]
 	quest.34057A5E40000037.title: "Seen It All"
-	quest.34057A5E50031F98.quest_desc: ["Via Romana lets you travel quickly along roads between places you have charted. The charting map shows them."]
+	quest.34057A5E50031F98.quest_desc: [
+		"Via Romana lets you travel quickly along roads between places you have charted. The charting map shows them."
+		"Put a sign at each end of a road, then walk the road to chart it. At least 3 of every 10 blocks you walk on should be path-like (dirt path, gravel, cobblestone, bricks). Then use a sign to pick where to go."
+		"&7More in the Handbook: Your First Days, Getting Around.&r"
+	]
 	quest.34057A5E50031F98.title: "Charting the Roads"
 	quest.34057A5E50097C56.quest_desc: [
 		"[\"\",\"Open the big map with \",{\"keybind\":\"key.diorama.open_map\",\"color\":\"gold\"},\".\"]"
 		"[\"\",\"Make a waypoint with \",{\"keybind\":\"key.diorama.new_waypoint\",\"color\":\"gold\"},\" and list them with \",{\"keybind\":\"key.diorama.waypoints\",\"color\":\"gold\"},\".\"]"
 		"[\"\",\"Show or hide the minimap with \",{\"keybind\":\"key.diorama.toggle_minimap\",\"color\":\"gold\"},\".\"]"
+		"[\"\",{\"text\":\"(no key yet: set one)\",\"color\":\"gray\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/chopkeys diorama\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"Opens Keybind Atlas\"}}]"
+		"[\"\",\"Share a waypoint with your team: \",{\"text\":\"/teamwp share <name>\",\"color\":\"gold\",\"clickEvent\":{\"action\":\"suggest_command\",\"value\":\"/teamwp share \"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"Click to start the command\"}},\".\"]"
 	]
 	quest.34057A5E50097C56.title: "Map and Waypoints"
 	quest.34057A5E500C40BD.quest_desc: [
@@ -461,16 +469,19 @@
 	quest.34057A5E502F7069.quest_desc: [
 		"[\"\",\"Rings, necklaces, belts and charms go in the accessory slots. Open them with \",{\"keybind\":\"key.curios.open.desc\",\"color\":\"gold\"},\".\"]"
 		"[\"\",\"Cosmetic armor slots let you wear a look over your real armor: \",{\"keybind\":\"cos.key.opencosarmorinventory\",\"color\":\"gold\"},\".\"]"
+		"[\"\",{\"text\":\"(no key yet: set one)\",\"color\":\"gray\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/chopkeys cosmeticarmorreworked\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"Opens Keybind Atlas\"}}]"
 	]
 	quest.34057A5E502F7069.title: "Trinket Slots"
 	quest.34057A5E504FD079.quest_desc: [
 		"[\"\",\"Hold \",{\"keybind\":\"key.ftbultimine\",\"color\":\"gold\"},\" while mining to break a whole vein of ore or a whole tree at once.\"]"
 		"[\"\",\"Change the shape with \",{\"keybind\":\"ftbultimine.change_shape.next\",\"color\":\"gold\"},\".\"]"
+		"[\"\",{\"text\":\"(no key yet: set one)\",\"color\":\"gray\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/chopkeys ftbultimine\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"Opens Keybind Atlas\"}}]"
 	]
 	quest.34057A5E504FD079.title: "Mine the Whole Vein"
 	quest.34057A5E50608C5F.quest_desc: [
 		"Holds several kinds of arrows."
 		"[\"\",\"Pick which arrow to shoot with \",{\"keybind\":\"supplementaries.keybind.quiver\",\"color\":\"gold\"},\".\"]"
+		"[\"\",{\"text\":\"(no key yet: set one)\",\"color\":\"gray\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/chopkeys supplementaries\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"Opens Keybind Atlas\"}}]"
 	]
 	quest.34057A5E50608C5F.title: "A Quiver"
 	quest.34057A5E5073623B.quest_desc: ["Pick a biome and the compass points to the nearest one."]
@@ -505,6 +516,7 @@
 	quest.34057A5E50B41AD8.quest_desc: [
 		"Backpacks hold a lot and take upgrades."
 		"[\"\",\"Wear it on your back, then open it with \",{\"keybind\":\"key.sophisticatedbackpacks.open_backpack\",\"color\":\"gold\"},\".\"]"
+		"[\"\",{\"text\":\"(no key yet: set one)\",\"color\":\"gray\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/chopkeys sophisticatedbackpacks\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"Opens Keybind Atlas\"}}]"
 		"&7The Storage \\& Logistics chapter covers upgrades.&r"
 	]
 	quest.34057A5E50B41AD8.title: "A Bag for Everything"
@@ -537,11 +549,13 @@
 	quest.34057A5E50E837C2.quest_desc: [
 		"A sleeping bag lets you sleep through the night far from home. Great for trips."
 		"&7Half the players asleep is enough to skip the night.&r"
+		"Want a way back? Type /sethome where you sleep, then /home from anywhere. /back takes you to where you were before your last teleport."
 	]
 	quest.34057A5E50E837C2.title: "Sleep Anywhere"
 	quest.34057A5E50EA68C2.quest_desc: [
 		"The little box at the top of your screen names whatever block or mob you are looking at, and which mod it comes from."
 		"[\"\",\"Toggle it with \",{\"keybind\":\"key.jade.show_overlay\",\"color\":\"gold\"},\".\"]"
+		"[\"\",{\"text\":\"(no key yet: set one)\",\"color\":\"gray\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/chopkeys jade\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"Opens Keybind Atlas\"}}]"
 	]
 	quest.34057A5E50EA68C2.title: "What Am I Looking At?"
 	quest.34057A5E50EC0F24.quest_desc: [
@@ -551,13 +565,14 @@
 	quest.34057A5E50EC0F24.title: "Bring Your Friends"
 	quest.34057A5E50F4F4FB.quest_desc: [
 		"You started with &fChop's Christmas Handbook&r. It explains the pack, the Festivity meter and every mod's keys."
-		"Lost it? Ask an op for another copy."
+		"Lost it? Put a book and a snowball together in the crafting grid for a new copy."
 	]
 	quest.34057A5E50F4F4FB.title: "The Handbook"
 	quest.34057A5E50F7ECF0.quest_desc: [
 		"Proximity voice chat is built in: people nearby hear you."
 		"[\"\",\"Pick your microphone in \",{\"keybind\":\"key.voice_chat_settings\",\"color\":\"gold\"},\". Mute with \",{\"keybind\":\"key.mute_microphone\",\"color\":\"gold\"},\".\"]"
 		"[\"\",\"Make a group call with \",{\"keybind\":\"key.voice_chat_group\",\"color\":\"gold\"},\".\"]"
+		"[\"\",{\"text\":\"(no key yet: set one)\",\"color\":\"gray\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/chopkeys voicechat\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"Opens Keybind Atlas\"}}]"
 	]
 	quest.34057A5E50F7ECF0.title: "Talk to Each Other"
 	quest.34057A5E50F9C41F.quest_desc: ["That's the basics. Head to &fThe Long Winter&r chapter for the main story, or &fChop's Christmas&r to start decorating."]
@@ -1443,6 +1458,7 @@
 	quest.34057A5E57E6BD4C.quest_desc: [
 		"Villagers sometimes have little jobs for you."
 		"[\"\",\"Open the villager quest log with \",{\"keybind\":\"key.mcaquests.quest_log\",\"color\":\"gold\"},\".\"]"
+		"[\"\",{\"text\":\"(no key yet: set one)\",\"color\":\"gray\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/chopkeys mcaquests,mca\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"Opens Keybind Atlas\"}}]"
 	]
 	quest.34057A5E57E6BD4C.title: "Villager Quests"
 	quest.34057A5E57E6F745.quest_desc: ["Fill it with food and animals nearby feed and breed themselves."]
@@ -1608,7 +1624,7 @@
 	quest.34057A5E5A5254EA.title: "Reinforced Gingerbread"
 	quest.34057A5E5A54904B.quest_desc: [
 		"Most treats in this row can be made at a crafting table, or cooked in a Farmer's Delight cooking pot over a heat source."
-		"The pot is the better deal: each batch gives several servings."
+		"The pot is the better deal: it cooks on its own while you do other things, and it takes ingredients from a hopper."
 	]
 	quest.34057A5E5A54904B.title: "Pot Luck"
 	quest.34057A5E5A563687.quest_desc: ["All four pieces of the Reindeer outfit. Made mostly from leather."]
@@ -2640,6 +2656,63 @@
 		"You finished every main quest in this chapter. Here is a small thank-you from the Town."
 	]
 	quest.F93295075E15F08B.title: "Town Builder: All Done"
+	quest.34057A5E61000001.quest_desc: [
+		"Traveling merchants set up a stall near town halls, village bells and Market Banners, and stay about a day."
+		"A merchant sells the banner. Place it where you want them to stop. You can have one at a time."
+		"&7Handbook: How Things Work, Merchants and Town Days.&r"
+	]
+	quest.34057A5E61000001.title: "A Spot for Merchants"
+	quest.34057A5E61000002.quest_desc: [
+		"One merchant sells it. Blow it and a rare creature of the land you are standing in answers, close by."
+		"You can call once every 3 days."
+	]
+	quest.34057A5E61000002.title: "The Call Horn"
+	quest.34057A5E61000003.quest_desc: [
+		"When the world is merry enough and you have a Town Hall, a Town Day may start: a snowball war, an ornament hunt, a bake-off or a Starlit Market."
+		"Take part in one, then tick this."
+	]
+	quest.34057A5E61000003.title: "A Day in Town"
+	quest.34057A5E61000004.quest_desc: [
+		"The Shop Broker, a rare merchant, sells ready-built shops as Shop Deeds."
+		"Use one on open ground, line up the preview, then press Enter. Place your own Shop Ledger inside."
+	]
+	quest.34057A5E61000004.title: "Move-in Ready"
+	quest.34057A5E61000005.quest_desc: [
+		"Switch your Shop Ledger to Builder's Supply to sell building blocks. Your town's builders shop there too."
+		"Workshops make goods in house. Run Line Belts from the Supply Crate to speed them up."
+		"&7Handbook: How Things Work, Running a Shop.&r"
+	]
+	quest.34057A5E61000005.title: "Builder's Supply"
+	quest.34057A5E61000006.quest_desc: [
+		"It builds a blueprint in front of itself, using the materials in a chest next to it."
+		"Pick a card, line up the preview, then press Confirm. It never breaks anything."
+	]
+	quest.34057A5E61000006.title: "The Builder Cannon"
+	quest.34057A5E61000007.quest_desc: [
+		"Put him in the cannon's elf slot, then press Build. He fires blocks into place much faster than the cannon alone."
+	]
+	quest.34057A5E61000007.title: "The Builder Elf"
+	quest.34057A5E61000008.quest_desc: [
+		"A compass and a lead. Use it to pick one of your pets, then hold it: the needle points the way."
+		"If the pet is far away, it shows where it was last seen."
+		"&7Handbook: Hearthkin Guide, Pet Compass and Feeders.&r"
+	]
+	quest.34057A5E61000008.title: "Pet Compass"
+	quest.34057A5E61000009.quest_desc: [
+		"A bowl and a wooden slab. Put food in it that your small animals really eat."
+		"Hurt or hungry animals of yours will come to it."
+	]
+	quest.34057A5E61000009.title: "Dinner Is Served"
+	quest.34057A5E6100000A.quest_desc: [
+		"Keep the Festivity bar high for a very long time and something may come to knock it down. Beat it together."
+		"Tick this once you have read the Handbook page Too Jolly and Temptations."
+	]
+	quest.34057A5E6100000A.title: "Too Merry?"
+	quest.34057A5E6100000B.quest_desc: [
+		"Sneak and right-click a villager friend to invite them into your colony and hire them as a colonist."
+		"They keep their hearts and their family."
+	]
+	quest.34057A5E6100000B.title: "A New Colonist"
 	task.03DBAEFBC3800C57.title: "Santy Claws was driven off"
 	task.07A8B1AC13BDF185.title: "I hosted a dinner for my friends"
 	task.34057A5E40000039.title: "Let's explore"

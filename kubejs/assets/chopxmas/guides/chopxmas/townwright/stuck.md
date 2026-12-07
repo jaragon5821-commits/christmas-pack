@@ -27,3 +27,5 @@ Type `/townwright status` while standing in your town. It says in plain words wh
 **Stuck colonists:** a colonist that can't get any closer to where it's going for a while is moved there for you.
 
 **Still stuck?** Place the hut yourself. Townwright always works around what you build.
+
+**Too much colony chatter?** Colony news, village milestones and alerts go to everyone's chat. To mute them in **your** chat only, type `/colonyautopilot chat off`. `/colonyautopilot chat on` brings them back. Nobody else is affected.

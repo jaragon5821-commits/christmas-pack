@@ -8,7 +8,7 @@ navigation:
 
 # Flying
 
-Tamed reindeer can fly, and so can a sleigh pulled by them.
+Tamed reindeer can fly, and so can a sleigh pulled by them. A few of the pack's rare, giant creatures can too: see **The big flyers** at the end.
 
 ## On a reindeer
 
@@ -34,3 +34,15 @@ Look up both recipes in JEI.
 * **<KeyBind id="key.togglePerspective" />:** a third-person view helps.
 
 Fly low or touch the ground to land.
+
+## The big flyers
+
+<ItemImage id="festivity:flying_saddle" scale="2" />
+
+Out in the world live a few giant flyers: the **Borealis Ray**, the **Clockwork Albatross** and the **Clinker Roc**. How you win one over is for you to find out, and each has its own way.
+
+* Once one is yours, put a <ItemLink id="festivity:flying_saddle" /> on it and fly it like a reindeer. The first rider steers, and the other seats carry passengers.
+* They never hurt anyone and never break blocks, and a fall never hurts you.
+* Each one counts as one of the **rare pets** you can look after at a time.
+* If yours is ever beaten, it fades home in a shower of sparkles and comes back the next day, a little shaken.
+* Some have a home of their own to land on: an **Albatross Landing Pad** or a **Roc Perch**.

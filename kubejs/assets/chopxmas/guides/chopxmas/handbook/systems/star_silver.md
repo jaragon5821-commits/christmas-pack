@@ -10,6 +10,8 @@ navigation:
 
 Two sets of festive gear, built for the cold.
 
+<ItemImage id="festivity:star_silver_ingot" scale="2" /> <ItemImage id="festivity:northstar_ingot" scale="2" />
+
 ## Star Silver (about as good as diamond)
 
 * **Finding it:** **Star Silver Ore** sits inside the mountains: frozen, jagged and stony peaks, and snowy slopes. It glows faintly. Mine it with an **iron pickaxe** or better (Fortune works).
