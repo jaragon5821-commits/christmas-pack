@@ -24,7 +24,7 @@ Lost track of a pet? Craft a <ItemLink id="hearthkin:pet_compass" /> from a comp
 
 <ItemImage id="hearthkin:feeder" scale="2" />
 
-A <ItemLink id="hearthkin:feeder" /> (planks and an iron ingot) is a wooden trough. Right-click it to put food in, up to three kinds, or fill it from a hopper above.
+A <ItemLink id="hearthkin:feeder" /> (oak planks and an iron ingot) is a wooden trough. Right-click it to put food in, up to three kinds, or fill it from a hopper above.
 
 * **Your own animals** that have a personality, close by, eat from it when they're hurt or haven't eaten today. They only eat what they really eat, and a feeder heals them like a hand-fed bite.
 * **Wild animals ignore it,** so it can't be used to skip taming.
