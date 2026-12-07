@@ -43386,7 +43386,7 @@ hash = "e3c13b4c6bb979591ba44620cd2ec6696674332135466f6a8f548e0e9fa9d3f0"
 
 [[files]]
 file = "kubejs/assets/minecolonies/lang/en_us.json"
-hash = "18f17762b408483d33ab51d8ce8e08e7dc5c6a3fea42e420002cb82a7aa011cf"
+hash = "7473ea53f8a7e17ca6078765bf702f02c5aabc2a527d34679269dc5f386374f8"
 
 [[files]]
 file = "kubejs/assets/minecolonies/textures/entity/raiders/barbarian1.png"
@@ -47170,3 +47170,91 @@ preserve = true
 [[files]]
 file = "shaderpacks/ComplementaryReimagined_r5.9.3.zip"
 hash = "fed6c879e732cf7fc7bc6570ebb1def43235aa7e96f62859fbdbdbfa0b484b38"
+[[files]]
+file = "kubejs/assets/minecolonies/textures/entity/raiders/drowned_pirate1.png"
+hash = "02e7b65580b73cc1761c5f9e4cd1b29a8a8537a4b5afe187e064ad55dab954db"
+
+[[files]]
+file = "kubejs/assets/minecolonies/textures/entity/raiders/drowned_pirate2.png"
+hash = "a4b401f7f946c566473fbc8cce3b8903d9907707c8be4186880a919dac57203a"
+
+[[files]]
+file = "kubejs/assets/minecolonies/textures/entity/raiders/drowned_pirate3.png"
+hash = "f8c055e5be64deb9cd3d00916f079f3932cf1211d0e5fba45a9dae13a278a67a"
+
+[[files]]
+file = "kubejs/assets/minecolonies/textures/entity/raiders/drowned_pirate4.png"
+hash = "a26c3bdf8c582d7422937920eb172cb862d041858c82a519bf27b731552fd7c0"
+
+[[files]]
+file = "kubejs/assets/minecolonies/textures/entity/raiders/drowned_pirate5.png"
+hash = "284e97823a83f62e31f8803312ae87d5fc1a6475a746248c5414a9fee54e3900"
+
+[[files]]
+file = "kubejs/assets/minecolonies/textures/entity/raiders/drowned_pirate6.png"
+hash = "adfbedec2be93c778e96161a010c29a8c78f4b18ebcdc4b1f9ccf48b8805d7e4"
+
+[[files]]
+file = "kubejs/assets/minecolonies/textures/entity/raiders/drowned_pirate7.png"
+hash = "240f67cac00106c221fce6deac7480cce6fda33c0480771e2ca31b58ebfc39f0"
+
+[[files]]
+file = "kubejs/assets/minecolonies/textures/entity/raiders/drowned_pirate8.png"
+hash = "e6f32ef1c6e072975781be8d68c8b6a5f6d105d3cd479946d3628ec4222e0fcf"
+
+[[files]]
+file = "kubejs/assets/minecolonies/textures/entity/raiders/drowned_pirate_nude.png"
+hash = "cda155ead78abd2142fa8c4d207e082f4079d152c0d50cd84159de22a9ddf577"
+
+[[files]]
+file = "kubejs/assets/minecolonies/textures/entity/raiders/pirate1.png"
+hash = "17c73ca3cf180b735d4a7524e836ee8e8fac9ecb0be71d4131d99363bc00e7df"
+
+[[files]]
+file = "kubejs/assets/minecolonies/textures/entity/raiders/pirate2.png"
+hash = "205e6141c8f2eed93baddf7a33055ca42ea09e5debde8a01510dc83e417aa971"
+
+[[files]]
+file = "kubejs/assets/minecolonies/textures/entity/raiders/pirate3.png"
+hash = "d749e2dd9def2bed2687832b28613e7e1fc76a842b10aeb0a878ebe3b1fb5fc6"
+
+[[files]]
+file = "kubejs/assets/minecolonies/textures/entity/raiders/pirate4.png"
+hash = "36d37c0f73c74dea06ad7f4804f90ba2cc392906c75c92240dbb96f18753a67f"
+
+[[files]]
+file = "kubejs/assets/minecolonies/textures/entity/raiders/pirate5.png"
+hash = "eedc69f4a58283bd7ff662fe54173459590feb0f31b3ad3a8fea9b96f7dad8d4"
+
+[[files]]
+file = "kubejs/assets/minecolonies/textures/entity/raiders/pirate6.png"
+hash = "0cb7e903260bdcd30b9a49ceb83bc42221229e5a033aa37c35acda39d7a6a790"
+
+[[files]]
+file = "kubejs/assets/minecolonies/textures/entity/raiders/pirate7.png"
+hash = "72c3314e1754831a198462ea4558943941bd0dd20f26a010d2930bb6d2fbebba"
+
+[[files]]
+file = "kubejs/assets/minecolonies/textures/entity/raiders/pirate8.png"
+hash = "12cdd824253f896018ef1f695e757b6b1a5889eecd32a2ec17dad22d815c11ed"
+
+[[files]]
+file = "kubejs/assets/minecolonies/textures/entity/raiders/pirate_nude.png"
+hash = "bd5dbefa07539aa9ca5c56d45fb533921fbe1ace584af339503f470e98d775f9"
+
+[[files]]
+file = "kubejs/assets/minecolonies/textures/entity/raiders/pirate_nude1.png"
+hash = "f2e897f748b1ebd660facf3f576a0d26f724280bb3a9cfae19b81c34c82dc1a2"
+
+[[files]]
+file = "kubejs/assets/minecolonies/textures/entity/raiders/pirate_nude2.png"
+hash = "5117c9f4b6ab5e7b93f801ec27cdc294f26b183f2cbb2cbd6916e05c19911875"
+
+[[files]]
+file = "kubejs/assets/minecolonies/textures/entity/raiders/pirate_nude3.png"
+hash = "b542522951462b1b9553424523de7daa316a10f93c82b719d6cea09188ad8649"
+
+[[files]]
+file = "kubejs/assets/minecolonies/textures/entity/raiders/pirate_nude4.png"
+hash = "1af32779a8963d7e0140ef12445311ef0b80568ecb3dc28fa939e9a7e24271c4"
+
