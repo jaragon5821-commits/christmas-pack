@@ -1,6 +1,6 @@
 filename = "AsyncParticles-21.1.4.12+1.21.1.jar"
 name = "AsyncParticles"
-side = "both"
+side = "client"
 
 [download]
 url = "https://cdn.modrinth.com/data/c3onkd5k/versions/fGzGRj1M/AsyncParticles-21.1.4.12%2B1.21.1.jar"

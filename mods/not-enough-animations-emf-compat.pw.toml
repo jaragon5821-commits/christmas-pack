@@ -1,6 +1,6 @@
 filename = "emf_compat_not_enough_animations_neoforge_1.21.1_1.2.2.jar"
 name = "EMF Compat: Not Enough Animations"
-side = "both"
+side = "client"
 
 [download]
 url = "https://cdn.modrinth.com/data/IGCrWfL7/versions/5woW9GNz/emf_compat_not_enough_animations_neoforge_1.21.1_1.2.2.jar"
