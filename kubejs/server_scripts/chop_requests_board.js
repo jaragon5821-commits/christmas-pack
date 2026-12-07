@@ -1,9 +1,10 @@
 // chop_requests_board.js  v0.1.2 (TEST, after the build pause)  - scripts thread, 2026-11-05
 // Boss D99 option C: Colony Requests Board with a "most needed" spotlight.
-//   - Any block in #chop:requests_board placed inside a colony becomes a board for that colony (many boards per colony ok).
+//   - A block in #chop:requests_board inside a colony becomes a board only when a player makes it one: sneak + right-click with an EMPTY hand
+//     (same again turns it back into a plain lectern). Normal clicks and placing never register anything. (M-02, 12-07)
 //   - Floating text above the board (vanilla text_display): the "most needed" item (the one waiting longest) in gold,
 //     then the top 5 builder shortages: "Oak Planks x64 - Bakery". Refreshed every 45 s, only while a player is within 32 blocks.
-//   - Right-click the board: the full list in chat (only to that player), plus "Drop materials in a Stash or the warehouse".
+//   - Right-click a made board: the full list in chat (only to that player), plus "Drop materials in a Stash or the warehouse".
 //   - Source: every Builder's Hut's needed-resources list (the same list as the hut's Resources tab / clipboard):
 //     needed = amount - available. Nothing is taken or given; read only.
 //   - Until Assets makes a board block, TEST_BLOCKS puts a vanilla lectern (and Supplementaries' notice board if loaded) in the tag.
@@ -143,19 +144,30 @@
     if (keep.length != list.length) saveBoards(server, keep);
   }
 
-  // ---- place / break / click ----
-  BlockEvents.placed(event => {
-    let block = event.block;
-    if (!block.hasTag('chop:requests_board')) return;
-    let level = event.level, colony = null;
+  // ---- toggle / break / click ----
+  // M-02: nothing is registered on place. Sneak + empty main hand on a lectern inside a colony toggles it into a board and back.
+  function toggleBoard(event) {   // returns true when it handled the click
+    let p = event.player;
+    if (!p || !p.crouching || !p.mainHandItem.isEmpty()) return false;
+    let block = event.block, level = event.level, server = level.server;
+    let dim = String(level.dimension), k = keyOf(dim, block.x, block.y, block.z), list = boards(server);
+    let have = list.filter(o => keyOf(o.dim, o.x, o.y, o.z) == k)[0];
+    if (have) {
+      removeBoard(server, have);
+      saveBoards(server, list.filter(o => keyOf(o.dim, o.x, o.y, o.z) != k));
+      p.tell(Text.of('Requests Board turned off. This is a plain block again.').yellow());
+      return true;
+    }
+    let colony = null;
     try { colony = ColonyManager.getInstance().getColonyByPosFromWorld(level, block.pos); } catch (e) {}
-    if (!colony) return;                                        // outside a colony: just a block
-    let server = level.server, list = boards(server), dim = String(level.dimension);
+    if (!colony) return false;                                  // outside a colony: just a block, normal click goes through
     let b = { dim: dim, x: block.x, y: block.y, z: block.z, colony: colony.getID() };
-    if (!list.some(o => keyOf(o.dim, o.x, o.y, o.z) == keyOf(dim, b.x, b.y, b.z))) { list.push(b); saveBoards(server, list); }
+    list.push(b); saveBoards(server, list);
     updateBoard(server, b, colony, colonyNeeds(server, colony));
-    log('board added at ' + keyOf(dim, b.x, b.y, b.z) + ' for colony ' + colony.getID());
-  });
+    p.tell(Text.of('Requests Board on for ' + colony.getName() + '. Sneak + empty hand again to turn it off.').green());
+    log('board added at ' + k + ' for colony ' + colony.getID());
+    return true;
+  }
 
   BlockEvents.broken(event => {
     let block = event.block;
@@ -171,6 +183,7 @@
     if (String(event.hand) != 'MAIN_HAND') return;
     let block = event.block;
     if (!block.hasTag('chop:requests_board')) return;
+    if (toggleBoard(event)) return true;
     let server = event.level.server, dim = String(event.level.dimension), k = keyOf(dim, block.x, block.y, block.z);
     let b = boards(server).filter(o => keyOf(o.dim, o.x, o.y, o.z) == k)[0];
     if (!b) return;                                             // a normal lectern/board outside a colony
