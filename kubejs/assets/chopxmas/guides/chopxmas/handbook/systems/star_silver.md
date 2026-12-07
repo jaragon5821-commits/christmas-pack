@@ -10,7 +10,9 @@ navigation:
 
 Two sets of festive gear, built for the cold.
 
-<ItemImage id="festivity:star_silver_ingot" scale="2" /> <ItemImage id="festivity:northstar_ingot" scale="2" />
+<ItemImage id="festivity:star_silver_ingot" scale="2" />
+
+<ItemImage id="festivity:northstar_ingot" scale="2" />
 
 ## Star Silver (about as good as diamond)
 
