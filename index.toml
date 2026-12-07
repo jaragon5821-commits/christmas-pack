@@ -45918,8 +45918,8 @@ hash = "4f052feccb01e0bd9fa99827b211a2121bdbbb87d4724505436dcb49e07770e8"
 metafile = true
 
 [[files]]
-file = "mods/custom-choproadbridges-1.21.1-0.13.7.pw.toml"
-hash = "286e1e16cabfe259c343fe30de46725cf7096f78a00f078d9074e5d8661c6cf9"
+file = "mods/custom-choproadbridges-1.21.1-0.13.8.pw.toml"
+hash = "ee0412b52e5af885207b9555fa42a2856eba3c1d14cd5f7472143682a1d956e6"
 metafile = true
 
 [[files]]

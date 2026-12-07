@@ -1,0 +1,8 @@
+name = "choproadbridges-1.21.1-0.13.8"
+filename = "choproadbridges-1.21.1-0.13.8.jar"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/jaragon5821-commits/christmas-pack/test/patched-jars/choproadbridges-1.21.1-0.13.8.jar"
+hash-format = "sha512"
+hash = "d460d73a4c2292f3f51a35caf5df25b3cbaf6a0d555cdc1e2a8eba9c867f9566a3700335b14ee40b2dd47389b10d5db159689ca98b3749d5db2d398f41942c80"
