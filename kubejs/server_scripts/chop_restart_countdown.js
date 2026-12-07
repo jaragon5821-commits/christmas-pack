@@ -1,7 +1,7 @@
 // chop_restart_countdown.js v0.1.0 - Q-23 (12-07). Op-only restart / update heads-up for players.
 //   /chop restart <minutes>   start a countdown (1-30 min): title + chat at 5 min, 1 min, 30 s, 10 s, then a final save-all
 //   /chop restart cancel      stop it and tell everyone
-// This script NEVER restarts or stops the server. At zero it saves the world and tells players the server is about to restart;
+// This script NEVER restarts or stops the server. At zero it saves the world and tells players a restart is coming;
 // the host (or the op) does the actual restart. State is in memory only: a real restart clears it.
 (function () {
   let target = 0;        // Date.now() ms when the countdown ends; 0 = none
@@ -11,8 +11,8 @@
 
   function say(server, secs, final) {
     let text;
-    if (final) text = 'Saving the world. The server restarts now.';
-    else if (secs >= 60) text = 'Server restart in ' + Math.round(secs / 60) + (secs >= 120 ? ' minutes.' : ' minute.') + ' Finish what you are doing.';
+    if (final) text = 'World saved. The server will restart in a moment.';
+    else if (secs >= 55) text = 'Server restart in ' + Math.round(secs / 60) + (secs >= 90 ? ' minutes.' : ' minute.') + ' Finish what you are doing.';
     else text = 'Server restart in ' + secs + ' seconds.';
     server.runCommandSilent('tellraw @a {"text":"[Server] ' + text + '","color":"gold"}');
     server.runCommandSilent('title @a times 10 60 20');
