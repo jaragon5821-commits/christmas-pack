@@ -174,7 +174,7 @@ e4def('booby', 'Mystery Present', ['low', 'quiet', 'high'], 12, server => {
   let odds = v <= 49 ? { treat: 25, coal: 35, boom: 40 } : v >= 60 ? { treat: 60, coal: 25, boom: 15 } : { treat: 40, coal: 35, boom: 25 };
   e4cmd(server, 'setblock ' + s.x + ' ' + s.y + ' ' + s.z + ' ' + id);
   e4cmd(server, 'particle minecraft:end_rod ' + s.x + ' ' + (s.y + 1) + ' ' + s.z + ' 0.3 0.3 0.3 0.02 30 force');
-  e4cmd(server, 'playsound minecraft:block.note_block.bell master ' + s.player.username + ' ' + s.x + ' ' + s.y + ' ' + s.z + ' 1 1.5');
+  // boss 12-07: bells muted // e4cmd(server, 'playsound minecraft:block.note_block.bell master ' + s.player.username + ' ' + s.x + ' ' + s.y + ' ' + s.z + ' 1 1.5');
   e4save(server, 'p4_booby', { x: s.x, y: s.y, z: s.z, id: id, odds: odds });
   e4cmd(server, 'tellraw ' + s.player.username + ' ' + E4.jsonText('A present. Just sitting there. For you?', 'gold'));
   return { x: s.x, y: s.y, z: s.z };
@@ -243,7 +243,7 @@ e4def('squall', 'Snow Squall', ['low'], 10, server => {
       e4cmd(server, 'effect give ' + p.username + ' minecraft:slowness 6 0 true');
       e4cmd(server, 'effect give ' + p.username + ' minecraft:darkness 6 0 true');
       e4cmd(server, 'particle minecraft:snowflake ' + Math.floor(p.x) + ' ' + Math.floor(p.y + 2) + ' ' + Math.floor(p.z) + ' 6 3 6 0.05 300 force');
-      if (i % 4 == 0) e4cmd(server, 'playsound minecraft:block.bell.use master ' + p.username + ' ' + Math.floor(p.x + e4rnd(-30, 30)) + ' ' + Math.floor(p.y) + ' ' + Math.floor(p.z + e4rnd(-30, 30)) + ' 1 0.6');
+      // boss 12-07: bells muted // if (i % 4 == 0) e4cmd(server, 'playsound minecraft:block.bell.use master ' + p.username + ' ' + Math.floor(p.x + e4rnd(-30, 30)) + ' ' + Math.floor(p.y) + ' ' + Math.floor(p.z + e4rnd(-30, 30)) + ' 1 0.6');
     }
   });
   return {};
@@ -342,7 +342,7 @@ function e4gift(server, x, y, z, reindeer) { let g = e4json(server, 'p4_gifts', 
 function e4reindeerLeave(server) {
   e4cmd(server, 'execute at @e[tag=fest_reindeer,tag=fest_e4] run particle minecraft:snowflake ~ ~1 ~ 0.6 0.8 0.6 0.05 60 force');
   e4cmd(server, 'execute at @e[tag=fest_reindeer,tag=fest_e4] run particle minecraft:cloud ~ ~1 ~ 0.5 0.6 0.5 0.02 20 force');
-  e4cmd(server, 'execute at @e[tag=fest_reindeer,tag=fest_e4] run playsound minecraft:block.bell.use master @a ~ ~ ~ 1 2');
+  // boss 12-07: bells muted // e4cmd(server, 'execute at @e[tag=fest_reindeer,tag=fest_e4] run playsound minecraft:block.bell.use master @a ~ ~ ~ 1 2');
   e4cmd(server, 'tp @e[tag=fest_reindeer,tag=fest_e4] ~ -2000 ~');
   server.scheduleInTicks(2, () => e4cmd(server, 'kill @e[tag=fest_reindeer,tag=fest_e4]'));
 }
@@ -409,7 +409,7 @@ e4def('reindeer', 'Reindeer Sighting', ['high'], 10, server => {
   if (!e4dry(server, s.x, s.y, s.z, 2)) return null;
   e4cmd(server, 'summon ' + fid('minecraft:horse') + ' ' + s.x + ' ' + s.y + ' ' + s.z + ' {NoAI:1b,Silent:1b,Variant:0,Tags:["fest_e4","fest_reindeer"]}');
   e4cmd(server, 'setblock ' + (s.x + 1) + ' ' + s.y + ' ' + (s.z + 1) + ' ' + presentItem()); e4gift(server, s.x + 1, s.y, s.z + 1, true);
-  for (let i = 0; i < 9; i++) server.scheduleInTicks(i * 200, () => e4cmd(server, 'playsound minecraft:block.bell.use master @a ' + s.x + ' ' + s.y + ' ' + s.z + ' 3 1.5'));
+  // boss 12-07: bells muted // for (let i = 0; i < 9; i++) server.scheduleInTicks(i * 200, () => e4cmd(server, 'playsound minecraft:block.bell.use master @a ' + s.x + ' ' + s.y + ' ' + s.z + ' 3 1.5'));
   server.scheduleInTicks(1800, () => e4reindeerLeave(server));   // 11-16: leaves, never dies on screen. v11: only the event reindeer (Phase 5 wild/tamed reindeer carry fest_reindeer too)
   let dx = s.x - s.player.x, dz = s.z - s.player.z, dir = Math.abs(dx) > Math.abs(dz) ? (dx > 0 ? 'east' : 'west') : (dz > 0 ? 'south' : 'north');
   e4cmd(server, 'tellraw ' + s.player.username + ' ' + E4.jsonText('Bells to the ' + dir + '. A reindeer? Follow it before it bolts.', 'gold'));
@@ -444,7 +444,7 @@ ItemEvents.pickedUp(event => {
 e4def('candy', 'Candy Shower', ['high'], 10, server => {
   let id = e4first(P4.CANDY);
   e4text(server, "Santa's sleigh passes overhead. Candy canes tumble down!", 'aqua');
-  e4cmd(server, 'playsound minecraft:block.bell.use master @a ~ ~ ~ 2 1.5');
+  // boss 12-07: bells muted // e4cmd(server, 'playsound minecraft:block.bell.use master @a ~ ~ ~ 2 1.5');
   for (let i = 0; i < 20; i++) server.scheduleInTicks(i * 20, () => { for (let p of e4players(server)) dropItem(server, Math.floor(p.x + e4rnd(-5, 5)), Math.floor(p.y + 10), Math.floor(p.z + e4rnd(-5, 5)), id, 1); });
   return {};
 }, null);

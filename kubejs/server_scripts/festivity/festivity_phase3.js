@@ -83,7 +83,7 @@ function startHeist(server) {
   R.change(server, -P3.HEIST_ELVES, 'event', null, null);
   p3save(server, 'heist', { started: Date.now(), x: x, y: y, z: z, stolen: P3.HEIST_ELVES, recovered: 0 });
   R.cmd(server, 'festivity story heist @a' + ' ' + 'Sour Elf Thieves grabbed ' + P3.HEIST_ELVES + ' presents near the Town Hall (-' + P3.HEIST_ELVES + '). Catch them before dawn!');   // big update 11-30: themed story intro (Festivity /festivity story; plain 6.5 s title for clients without it)
-  R.cmd(server, 'playsound minecraft:block.bell.use master @a ' + x + ' ' + y + ' ' + z + ' 1 1.4');
+  // boss 12-07: bells muted // R.cmd(server, 'playsound minecraft:block.bell.use master @a ' + x + ' ' + y + ' ' + z + ' 1 1.4');
   R.logEvent(server, 'Sour Elf heist: ' + P3.HEIST_ELVES + ' presents stolen');
 }
 function heistTick(server) {
@@ -164,7 +164,7 @@ BlockEvents.broken(event => {
 function startSleigh(server) {
   let a = anchor(server); if (!a) return;
   p3save(server, 'sleigh', { started: Date.now(), x: a.x, y: a.y + 40, z: a.z, step: 0 });
-  R.cmd(server, 'playsound minecraft:block.bell.use master @a ' + (a.x + 120) + ' ' + (a.y + 40) + ' ' + a.z + ' 2 1.5');
+  // boss 12-07: bells muted // R.cmd(server, 'playsound minecraft:block.bell.use master @a ' + (a.x + 120) + ' ' + (a.y + 40) + ' ' + a.z + ' 2 1.5');
 }
 function sleighTick(server) {
   let s = p3json(server, 'sleigh', null); if (!s) return;
@@ -175,7 +175,7 @@ function sleighTick(server) {
     server.scheduleInTicks(i * 20, () => {
       R.cmd(server, 'particle minecraft:firework ' + x + ' ' + y + ' ' + z + ' 3 1 1 0.05 40 force');
       R.cmd(server, 'particle minecraft:end_rod ' + x + ' ' + y + ' ' + z + ' 1 0.5 0.5 0.02 10 force');
-      if (i % 2 == 0) R.cmd(server, 'playsound minecraft:block.bell.use master @a ' + x + ' ' + y + ' ' + z + ' 2 ' + (1.2 + f * 0.6).toFixed(2));
+      // boss 12-07: bells muted // if (i % 2 == 0) R.cmd(server, 'playsound minecraft:block.bell.use master @a ' + x + ' ' + y + ' ' + z + ' 2 ' + (1.2 + f * 0.6).toFixed(2));
       if (f > 0.45 && f < 0.55) R.cmd(server, 'playsound minecraft:entity.firework_rocket.twinkle master @a ' + x + ' ' + y + ' ' + z + ' 2 1');
     });
   }

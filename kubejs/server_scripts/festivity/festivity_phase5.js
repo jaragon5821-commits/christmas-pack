@@ -447,7 +447,7 @@ function santaTick(server) {
   let yaw = Math.floor(Math.atan2(-(dx / h), dz / h) * 180 / Math.PI);
   f5cmd(server, 'tp @e[tag=fest_santa,limit=1] ' + s.x.toFixed(1) + ' ' + s.y + ' ' + s.z.toFixed(1) + ' ' + yaw + ' 0');
   f5cmd(server, 'particle minecraft:end_rod ' + s.x.toFixed(1) + ' ' + (s.y - 0.5) + ' ' + s.z.toFixed(1) + ' 0.3 0.1 0.3 0.01 4');
-  if (s.step % 4 == 0) f5cmd(server, 'playsound minecraft:block.bell.use master @a ' + Math.floor(s.x) + ' ' + Math.floor(s.y - 20) + ' ' + Math.floor(s.z) + ' 3 ' + (s.step % 8 == 0 ? '1.6' : '1.9'));
+  // boss 12-07: bells muted // if (s.step % 4 == 0) f5cmd(server, 'playsound minecraft:block.bell.use master @a ' + Math.floor(s.x) + ' ' + Math.floor(s.y - 20) + ' ' + Math.floor(s.z) + ' 3 ' + (s.step % 8 == 0 ? '1.6' : '1.9'));
   if (s.step % 12 == 0) f5cmd(server, 'playsound minecraft:block.note_block.chime master @a ' + Math.floor(s.x) + ' ' + Math.floor(s.y - 20) + ' ' + Math.floor(s.z) + ' 2 1.2');
   F5.data(server).putString('p5_santa', JSON.stringify(s));
 }
@@ -499,7 +499,7 @@ BlockEvents.rightClicked(event => {
         }
       } catch (q) {}
     });
-    f5cmd(server, 'playsound minecraft:block.note_block.bell master ' + p.username + ' ~ ~ ~ 1 1.5');
+    // boss 12-07: bells muted // f5cmd(server, 'playsound minecraft:block.note_block.bell master ' + p.username + ' ~ ~ ~ 1 1.5');
     f5cmd(server, 'tellraw ' + p.username + ' ' + F5.jsonText('Your Gingerbread Friend wobbles to life.', 'gold'));
     if (!p.isCreative()) event.item.shrink(1);
     event.cancel();
@@ -564,7 +564,7 @@ ItemEvents.entityInteracted(event => {
     if (!p.isCreative()) event.item.shrink(1);
     f5cmd(server, 'data merge entity ' + e.uuid + ' {SaddleItem:{id:"minecraft:saddle",count:1}}');
     e.addTag('fest_belled');
-    f5cmd(server, 'playsound minecraft:block.bell.use master @a ' + f5pos(e) + ' 1 1.5');
+    // boss 12-07: bells muted // f5cmd(server, 'playsound minecraft:block.bell.use master @a ' + f5pos(e) + ' 1 1.5');
     f5cmd(server, 'particle minecraft:note ' + f5pos(e) + ' 0.6 0.6 0.6 1 8');
     f5cmd(server, 'tellraw ' + p.username + ' ' + F5.jsonText('The bell jingles. Your Reindeer is ready to ride.', 'gold'));
     event.cancel();
@@ -678,7 +678,7 @@ function f5duelAccept(server, p) {
   d.active.push({ a: c.from, b: p.username, until: now + P5.DUEL_MINUTES * 60000 });
   f5duelSave(server, d);
   F5.announce(server, 'Naughty Duel: ' + c.from + ' vs ' + p.username + '! ' + P5.DUEL_MINUTES + ' minutes, no Festivity at stake.', 'dark_red');
-  f5cmd(server, 'playsound minecraft:block.bell.use master @a ~ ~ ~ 1 0.5');
+  // boss 12-07: bells muted // f5cmd(server, 'playsound minecraft:block.bell.use master @a ~ ~ ~ 1 0.5');
   F5.logEvent(server, c.from + ' and ' + p.username + ' fought a Naughty Duel');
 }
 function f5duelCancel(server, p) {
