@@ -44982,15 +44982,15 @@ hash = "0551905a9ae0c2f020d1d4ac902271cf176e30d679cdafdbc0885c19fab34148"
 
 [[files]]
 file = "kubejs/server_scripts/festivity/festivity_phase3.js"
-hash = "6a2849d80fe7c0a1a206e45fa338a950536ce845ae903ba4d73cf410d09dbe42"
+hash = "2cf431471a561b898679ab6efd9c18fb12aeb8d9f6894ed8b16bf6735ea93976"
 
 [[files]]
 file = "kubejs/server_scripts/festivity/festivity_phase4.js"
-hash = "f5bcf6ea6fbbb5da1f26144fd09b8551df9d9e6fa7717d404f1de83b8282f3e1"
+hash = "ca0cc74ec3768397a7ce12b3269cd1b3445a5f96b68d85cc326d9b184386525d"
 
 [[files]]
 file = "kubejs/server_scripts/festivity/festivity_phase5.js"
-hash = "b8455b19caa86aee8b195f3688de9f8df00dbd384c15c062788ca17504c5065f"
+hash = "9882b92abc8047a22fedc955168894a90ff9b029e6989cbfe4eef1c0cbb432fd"
 
 [[files]]
 file = "kubejs/server_scripts/festivity/festivity_quests.js"
