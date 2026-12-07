@@ -603,7 +603,6 @@ function runFinale(server, op) {
   if (d.getBoolean('finaleDone')) { if (op) op.tell(Text.of('The finale already happened. /festivity finale reset to re-arm (testing only).').gray()); return; }
   d.putBoolean('finaleDone', true);
   let v = Q.value(server);
-  Q.cmd(server, 'playsound minecraft:block.bell.resonate master @a ~ ~ ~ 1 1');
   if (v >= 60) {
     Q.cmd(server, 'festivity story santa_christmas @a' + ' ' + 'The world is ' + Q.band(server).name + '. Merry Christmas, everyone!');   // big update 11-30: themed story intro (Festivity /festivity story; plain 6.5 s title for clients without it)
     for (let p of Q.online(server)) {

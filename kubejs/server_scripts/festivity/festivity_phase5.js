@@ -664,7 +664,9 @@ function f5duelChallenge(server, from, to) {
   d.pending.push({ from: from.username, to: to.username, t: F5.nowMs() });
   f5duelSave(server, d);
   from.tell(Text.of('Naughty Duel: you challenged ' + to.username + '. They have ' + P5.DUEL_ACCEPT_S + ' s to type /festivity duel accept.').darkRed());
-  to.tell(Text.of(from.username + ' challenges you to a Naughty Duel (' + P5.DUEL_MINUTES + ' min, the kill costs no Festivity). /festivity duel accept').darkRed());
+  let accTxt = from.username + ' challenges you to a Naughty Duel (' + P5.DUEL_MINUTES + ' min, the kill costs no Festivity). /festivity duel accept ';
+  // Q-24: clickable green [Accept] runs the same command the text tells the player to type
+  f5cmd(server, 'tellraw ' + to.username + ' ' + JSON.stringify([{ text: accTxt, color: 'dark_red' }, { text: '[Accept]', color: 'green', bold: true, clickEvent: { action: 'run_command', value: '/festivity duel accept' }, hoverEvent: { action: 'show_text', contents: 'Accept the duel' } }]));
   f5cmd(server, 'playsound minecraft:block.anvil.land master ' + to.username + ' ~ ~ ~ 0.6 0.6');
 }
 function f5duelAccept(server, p) {
